@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-13T03:19:11Z",
+ "updated": "2026-12-13T21:40:28Z",
  "sections": {
   "semi": [
    {
-    "t": "Arizona’s semiconductor industry gains momentum as TSMC expands its US manufacturing footprint",
-    "url": "https://finance.yahoo.com/technology/articles/arizona-semiconductor-industry-gains-momentum-015000321.html",
+    "t": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure",
+    "url": "https://finance.yahoo.com/technology/ai/articles/3-semiconductor-stocks-retail-investors-210928759.html",
     "src": "Yahoo Finance",
-    "time": "2026-12-12T16:00:00Z"
+    "d": "AI anxiety in Beijing is colliding with a funding squeeze in Chinese tech just as global investors are crowding into semiconductor and data-center hardware stories, and that mix can reward or punish…",
+    "time": "2026-12-13T13:09:00Z"
+   },
+   {
+    "t": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+    "url": "https://www.msn.com/en-gb/technology/tech-companies/co-founder-of-china-s-leading-chipmaker-says-the-country-is-now-five-or-six-years-behind-tsmc/ar-AA2jsxmr",
+    "src": "Tom's Hardware on MSN",
+    "d": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
+    "time": "2026-12-13T05:30:00Z"
    },
    {
     "t": "6% Undervalued? Lattice Semiconductor (LSCC) After Post Quantum Cryptography Buzz",
@@ -30,13 +38,6 @@
     "time": "2026-12-12T05:35:00Z"
    },
    {
-    "t": "What Does ASML Holding (ENXTAM:ASML) Risk From New US Chip Curbs?",
-    "url": "https://finance.yahoo.com/technology/articles/does-asml-holding-enxtam-asml-191535874.html",
-    "src": "Yahoo Finance",
-    "d": "ASML Holding (ENXTAM:ASML) faces fresh geopolitical scrutiny as US lawmakers advance tighter export controls on advanced chips and AI tools. China has warned of retaliation against the latest US ...",
-    "time": "2026-12-11T11:15:00Z"
-   },
-   {
     "t": "US to impose export licensing requirement on some quantum, semiconductor technology",
     "url": "https://www.msn.com/en-us/news/other/us-to-impose-export-licensing-requirement-on-some-quantum-semiconductor-technology/ar-AA2jnqMW",
     "src": "Reuters on MSN",
@@ -51,13 +52,6 @@
     "time": "2026-12-11T07:45:00Z"
    },
    {
-    "t": "Musk says Tesla’s AI5 chip will go to Optimus first, with TSMC in line to benefit",
-    "url": "https://cryptobriefing.com/tesla-ai5-chip-optimus-tsmc/",
-    "src": "Crypto Briefing",
-    "d": "Tesla's AI5 chip is headed to Optimus robots before cars, with TSMC poised to benefit as high-volume production targets April 2027.",
-    "time": "2026-12-11T02:12:00Z"
-   },
-   {
     "t": "Tesla’s TeraFab and TSMC court Samsung’s chip engineers in Texas",
     "url": "https://cryptobriefing.com/terafab-tsmc-recruit-samsung-engineers-texas/",
     "src": "Crypto Briefing",
@@ -70,6 +64,13 @@
     "src": "Phys.org on MSN",
     "d": "Silicon is the foundation of modern chip manufacturing. But other Group-IV elements of the periodic table can also be integrated relatively easily into CMOS processes because of their similar…",
     "time": "2026-12-10T13:20:03Z"
+   },
+   {
+    "t": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/10/asml-vs-dell-technologies-which-tech-stock-is-a-better-buy-for-2027/",
+    "src": "The Motley Fool",
+    "d": "Dell's revenue jumped 72% over the past 12 months, while ASML posted a 34% net margin, so which AI-driven name deserves a spot in your 2027 portfolio?",
+    "time": "2026-12-10T13:15:00Z"
    }
   ],
   "labs": [
@@ -79,6 +80,13 @@
     "src": "Eurasia Review",
     "d": "As nations compete to manufacture the world’s most advanced semiconductors, an overlooked source of technological power lies in the instruments that make ...",
     "time": "2026-12-10T18:41:00Z"
+   },
+   {
+    "t": "Nexstrom Expands into Taiwan, Partnering with ITRI to Deploy 2D Semiconductor Technology towards Foundry Adoption",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nexstrom-expands-taiwan-partnering-itri-230000019.html",
+    "src": "Yahoo Finance",
+    "d": "Nexstrom, the semiconductor company building the first wafer-scale platform for 2D semiconductor materials, today announced its expansion into Taiwan with the installation of its wafer-scale…",
+    "time": "2026-12-10T15:00:00Z"
    },
    {
     "t": "Australian researchers report bismuth semiconductor materials breakthrough",
@@ -107,37 +115,9 @@
     "src": "Yahoo Finance",
     "d": "Great Sky, a deep-tech AI hardware startup building computing systems inspired by the architecture of the brain, today announced a partnership with imec, a global center for advanced semiconductor ...",
     "time": "2026-12-01T02:00:00Z"
-   },
-   {
-    "t": "Gov. Hochul announces opening of $10 billion semiconductor research initiative in Albany",
-    "url": "https://www.msn.com/en-us/money/general/gov-hochul-announces-opening-of-10-billion-semiconductor-research-initiative-in-albany/ar-AA2iyQpE",
-    "src": "WRGB CBS 6 on MSN",
-    "d": "Gov. Hochul opened NY Creates’ High NA EUV Lithography Center in Albany, North America’s first publicly owned facility. Backed by a $10B public private push, it hit “First Light” and ran its first ...",
-    "time": "2026-11-30T09:59:28Z"
    }
   ],
   "jobs": [
-   {
-    "t": "Planning a career in the semiconductor industry? These online courses will prove helpful",
-    "url": "https://www.msn.com/en-in/news/other/planning-a-career-in-the-semiconductor-industry-these-online-courses-will-prove-helpful/ar-AA2jfbHP",
-    "src": "Newspoint on MSN",
-    "d": "The semiconductor and chip design industry is experiencing rapid growth. It is considered a promising career path for the future.",
-    "time": "2026-12-09T20:30:19Z"
-   },
-   {
-    "t": "SEMI Foundation Launches Industry-Validated Semiconductor Credentials to Strengthen U.S. Workforce Readiness",
-    "url": "https://www.semiconductor-digest.com/semi-foundation-launches-industry-validated-semiconductor-credentials-to-strengthen-u-s-workforce-readiness/",
-    "src": "semiconductor-digest",
-    "d": "Developed with input from experts across 48 companies, new assessments provide accessible pathways to validate technical skills for semiconductor manufacturing careers.",
-    "time": "2026-12-08T14:44:00Z"
-   },
-   {
-    "t": "JEE aspirants, here's an engineering career option you may not have considered",
-    "url": "https://www.msn.com/en-in/news/other/jee-aspirants-heres-an-engineering-career-option-you-may-not-have-considered/ar-AA2j4mqE",
-    "src": "India Today on MSN",
-    "d": "For years, Computer Science has been the most sought-after engineering branch. But India's growing semiconductor industry is opening up another career route. From chip design and testing to ...",
-    "time": "2026-12-07T18:15:00Z"
-   },
    {
     "t": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
     "url": "https://www.designnews.com/semiconductors-chips/shrinking-the-growing-technical-workforce-gap-key-to-semi-action",
@@ -157,64 +137,85 @@
     "src": "irblog.prnewswire.com",
     "d": "UAlbany's College of Nanotechnology, Science and Engineering's program with Lam's Semiverse ® Solutions gives students virtual hands-on experience in nanoscale manufacturing The semiconductor…",
     "time": "2026-11-23T07:06:00Z"
+   },
+   {
+    "t": "Engineers Work to Recruit Students, Narrow U.S. Talent Gap in Semiconductor Workforce",
+    "url": "https://www.newswise.com/articles/engineers-work-to-recruit-students-narrow-u-s-talent-gap-in-semiconductor-workforce",
+    "src": "newswise",
+    "d": "Newswise — AMES, Iowa – Iowa State University researchers are taking action to help build a semiconductor workforce for the country.",
+    "time": "2025-11-17T16:00:00Z"
+   },
+   {
+    "t": "Taiwan Semiconductor is hiring in Phoenix. How many jobs? What pay? How do you get one?",
+    "url": "https://finance.yahoo.com/news/taiwan-semiconductor-hiring-phoenix-many-130110919.html",
+    "src": "Yahoo Finance",
+    "d": "The last few months have been rough for some semiconductor companies around the Valley, with Intel in Chandler, Microchip Technology in Tempe and On Semiconductor of Scottsdale all announcing layoffs.",
+    "time": "2025-03-17T06:01:00Z"
+   },
+   {
+    "t": "SK hynix looking for semiconductor engineers: 48 positions in HBM, FinFET transistor experts",
+    "url": "https://www.tweaktown.com/news/99240/sk-hynix-looking-for-semiconductor-engineers-48-positions-in-hbm-finfet-transistor-experts/index.html",
+    "src": "TweakTown",
+    "d": "As an Amazon Associate, we earn from qualifying purchases. TweakTown may also earn commissions from Newegg and other affiliate partners at no extra cost to you.",
+    "time": "2024-07-08T22:35:00Z"
    }
   ],
   "world": [
    {
-    "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-    "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+    "t": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-    "time": "2026-12-13T02:09:38Z"
+    "d": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+    "time": "2026-12-13T20:59:41Z"
    },
    {
-    "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+    "t": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "A number of people are dead and hundreds injured, local officials say.",
-    "time": "2026-12-12T11:33:13Z"
+    "d": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+    "time": "2026-12-13T10:38:08Z"
    },
    {
-    "t": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-    "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+    "t": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-    "time": "2026-12-12T19:36:43Z"
+    "d": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+    "time": "2026-12-13T19:02:42Z"
+   },
+   {
+    "t": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+    "time": "2026-12-13T11:33:40Z"
+   },
+   {
+    "t": "TV actor Lee Majors dies aged 87",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+    "time": "2026-12-13T16:43:12Z"
+   },
+   {
+    "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+    "time": "2026-12-13T03:36:30Z"
    },
    {
     "t": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
     "d": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-    "time": "2026-12-13T00:13:23Z"
+    "time": "2026-12-13T19:22:18Z"
    },
    {
-    "t": "500 applications and no luck: A top student's battle to find a job in China",
-    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+    "t": "Journey drummer Deen Castronovo dies aged 62",
+    "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "time": "2026-12-12T22:59:55Z"
-   },
-   {
-    "t": "Belgium's prime minister resigns after failed budget negotiations",
-    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-    "time": "2026-12-12T19:03:04Z"
-   },
-   {
-    "t": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-    "time": "2026-12-12T12:44:39Z"
-   },
-   {
-    "t": "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-    "time": "2026-12-12T13:56:31Z"
+    "d": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+    "time": "2026-12-13T20:10:42Z"
    }
   ],
   "arxiv": [
@@ -277,12 +278,28 @@
   ],
   "podcasts": [
    {
+    "t": "10 Years Later, Ambarella's Revenue Barely Moved  #trading #semiconductors #chipstockinvestor",
+    "vid": "RHHEzohTnnA",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=RHHEzohTnnA",
+    "time": "2026-12-13T16:00:13+00:00",
+    "views": 180
+   },
+   {
+    "t": "You're Never Fully Diversified in Stocks  #investing",
+    "vid": "UlgDC65h2Jg",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=UlgDC65h2Jg",
+    "time": "2026-12-13T15:00:32+00:00",
+    "views": 239
+   },
+   {
     "t": "Why This Software Stock Could Thrive in the AI Era (VEEV)",
     "vid": "Dl2Z_VSmN2g",
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=Dl2Z_VSmN2g",
     "time": "2026-12-12T15:00:08+00:00",
-    "views": 2684
+    "views": 4066
    },
    {
     "t": "The Market Thinks Marvell Will Miss Its $35 Target  #chipstockinvestor #semiconductors",
@@ -290,7 +307,7 @@
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=-MTxLFQd6oM",
     "time": "2026-12-12T15:00:03+00:00",
-    "views": 812
+    "views": 1139
    },
    {
     "t": "Stop Writing Off Big Tech as AI Losers",
@@ -298,7 +315,7 @@
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=zQWVyFWVpQY",
     "time": "2026-12-12T14:00:01+00:00",
-    "views": 471
+    "views": 864
    },
    {
     "t": "Jensen Rehired, Encryption Scary! // The Tech Poutine 11th December 2026",
@@ -306,7 +323,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=-n7rNvzMmz0",
     "time": "2026-12-12T06:31:50+00:00",
-    "views": 5653
+    "views": 6766
    },
    {
     "t": "The Fed Hiked. Is This 2022 All Over Again for Stocks?",
@@ -314,7 +331,7 @@
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=tqLKxQRQWvg",
     "time": "2026-12-11T15:00:08+00:00",
-    "views": 6636
+    "views": 7083
    },
    {
     "t": "How do AI Processors Work?",
@@ -322,7 +339,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=vDwLVl_A_Sk",
     "time": "2026-12-11T13:21:12+00:00",
-    "views": 325472
+    "views": 413393
    },
    {
     "t": "The Soviet UNIX Connected a Dying Country",
@@ -330,15 +347,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
     "time": "2026-12-10T23:00:06+00:00",
-    "views": 148830
-   },
-   {
-    "t": "The Market Doesn't Believe Marvell's $35 EPS Target",
-    "vid": "ISAQ2SKOmxc",
-    "src": "Chip Stock Investor",
-    "url": "https://www.youtube.com/watch?v=ISAQ2SKOmxc",
-    "time": "2026-12-10T15:00:13+00:00",
-    "views": 7225
+    "views": 160587
    },
    {
     "t": "Everyone wants fast tokens. Few will pay the premium.",
@@ -346,15 +355,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=icjpiZtrRKk",
     "time": "2026-12-09T18:55:07+00:00",
-    "views": 265
-   },
-   {
-    "t": "#CrowdStrike + #Zscaler: Great Deal, But Don't Rush In",
-    "vid": "naly6GaEAlk",
-    "src": "Chip Stock Investor",
-    "url": "https://www.youtube.com/watch?v=naly6GaEAlk",
-    "time": "2026-12-09T16:00:13+00:00",
-    "views": 607
+    "views": 283
    },
    {
     "t": "Is Amazon coming for NVIDIA?🚨",
@@ -362,7 +363,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=9PNerL87fCU",
     "time": "2026-12-08T19:43:33+00:00",
-    "views": 429
+    "views": 437
    },
    {
     "t": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
@@ -370,7 +371,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=D3dB9OAHXSE",
     "time": "2026-12-08T18:35:21+00:00",
-    "views": 8190
+    "views": 8355
    },
    {
     "t": "Sodium Ion Batteries are Here. Now What?",
@@ -378,7 +379,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
     "time": "2026-12-06T23:00:08+00:00",
-    "views": 660096
+    "views": 698905
    },
    {
     "t": "China Just Built America's Worst Fear",
@@ -386,7 +387,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=ib1xhxNvo_k",
     "time": "2026-12-06T17:00:12+00:00",
-    "views": 338825
+    "views": 342963
    },
    {
     "t": "NVIDIA is putting a data center in space. No joke.",
@@ -394,7 +395,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=YYrDjobqNV0",
     "time": "2026-12-05T20:43:06+00:00",
-    "views": 1302
+    "views": 1311
    },
    {
     "t": "Austria Revolutionized Steelmaking with Pure Oxygen",
@@ -402,7 +403,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
     "time": "2026-12-03T23:00:31+00:00",
-    "views": 231884
+    "views": 239732
    },
    {
     "t": "Jensen called chip smuggling into China fake news. Our model says 1.5 GW got through.",
@@ -410,7 +411,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=z3YKdGZDSBg",
     "time": "2026-12-03T12:01:07+00:00",
-    "views": 1360
+    "views": 1366
    },
    {
     "t": "Warren Buffett passed away today at 96.",
@@ -418,7 +419,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=XXyztext2E4",
     "time": "2026-12-02T03:14:56+00:00",
-    "views": 670
+    "views": 673
    },
    {
     "t": "Hollow Core: Breakthrough Optical Fiber",
@@ -426,7 +427,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
     "time": "2026-11-29T23:00:24+00:00",
-    "views": 899806
+    "views": 912640
    },
    {
     "t": "Elon Musk Just Broke Every Data Center Rule",
@@ -434,7 +435,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=5UYzv09kq2E",
     "time": "2026-11-25T18:01:17+00:00",
-    "views": 466317
+    "views": 466985
    },
    {
     "t": "Why the Soviet GitHub Failed",
@@ -442,7 +443,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=CIFWlxQrl88",
     "time": "2026-11-22T23:00:22+00:00",
-    "views": 422079
+    "views": 423336
    },
    {
     "t": "TSMC Making 3D DRAM?",
@@ -450,7 +451,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=nIzRMNjTm50",
     "time": "2026-11-19T23:00:31+00:00",
-    "views": 205102
+    "views": 205688
    },
    {
     "t": "What exactly IS Binary?",
@@ -458,7 +459,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=ETHe--0iTic",
     "time": "2026-11-19T19:20:19+00:00",
-    "views": 36110
+    "views": 36246
    },
    {
     "t": "AMD's Biggest Week of The Year... // The Tech Poutine 16th November2026",
@@ -466,7 +467,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=PFVzkVsmwOY",
     "time": "2026-11-16T17:08:37+00:00",
-    "views": 17881
+    "views": 17897
    },
    {
     "t": "The Top 10 Candidates to Run NVIDIA",
@@ -474,7 +475,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=Z8IXQA6voHQ",
     "time": "2026-11-15T16:38:27+00:00",
-    "views": 15986
+    "views": 15997
    },
    {
     "t": "Everyone's Asking About The Bubble // The Tech Poutine 12th November 2026",
@@ -482,7 +483,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=Hcbpty6yUY4",
     "time": "2026-11-12T17:37:33+00:00",
-    "views": 15327
+    "views": 15330
    },
    {
     "t": "Japan Just Reinvented Chipmaking",
@@ -490,7 +491,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=XnWlPhnHrK4",
     "time": "2026-11-10T17:00:39+00:00",
-    "views": 643546
+    "views": 644392
    },
    {
     "t": "The 3-Nanometer Air Gap Inside Every Hard Drive",
@@ -498,7 +499,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=ZZTC_dXcC2o",
     "time": "2026-11-07T18:39:55+00:00",
-    "views": 360993
+    "views": 361835
    },
    {
     "t": "Episode 50!!  Where is all my memory? // 4th November 2026",
@@ -506,7 +507,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=SdpLpfAgj0k",
     "time": "2026-11-05T06:34:21+00:00",
-    "views": 10098
+    "views": 10104
    },
    {
     "t": "This New Chip Factory Makes NO Chips",
@@ -514,7 +515,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=Sta9rF6sqAo",
     "time": "2026-10-30T19:25:36+00:00",
-    "views": 199869
+    "views": 199973
    },
    {
     "t": "Conference Season! // The Tech Poutine 29th October 2026",
@@ -522,7 +523,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=OHtNaTeiQPQ",
     "time": "2026-10-29T16:30:30+00:00",
-    "views": 7813
+    "views": 7816
    },
    {
     "t": "The Flattest Surface in the World",
@@ -530,7 +531,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=VUPxowV0fsk",
     "time": "2026-10-16T20:56:05+00:00",
-    "views": 788594
+    "views": 788926
    },
    {
     "t": "China Just Built What America Feared Most",
@@ -538,7 +539,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=kWY3xuZnBEk",
     "time": "2026-10-14T16:56:01+00:00",
-    "views": 686606
+    "views": 686792
    },
    {
     "t": "Printing 92 GPU Chips in Just 18 Seconds! 🤯",
@@ -546,7 +547,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=V8m9UTl9aqw",
     "time": "2026-10-05T17:14:33+00:00",
-    "views": 354018
+    "views": 354621
    },
    {
     "t": "The Impossible Technology Every Chipmaker Is Chasing",
@@ -554,7 +555,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=rELx3ktdcx4",
     "time": "2026-09-30T16:41:51+00:00",
-    "views": 258479
+    "views": 258542
    },
    {
     "t": "How Does Tap to Pay Work? The Hidden Circuit in Your Credit Card",
@@ -562,7 +563,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=N_6k_jd5pnA",
     "time": "2026-09-21T12:30:53+00:00",
-    "views": 791729
+    "views": 792704
    }
   ],
   "audio": [
@@ -6881,6 +6882,24 @@
     "url": "https://www.psiquantum.com/apply?gh_jid=7775551003"
    },
    {
+    "t": "Power Electronics - Senior Hardware Engineer",
+    "org": "Bosch Semiconductors",
+    "loc": "bangalore, IN",
+    "posted": "2026-12-13",
+    "region": "India",
+    "india": true,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828758"
+   },
+   {
+    "t": "Senior Power Electronics Hardware Design Engineer",
+    "org": "Bosch Semiconductors",
+    "loc": "bangalore, IN",
+    "posted": "2026-12-13",
+    "region": "India",
+    "india": true,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828650"
+   },
+   {
     "t": "Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am",
     "org": "Bosch Semiconductors",
     "loc": "Roseville, US",
@@ -7556,13 +7575,6 @@
     "time": "2026-11-15T11:40:51Z"
    },
    {
-    "t": "TSMC Hacked",
-    "score": 115,
-    "src": "Hacker News · 115 points",
-    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
-    "time": "2026-11-13T07:39:55Z"
-   },
-   {
     "t": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
     "score": 108,
     "src": "Hacker News · 108 points",
@@ -7584,13 +7596,6 @@
     "time": "2026-11-18T13:46:35Z"
    },
    {
-    "t": "TSMC Has Been Hacked",
-    "score": 23,
-    "src": "Hacker News · 23 points",
-    "url": "https://mlq.ai/news/tsmc-says-employee-personal-data-was-posted-online-from-a-cloud-providers-systems/",
-    "time": "2026-11-13T07:37:59Z"
-   },
-   {
     "t": "Lithography War: Never Interrupt the Enemy",
     "score": 22,
     "src": "Hacker News · 22 points",
@@ -7601,31 +7606,31 @@
     "t": "Hollow Core: Breakthrough Optical Fiber",
     "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
     "time": "2026-11-29T23:00:24+00:00",
-    "src": "YouTube · Asianometry · 899,806 views"
+    "src": "YouTube · Asianometry · 912,640 views"
    },
    {
     "t": "Sodium Ion Batteries are Here. Now What?",
     "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
     "time": "2026-12-06T23:00:08+00:00",
-    "src": "YouTube · Asianometry · 660,096 views"
+    "src": "YouTube · Asianometry · 698,905 views"
    },
    {
     "t": "Elon Musk Just Broke Every Data Center Rule",
     "url": "https://www.youtube.com/watch?v=5UYzv09kq2E",
     "time": "2026-11-25T18:01:17+00:00",
-    "src": "YouTube · Anastasi In Tech · 466,317 views"
+    "src": "YouTube · Anastasi In Tech · 466,985 views"
    },
    {
     "t": "Why the Soviet GitHub Failed",
     "url": "https://www.youtube.com/watch?v=CIFWlxQrl88",
     "time": "2026-11-22T23:00:22+00:00",
-    "src": "YouTube · Asianometry · 422,079 views"
+    "src": "YouTube · Asianometry · 423,336 views"
    },
    {
-    "t": "China Just Built America's Worst Fear",
-    "url": "https://www.youtube.com/watch?v=ib1xhxNvo_k",
-    "time": "2026-12-06T17:00:12+00:00",
-    "src": "YouTube · Anastasi In Tech · 338,825 views"
+    "t": "How do AI Processors Work?",
+    "url": "https://www.youtube.com/watch?v=vDwLVl_A_Sk",
+    "time": "2026-12-11T13:21:12+00:00",
+    "src": "YouTube · Branch Education · 413,393 views"
    }
   ]
  },
