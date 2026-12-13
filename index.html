@@ -1,0 +1,1230 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Waferline</title><meta name="robots" content="noindex"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Waferline</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a phone-first app shell. Sticky top bar with search, one scrolling view, fixed bottom tab bar, slide-up detail sheet. */
+:root {
+  --bg: #EDF0F2;
+  --surface: #FFFFFF;
+  --surface-2: #E3E8EC;
+  --ink: #13202A;
+  --muted: #586774;
+  --line: #D2D9DF;
+  --accent: #F2B705;        /* yellow-room light used in litho bays */
+  --accent-ink: #855700;
+  --accent-fg: #1B1400;
+  --accent-soft: #FFF1C2;
+  --up: #1D7F53;
+  --down: #B83A26;
+  --info: #2D63C8;
+  --stage-research: #8A5CC9;
+  --stage-pilot: #2D63C8;
+  --stage-ramp: #C27A00;
+  --stage-prod: #1D7F53;
+  --shadow: 0 1px 2px rgba(19,32,42,.06), 0 6px 20px rgba(19,32,42,.06);
+  --f-display: "Chakra Petch", "Bahnschrift", "Segoe UI", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --r: 14px;
+  --nav-h: 64px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C1217; --surface: #141C23; --surface-2: #1B252E; --ink: #E5EBEF; --muted: #93A2AE; --line: #26323C;
+    --accent: #F5C02E; --accent-ink: #F5C02E; --accent-fg: #1B1400; --accent-soft: #2E2610;
+    --up: #45C08A; --down: #F0735C; --info: #6E9BF0;
+    --stage-research: #B48CF0; --stage-pilot: #6E9BF0; --stage-ramp: #F0A93A; --stage-prod: #45C08A;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0C1217; --surface: #141C23; --surface-2: #1B252E; --ink: #E5EBEF; --muted: #93A2AE; --line: #26323C;
+  --accent: #F5C02E; --accent-ink: #F5C02E; --accent-fg: #1B1400; --accent-soft: #2E2610;
+  --up: #45C08A; --down: #F0735C; --info: #6E9BF0;
+  --stage-research: #B48CF0; --stage-pilot: #6E9BF0; --stage-ramp: #F0A93A; --stage-prod: #45C08A;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 15px/1.55 var(--f-body);
+  -webkit-tap-highlight-color: transparent;
+  padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 16px);
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+a { color: var(--info); }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: .01em; }
+h2 { font-size: 1.35rem; font-weight: 600; }
+h3 { font-size: 1.05rem; font-weight: 600; }
+p { margin: 0; }
+.mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* Top bar */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 12px; padding-block: 10px; }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.brand svg { flex: none; }
+.brand b { font-family: var(--f-display); font-size: 1.25rem; font-weight: 700; letter-spacing: .02em; }
+.brand small { display: block; font-family: var(--f-mono); font-size: .7rem; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.search { flex: 1; display: flex; align-items: center; gap: 8px; background: var(--surface-2); border-radius: 999px; padding: 6px 12px; min-width: 0; }
+.search input { border: 0; background: transparent; outline: none; width: 100%; min-width: 0; }
+.icon-btn { border: 0; background: var(--surface-2); width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; cursor: pointer; flex: none; }
+@media (max-width: 560px) { .brand small { display: none; } .brand b { font-size: 1.1rem; } }
+
+/* Press feedback (visual half of the haptics) */
+.tap { transition: transform .12s ease, background-color .15s ease, box-shadow .15s ease; }
+.tap:active { transform: scale(.97); }
+.pulse { animation: pulse .35s ease; }
+@keyframes pulse { 0% { transform: scale(1); } 40% { transform: scale(1.18); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .tap, .tap:active { transition: none; transform: none; } .pulse { animation: none; } .sheet-panel { transition: none !important; } }
+
+/* Views */
+main { padding-block: 18px 8px; }
+.view { display: grid; gap: 22px; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.eyebrow { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+/* Briefing hero */
+.brief { background: var(--ink); color: var(--bg); border-radius: var(--r); padding: 20px; display: grid; gap: 14px; position: relative; overflow: hidden; }
+.brief::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%;
+  background: repeating-linear-gradient(0deg, transparent 0 9px, color-mix(in srgb, var(--accent) 35%, transparent) 9px 10px),
+              repeating-linear-gradient(90deg, transparent 0 9px, color-mix(in srgb, var(--accent) 35%, transparent) 9px 10px);
+  opacity: .5; pointer-events: none; }
+.brief h1 { font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; max-width: 22ch; }
+.brief .eyebrow { color: var(--accent); }
+.brief ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; max-width: 70ch; position: relative; z-index: 1; }
+.brief li { display: grid; grid-template-columns: 14px 1fr; gap: 8px; }
+.brief li::before { content: ""; width: 8px; height: 8px; margin-top: 8px; background: var(--accent); border-radius: 2px; }
+
+/* Chips */
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; border: 1px solid var(--line); background: var(--surface); padding: 6px 13px; border-radius: 999px; cursor: pointer; font-size: .88rem; white-space: nowrap; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+/* Cards */
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.card h3 { font-size: 1.02rem; line-height: 1.35; }
+.meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .78rem; color: var(--muted); }
+.tag { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); color: var(--ink); }
+.tag.labs { background: color-mix(in srgb, var(--stage-research) 18%, transparent); }
+.tag.industry { background: color-mix(in srgb, var(--info) 16%, transparent); }
+.tag.innovation { background: var(--accent-soft); }
+.tag.policy { background: color-mix(in srgb, var(--up) 16%, transparent); }
+.tag.markets { background: color-mix(in srgb, var(--down) 15%, transparent); }
+.why { font-size: .9rem; border-left: 3px solid var(--accent); padding-left: 10px; color: var(--ink); }
+.actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: auto; padding-top: 4px; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 7px 12px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; font-size: .86rem; text-decoration: none; color: var(--ink); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); font-weight: 600; }
+.btn.ghost { border-color: transparent; background: transparent; color: var(--muted); }
+.save[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }
+.save[aria-pressed="true"] svg { fill: currentColor; }
+
+/* Tech radar */
+.radar { display: grid; gap: 10px; }
+.radar-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr); gap: 12px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; cursor: pointer; text-align: left; width: 100%; }
+.track { position: relative; height: 26px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
+.track span { background: var(--surface-2); border-radius: 4px; font: 500 .62rem var(--f-mono); color: var(--muted); display: grid; place-items: center; text-transform: uppercase; letter-spacing: .04em; }
+.track span.on { color: #fff; }
+.radar-row small { display: block; color: var(--muted); font-size: .8rem; }
+@media (max-width: 560px) { .radar-row { grid-template-columns: 1fr; } }
+
+/* KPI tiles + chart */
+.kpis { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; display: grid; gap: 4px; }
+.kpi b { font: 600 1.6rem var(--f-display); font-variant-numeric: tabular-nums; }
+.kpi .delta-up { color: var(--up); font-size: .85rem; }
+.kpi .delta-down { color: var(--down); font-size: .85rem; }
+.kpi a { font-size: .75rem; }
+.chart-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; }
+.chart-card svg text { fill: var(--muted); font-family: var(--f-mono); font-size: 11px; }
+.chart-card svg .val { fill: var(--ink); font-weight: 500; }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: .9rem; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 500 .72rem var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: var(--surface-2); }
+tr:last-child td { border-bottom: 0; }
+.ticker { font-family: var(--f-mono); font-weight: 600; }
+.disclaimer { font-size: .8rem; color: var(--muted); }
+
+/* Segmented control */
+.seg { display: inline-flex; background: var(--surface-2); border-radius: 12px; padding: 4px; gap: 4px; max-width: 100%; overflow-x: auto; }
+.seg button { border: 0; background: transparent; padding: 8px 14px; border-radius: 9px; cursor: pointer; white-space: nowrap; font-weight: 500; font-size: .9rem; }
+.seg button[aria-selected="true"] { background: var(--surface); box-shadow: var(--shadow); }
+
+/* Equipment cards */
+.equip { cursor: pointer; text-align: left; }
+.equip .glyph { width: 44px; height: 44px; border-radius: 10px; background: var(--accent-soft); display: grid; place-items: center; color: var(--accent-ink); }
+.equip .row { display: flex; gap: 12px; align-items: center; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: .88rem; }
+.kv dt { color: var(--muted); font-family: var(--f-mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; padding-top: 2px; }
+.kv dd { margin: 0; }
+
+/* Process flow */
+.flow { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+@media (max-width: 760px) { .flow { grid-template-columns: 1fr; } }
+.xsec { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; }
+.xsec svg { width: 100%; height: auto; display: block; }
+.steps { display: flex; gap: 6px; flex-wrap: wrap; }
+.steps button { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; font: 500 .8rem var(--f-mono); }
+.steps button[aria-current="step"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+.steps button.done { background: var(--surface-2); }
+input[type=range] { width: 100%; accent-color: var(--accent); }
+
+/* Business */
+.roadmap { display: grid; gap: 10px; counter-reset: s; }
+.rstep { display: grid; grid-template-columns: 34px 1fr; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.rstep .num { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font: 600 .85rem var(--f-mono); cursor: pointer; background: var(--surface); }
+.rstep.done .num { background: var(--up); border-color: var(--up); color: #fff; }
+.rstep.done h3 { text-decoration: line-through; text-decoration-color: var(--muted); }
+.progress { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.progress i { display: block; height: 100%; background: var(--up); width: 0; transition: width .3s ease; }
+.calc { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 760px) { .calc { grid-template-columns: 1fr; } }
+.field { display: grid; gap: 4px; }
+.field label { font-size: .82rem; color: var(--muted); display: flex; justify-content: space-between; }
+.field label output { color: var(--ink); font-family: var(--f-mono); }
+.result-big { font: 700 2rem var(--f-display); font-variant-numeric: tabular-nums; }
+.wafer-viz { width: 100%; max-width: 260px; aspect-ratio: 1; margin: 0 auto; display: block; }
+
+/* Jobs */
+.job .loc { font-size: .85rem; color: var(--muted); }
+.roles { display: flex; gap: 6px; flex-wrap: wrap; }
+.roles span { font-size: .78rem; background: var(--surface-2); padding: 2px 8px; border-radius: 6px; }
+
+/* Saved */
+.empty { text-align: center; padding: 40px 16px; background: var(--surface); border: 1px dashed var(--line); border-radius: var(--r); display: grid; gap: 8px; justify-items: center; }
+.saved-item textarea { width: 100%; min-height: 60px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: var(--bg); resize: vertical; font-size: .88rem; }
+
+/* Bottom nav */
+.tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: var(--surface); border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom, 0px); padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
+.tabs .inner { max-width: 720px; margin: 0 auto; display: grid; grid-template-columns: repeat(6, 1fr); height: var(--nav-h); }
+.tabs button { border: 0; background: transparent; display: grid; place-items: center; align-content: center; gap: 3px; cursor: pointer; color: var(--muted); font-size: .7rem; font-weight: 500; position: relative; }
+.tabs button[aria-current="page"] { color: var(--ink); }
+.tabs button[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 28%; right: 28%; height: 3px; border-radius: 0 0 3px 3px; background: var(--accent); }
+.badge { position: absolute; top: 8px; right: calc(50% - 20px); min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: var(--accent); color: var(--accent-fg); font: 600 .62rem/16px var(--f-mono); text-align: center; }
+
+/* Sheet */
+.sheet { position: fixed; inset: 0; z-index: 40; display: grid; align-items: end; justify-items: center; }
+.sheet-bg { position: absolute; inset: 0; background: rgba(5,10,14,.5); }
+.sheet-panel { position: relative; width: min(760px, 100%); max-height: 88vh; overflow-y: auto; background: var(--surface); border-radius: 20px 20px 0 0;
+  padding: 10px max(18px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px));
+  transform: translateY(0); transition: transform .25s ease; display: grid; gap: 16px; }
+.sheet-panel.enter { transform: translateY(100%); }
+.grab { width: 44px; height: 5px; border-radius: 99px; background: var(--line); margin: 0 auto 2px; }
+.sheet-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.sheet h2 { font-size: 1.4rem; }
+.sheet section { display: grid; gap: 8px; }
+.sheet ol, .sheet ul { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+.ask { display: grid; gap: 8px; background: var(--surface-2); border-radius: 12px; padding: 12px; }
+.ask-row { display: flex; gap: 8px; }
+.ask-row input { flex: 1; min-width: 0; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: var(--surface); }
+.answer { white-space: pre-wrap; font-size: .92rem; }
+.quiz { display: grid; gap: 6px; }
+.quiz button { text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 9px 12px; cursor: pointer; }
+.quiz button.right { border-color: var(--up); background: color-mix(in srgb, var(--up) 14%, var(--surface)); }
+.quiz button.wrong { border-color: var(--down); background: color-mix(in srgb, var(--down) 12%, var(--surface)); }
+
+/* Toast + settings */
+.toast { position: fixed; left: 50%; bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 14px); transform: translateX(-50%); z-index: 50; background: var(--ink); color: var(--bg); padding: 9px 16px; border-radius: 99px; font-size: .88rem; box-shadow: var(--shadow); max-width: calc(100% - 32px); }
+.menu { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); top: 58px; z-index: 30; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); padding: 14px; display: grid; gap: 12px; width: 260px; }
+.switch { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.switch input { width: 40px; height: 22px; accent-color: var(--accent); }
+.note-strip { font-size: .8rem; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--up); display: inline-block; }
+.live-list { list-style:none; margin:0 0 8px; padding:0; display:flex; flex-direction:column; gap:2px; }
+.live-list li { padding:9px 0; border-bottom:1px solid var(--line); display:flex; flex-direction:column; gap:3px; }
+.live-list a { color:inherit; text-decoration:none; font-weight:500; line-height:1.35; }
+.live-list a:hover { color:var(--accent); }
+#liveStocks { margin-bottom:14px; } #liveStocks .kpi { text-decoration:none; color:inherit; }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <circle cx="17" cy="17" r="15.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M5 26 L29 26" stroke="currentColor" stroke-width="2"/>
+        <g fill="var(--accent)"><rect x="9" y="9" width="5" height="5" rx="1"/><rect x="15" y="9" width="5" height="5" rx="1"/><rect x="21" y="9" width="4" height="5" rx="1"/><rect x="9" y="15" width="5" height="5" rx="1"/><rect x="15" y="15" width="5" height="5" rx="1"/><rect x="21" y="15" width="4" height="5" rx="1"/></g>
+      </svg>
+      <div><b>Waferline</b><small id="todayLabel">Semiconductor briefing</small></div>
+    </div>
+    <label class="search" for="q">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search news, tools, jobs, papers" autocomplete="off">
+    </label>
+    <button class="icon-btn tap" id="settingsBtn" aria-label="Settings" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+    </button>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <div class="switch"><label for="hapticsToggle">Haptic feedback</label><input type="checkbox" id="hapticsToggle" checked></div>
+    <div class="field">
+      <label for="themeSel">Theme</label>
+      <select id="themeSel" class="btn"><option value="system">Match system</option><option value="light">Light</option><option value="dark">Dark</option></select>
+    </div>
+    <a class="btn tap" id="liveLink" href="https://claude.ai/artifact/CC9QMsCid8i26771o2r6JW" target="_blank" rel="noopener" hidden>Open live version (updates daily)</a>
+    <p class="muted" style="font-size:.78rem">Vibration works on Android phones. On iPhone and desktop you get the visual press response only.</p>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <!-- TODAY -->
+  <section class="view" id="v-today" data-view="today">
+    <div class="brief">
+      <span class="eyebrow" id="briefDate">Daily briefing</span>
+      <h1>US fab plans shift as AI worries weigh on chip stocks</h1>
+      <ul id="briefList"></ul>
+    </div>
+    <div class="section-head">
+      <h2>News & lab updates</h2>
+      <span class="note-strip"><span class="live-dot"></span><span id="feedStamp"></span></span>
+    </div>
+    <div class="chips" id="catChips" role="group" aria-label="Filter by category"></div>
+    <div class="chips" id="regionChips" role="group" aria-label="Filter by region"></div>
+    <div class="grid" id="newsGrid"></div>
+
+    <div class="section-head">
+      <div><h2>Innovation radar</h2><p class="muted">Where each technology sits between the lab and the fab. Tap a row for details.</p></div>
+    </div>
+    <div class="radar" id="radar"></div>
+  </section>
+
+  <!-- MARKETS -->
+  <section class="view" id="v-markets" data-view="markets" hidden>
+    <div class="section-head"><h2>Markets & earnings</h2><span class="eyebrow">Week of 19 Oct 2026</span></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="chart-card">
+      <div class="section-head"><h3>TSMC quarterly revenue, US$ billions</h3><span class="eyebrow">Q4 = guidance midpoint</span></div>
+      <div id="tsmcChart"></div>
+      <p class="disclaimer">Q3'25 and Q2'26 are derived from the growth rates TSMC reported with Q3'26 (+41.2% YoY, +16.2% QoQ).</p>
+    </div>
+    <div class="section-head"><h2>Watchlist</h2><span class="muted" style="font-size:.85rem">Tap a ticker for a live quote</span></div>
+    <div class="chips" id="segChips" role="group" aria-label="Filter by segment"></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Ticker</th><th>Company</th><th>Segment</th><th>Latest catalyst</th><th></th></tr></thead>
+      <tbody id="watchBody"></tbody>
+    </table></div>
+    <div class="section-head"><h2>Upcoming events</h2></div>
+    <div class="grid" id="events"></div>
+    <p class="disclaimer">Waferline is a news and learning tool, not a licensed financial adviser, and nothing here is investment advice. Figures come from the linked company releases and press reports as of 24 Oct 2026; check a live quote before acting on any number.</p>
+  </section>
+
+  <!-- JOBS -->
+  <section class="view" id="v-jobs" data-view="jobs" hidden>
+    <div class="section-head"><h2>Fab jobs & hiring hubs</h2><span class="eyebrow">Fabrication · equipment · R&D</span></div>
+    <div class="chips" id="jobChips" role="group" aria-label="Filter jobs by region"></div>
+    <div class="grid" id="jobsGrid"></div>
+    <div class="section-head"><div><h2>Roles inside a fab</h2><p class="muted">What each job does day to day, and what to study for it.</p></div></div>
+    <div class="grid" id="rolesGrid"></div>
+  </section>
+
+  <!-- PAPERS -->
+  <section class="view" id="v-papers" data-view="papers" hidden>
+    <div class="section-head"><h2>Paper publications</h2><span class="eyebrow">Peer-reviewed & preprints</span></div>
+    <div class="chips" id="paperChips" role="group" aria-label="Filter papers by topic"></div>
+    <div class="grid" id="papersGrid"></div>
+    <div class="section-head"><h2>Where the field publishes</h2></div>
+    <div class="grid" id="venues"></div>
+  </section>
+
+  <!-- LEARN -->
+  <section class="view" id="v-learn" data-view="learn" hidden>
+    <div class="section-head">
+      <h2>Learn</h2>
+      <div class="seg" role="tablist" id="learnTabs">
+        <button role="tab" data-l="equip" aria-selected="true">Fab equipment</button>
+        <button role="tab" data-l="flow" aria-selected="false">Process flow</button>
+        <button role="tab" data-l="biz" aria-selected="false">Start a company</button>
+      </div>
+    </div>
+
+    <div id="l-equip" class="view">
+      <p class="muted" style="max-width:70ch">Every chip passes through these tools hundreds of times. Open one to see its physics, how it runs, what is new about it, and who builds it. Each has a quick self-check.</p>
+      <div class="grid" id="equipGrid"></div>
+    </div>
+
+    <div id="l-flow" class="view" hidden>
+      <p class="muted" style="max-width:70ch">Step through one pass of the front-end loop and watch the wafer cross-section change. Real chips repeat steps 3 to 12 for each of 60 to 100+ mask layers.</p>
+      <div class="flow">
+        <div class="xsec">
+          <div id="xsecSvg"></div>
+          <input type="range" id="flowRange" min="0" max="12" value="0" aria-label="Process step">
+          <div class="steps" id="flowSteps"></div>
+        </div>
+        <div class="card" id="flowCard"></div>
+      </div>
+    </div>
+
+    <div id="l-biz" class="view" hidden>
+      <div class="section-head"><div><h2>How chip companies make money</h2><p class="muted">Seven business models, from a two-person design shop to a $20B fab.</p></div></div>
+      <div class="grid" id="bizModels"></div>
+
+      <div class="section-head"><div><h2>Your startup roadmap</h2><p class="muted">The path most fabless chip startups follow. Tick steps as you complete them; progress is saved.</p></div>
+        <span class="mono" id="roadPct">0%</span></div>
+      <div class="progress"><i id="roadBar"></i></div>
+      <div class="roadmap" id="roadmap"></div>
+
+      <div class="section-head"><div><h2>Die cost calculator</h2><p class="muted">The unit economics behind every chip business: dies per wafer, yield, and cost per good die.</p></div></div>
+      <div class="card calc">
+        <div style="display:grid;gap:14px">
+          <div class="field"><label for="cDie">Die area <output id="oDie"></output></label><input type="range" id="cDie" min="5" max="800" value="100"></div>
+          <div class="field"><label for="cD0">Defect density D₀ <output id="oD0"></output></label><input type="range" id="cD0" min="0.02" max="0.5" step="0.01" value="0.1"></div>
+          <div class="field"><label for="cWafer">Processed wafer cost <output id="oWafer"></output></label><input type="range" id="cWafer" min="2000" max="35000" step="500" value="17000"></div>
+          <div class="field"><label for="cDiam">Wafer diameter</label>
+            <select id="cDiam" class="btn"><option value="300">300 mm</option><option value="200">200 mm</option></select></div>
+          <p class="disclaimer">Wafer prices are illustrative: mature 200 mm wafers run a few thousand dollars; leading-edge 300 mm wafers are widely reported in the US$15k–30k range. Yield uses the Poisson model Y = e<sup>−A·D₀</sup>.</p>
+        </div>
+        <div style="display:grid;gap:10px;align-content:start">
+          <svg class="wafer-viz" id="waferViz" viewBox="0 0 200 200" role="img" aria-label="Wafer map of good and failing dies"></svg>
+          <div class="kv">
+            <dt>Gross dies</dt><dd class="mono" id="rGross"></dd>
+            <dt>Yield</dt><dd class="mono" id="rYield"></dd>
+            <dt>Good dies</dt><dd class="mono" id="rGood"></dd>
+          </div>
+          <div><span class="eyebrow">Cost per good die</span><div class="result-big" id="rCost"></div></div>
+        </div>
+      </div>
+
+      <div class="section-head"><h2>Funding & programs</h2></div>
+      <div class="grid" id="funding"></div>
+    </div>
+  </section>
+
+  <!-- SAVED -->
+  <section class="view" id="v-saved" data-view="saved" hidden>
+    <div class="section-head"><h2>Saved</h2><span class="note-strip" id="syncNote"></span></div>
+    <div class="chips" id="savedChips" role="group" aria-label="Filter saved items"></div>
+    <div class="grid" id="savedGrid"></div>
+  </section>
+
+  <!-- SEARCH -->
+  <section class="view" id="v-search" hidden>
+    <div class="section-head"><h2 id="searchTitle">Results</h2></div>
+    <div class="grid" id="searchGrid"></div>
+  </section>
+</main>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="inner" id="tabBar"></div>
+</nav>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-bg" id="sheetBg"></div>
+  <div class="sheet-panel enter" id="sheetPanel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+/* ---------- DATA (compiled 24 Oct 2026 from linked sources) ---------- */
+const FEED_DATE = "2026-10-24";
+
+const NEWS = [
+  { id:"n-tsmc-texas", cat:"industry", region:"Americas", date:"2026-10-23",
+    title:"TSMC sends a team to scout Texas for more US capacity",
+    summary:"Chairman C.C. Wei confirmed a team is assessing expansion options in Texas while TSMC keeps building in Arizona. DigiTimes also reports talks on cooperating with Tesla's Terafab, on condition that TSMC keeps operational control.",
+    why:"A second US state would spread TSMC's American fabs, and fab jobs, beyond Phoenix.",
+    src:"DigiTimes", url:"https://digitimes.com/news/a20261023PD211/tsmc-texas-expansion-development-supply-chain.html" },
+  { id:"n-skh-solidigm", cat:"industry", region:"Asia", date:"2026-10-23",
+    title:"SK hynix halts review of a US IPO for Solidigm, but still needs a US fab",
+    summary:"SK hynix stopped reviewing a pre-IPO round and a later US listing for its SSD unit Solidigm, citing market conditions and its share price. It said Solidigm still needs new local production facilities and it is weighing other options, including direct investment.",
+    why:"How SK hynix pays for a US memory fab is now the open question in its American expansion.",
+    src:"The Korea Herald", url:"https://www.koreaherald.com/article/10912278" },
+  { id:"n-rapidus-2nm", cat:"industry", region:"Asia", date:"2026-10-23",
+    title:"Rapidus says 2nm mass production is still on track for late 2027",
+    summary:"Chairman Tetsuro Higashi said Rapidus remains broadly on track to start 2nm mass production in the second half of 2027. DigiTimes reports the company is courting US AI customers.",
+    why:"Japan's return to leading-edge logic depends on landing outside customers before volume starts.",
+    src:"DigiTimes", url:"https://digitimes.com/news/a20261023PD228/rapidus-production-2nm-chairman-investment.html" },
+  { id:"n-semi-week", cat:"markets", region:"Americas", date:"2026-10-23",
+    title:"Chip ETFs end a volatile week lower on AI spending worries",
+    summary:"The VanEck semiconductor ETF (SMH) rose 0.7% on Friday but finished the week down about 4.6%. Worries about rising AI spending outweighed record results from TSMC, ASML and Lam.",
+    why:"Sentiment, not demand, is moving chip stocks right now; the reported results keep beating.",
+    src:"GuruFocus", url:"https://www.gurufocus.com/news/9140538/semiconductor-etfs-smh-and-soxx-face-weekly-declines-amid-sector-volatility" },
+  { id:"n-mp-summit", cat:"policy", region:"India", date:"2026-10-23",
+    title:"Madhya Pradesh chip summit draws over ₹5,800 crore in proposals",
+    summary:"The two-day MP Semiconductor Summit opened in Indore on 23 Oct. ANI reports over ₹5,800 crore in investment proposals, plus land allotment letters to five companies worth ₹9,625 crore, with more than 10,000 jobs expected.",
+    why:"India's chip push is spreading beyond Gujarat and Assam as more states compete for OSAT and design units.",
+    src:"ANI via LatestLY", url:"https://www.latestly.com/agency-news/india-news-mp-receives-rs-5800-crore-investment-proposals-at-indores-semiconductor-summit-2026-over-10000-jobs-expected-7654982.html" },
+  { id:"n-eu-chips2", cat:"policy", region:"Europe", date:"2026-10-22",
+    title:"EU states to examine a new Chips Act 2.0 compromise on 29 Oct",
+    summary:"Agence Europe says the text now under discussion is the first compromise on the regulation's third pillar. Experts from the 27 member states will examine a new Irish presidency compromise on 29 Oct.",
+    why:"Chips Act 2.0 will shape how Europe funds its next fabs and pilot lines, but it is not law yet.",
+    src:"Agence Europe", url:"https://agenceurope.eu/en/bulletin/article/13966/26/chips-act-clarification-on-latest-working-text-from-irish-presidency-of-eu-council" },
+  { id:"n-lam-q3", cat:"industry", region:"Americas", date:"2026-10-21",
+    title:"Lam Research posts record $8.22B quarter but says supply limits held back its outlook",
+    summary:"Revenue rose 54% year over year and operating margin passed 40% for the first time. Lam guided the December quarter to $8.6B and said the figure would have been higher without near-term supply chain constraints.",
+    why:"Even tool makers are now capacity-constrained, which can slow how fast new fabs get equipped.",
+    src:"Stock Titan (Lam release)", url:"https://www.stocktitan.net/news/LRCX/lam-research-corporation-reports-financial-results-for-the-quarter-1vsrjd00a60b.html" },
+  { id:"n-sox-lam", cat:"markets", region:"Americas", date:"2026-10-22",
+    title:"Chip stocks drop after Lam flags supply chain constraints",
+    summary:"Lam fell as much as 10% before the open on 22 Oct. Applied Materials, Intel, Marvell, Broadcom, ASML, Nvidia and Qualcomm also traded lower, on top of existing worries about AI funding.",
+    why:"Strong results are not enough right now; investors are punishing any hint of limits on growth.",
+    src:"Yahoo Finance", url:"https://finance.yahoo.com/markets/article/chip-stocks-fall-as-equipment-maker-lam-research-cites-supply-chain-constraints-130648719.html" },
+  { id:"n-txn-q3", cat:"markets", region:"Americas", date:"2026-10-21",
+    title:"Texas Instruments revenue up 28% to $6.06B as analog demand broadens",
+    summary:"TI's CEO cited continued growth in industrial, automotive and data center. Net income rose 78% to $2.43B, and TI guided Q4 revenue to $5.80–6.30B.",
+    why:"Analog and power chips lagged the AI boom; a broad TI recovery means the mature-node side of the industry is turning up too.",
+    src:"TI release via Yahoo Finance", url:"https://finance.yahoo.com/markets/stocks/articles/ti-reports-third-quarter-2026-200100965.html" },
+  { id:"n-micron-hbm-road", cat:"innovation", region:"Americas", date:"2026-10-21",
+    title:"Micron plans a new HBM generation every year, reaching HBM6 in 2030",
+    summary:"At a webinar, Micron's CTO laid out HBM4 in 2026, HBM4E in 2027, HBM5 in 2028, HBM5E in 2029 and HBM6 in 2030. Micron said it will stay with its 6F² DRAM cell and develop 3D DRAM rather than follow CXMT's 4F² approach.",
+    why:"A yearly HBM cadence means memory fabs, packaging lines and AI chip roadmaps all have to move in lockstep.",
+    src:"Tech Times", url:"https://www.techtimes.com/articles/329350/20261022/micron-maps-annual-hbm-advances-2030-rejects-chinese-density-workaround.htm" },
+  { id:"n-micron-strike", cat:"industry", region:"Asia", date:"2026-10-22",
+    title:"Micron Taoyuan union starts a 24-hour warning strike over profit-sharing",
+    summary:"Eleven union officials walked out on 22 Oct after Micron signed a separate deal with its Taichung union. The Taoyuan union wants 15% of operating profit shared with staff; talks resume on 23 Oct.",
+    why:"AI memory profits are now driving labour disputes in the fabs that make HBM.",
+    src:"Focus Taiwan", url:"https://focustaiwan.tw/business/202610220016" },
+  { id:"n-hbm-share", cat:"markets", region:"Asia", date:"2026-10-22",
+    title:"Bernstein estimates Samsung passed SK hynix in Q3 HBM revenue",
+    summary:"Based on export data, Bernstein puts Samsung's Q3 HBM revenue at about $8.7B and SK hynix's at about $7.6B. These are estimates; SK hynix reports on 28 Oct.",
+    why:"If confirmed, Samsung has caught up after trailing SK hynix in HBM share earlier in 2026.",
+    src:"Investing.com", url:"https://www.investing.com/news/stock-market-news/bernstein-says-samsung-overtook-sk-hynix-in-hbm-revenue-in-3q26-93CH-4965188" },
+  { id:"n-tw-export", cat:"policy", region:"Asia", date:"2026-10-16",
+    title:"Taiwan will add advanced chips and AI servers to its export control list",
+    summary:"Taiwan's economics minister linked the move to its 2026 trade agreement with the US. Unauthorised shipments could bring criminal charges; no start date has been set.",
+    why:"Export rules for AI hardware are now set by chip-making countries, not only by the US.",
+    src:"Taiwan News", url:"https://www.taiwannews.com.tw/news/6459737" },
+  { id:"n-tsmc-q3", cat:"industry", region:"Asia", date:"2026-10-15",
+    title:"TSMC beats guidance: Q3 revenue US$46.7B, Q4 guided to US$52.3–54.3B",
+    summary:"Revenue rose 41.2% year over year and 16.2% over the quarter. Gross margin was 66.4%, down 1.3 points as the 2nm ramp dilutes margins. HPC, mostly AI accelerators, was 68% of revenue.",
+    why:"The clearest signal that AI chip demand is still accelerating. Watch N2 ramp costs eating into margin.",
+    src:"TSMC press release", url:"https://pr.tsmc.com/english/news/3346" },
+  { id:"n-asml-q3", cat:"industry", region:"Europe", date:"2026-10-14",
+    title:"ASML posts record €11.7B quarter and raises 2026 outlook to €44–45B",
+    summary:"Customers told ASML they expect chip supply shortages to last at least through 2028. One High-NA EUV system was in the quarter's EUV sales, and ASML is weighing capacity beyond its 2027–28 expansion.",
+    why:"Lithography orders lead fab capacity by 1–2 years, so this is a forward look at 2027–28 output.",
+    src:"MarketBeat call summary", url:"https://www.marketbeat.com/instant-alerts/transcript-what-asml-asml-said-on-its-q3-earnings-call-2026-10-14/" },
+  { id:"n-sam-modem", cat:"industry", region:"Asia", date:"2026-10-21",
+    title:"Samsung moves its M2800 modem to 2nm to free 4nm lines for HBM base dies",
+    summary:"With 4nm capacity fully booked, Samsung is shifting the modem to SF2 so 4nm wafers can go to the logic base dies that sit under HBM4 memory stacks.",
+    why:"HBM4 base dies are now made on logic processes, which pulls foundry and memory businesses together.",
+    src:"DigiTimes", url:"https://digitimes.com/news/a20261021PD228/samsung-4nm-hbm-modem-capacity.html" },
+  { id:"n-ibm-siemens", cat:"labs", region:"Americas", date:"2026-10-14",
+    title:"IBM Research and Siemens team up to make nanostack transistors manufacturable",
+    summary:"IBM showed its nanostack transistor architecture was viable earlier in 2026. The new work pairs it with Siemens EDA, process simulation and lithography optimisation to build the design and manufacturing tools it needs.",
+    why:"New transistor architectures stall without EDA support. This is the step that turns a lab device into a design kit.",
+    src:"IBM Newsroom", url:"https://newsroom.ibm.com/2026-10-14-ibm-and-siemens-collaborate-on-research-to-advance-nanostack-architecture" },
+  { id:"n-imec-nvidia", cat:"labs", region:"Europe", date:"2026-10-12",
+    title:"imec and NVIDIA put GPUs and AI to work on lithography",
+    summary:"The joint work covers AI de-noising of CD-SEM images and GPU-accelerated OPC. Their preprint reports a 57× speed-up from cuLitho, plus a 35% wider process window and 19% better edge placement error in silicon tests at imec.",
+    why:"Computational lithography is one of the biggest compute jobs in a fab. Faster OPC means faster mask tape-outs.",
+    src:"imec", url:"https://www.imec-int.com/en/articles/advancing-lithography-through-ai-and-accelerated-computing" },
+  { id:"n-gf-chips", cat:"policy", region:"Americas", date:"2026-10-16",
+    title:"GlobalFoundries' CHIPS award reworked around photonics and packaging",
+    summary:"The amended award supports a $5B investment in New York and Vermont. $955M is redirected toward silicon photonics, SiGe and advanced packaging.",
+    why:"US subsidy money is following AI networking (optics) and packaging, not only leading-edge logic.",
+    src:"DigiTimes weekly roundup", url:"https://www.digitimes.com/news/a20261019VL200/2026-capacity-fab-production-intel.html" }
+];
+
+const CATS = [["all","All"],["industry","Industry"],["labs","R&D labs"],["innovation","Innovation"],["policy","Policy"],["markets","Markets"]];
+
+const RADAR = [
+  { id:"r-gaa", name:"Gate-all-around nanosheets", stage:3, note:"In volume: TSMC N2, Intel 18A RibbonFET, Samsung SF2.", detail:"Nanosheet transistors wrap the gate around stacked silicon ribbons, giving better electrostatic control than FinFETs at the same footprint. Every leading foundry now ships them; the next step is the forksheet and then CFET." },
+  { id:"r-bspd", name:"Backside power delivery", stage:3, note:"Intel PowerVia ships in 18A; TSMC A16 Super Power Rail follows.", detail:"Power wires move under the transistors, through the thinned wafer, so the front-side metal stack carries only signals. This cuts voltage droop and frees routing space. It needs wafer bonding and extreme thinning." },
+  { id:"r-hna", name:"High-NA EUV (0.55 NA)", stage:1, note:"ASML shipping systems; Intel targets 14A.", detail:"Raising numerical aperture from 0.33 to 0.55 prints about 8 nm features in one exposure instead of double patterning. Anamorphic optics halve the exposure field, so large dies need stitching." },
+  { id:"r-hbm4", name:"HBM4 memory stacks", stage:2, note:"Ramping; HBM4E shown by SK hynix, Micron targets it for 2027.", detail:"HBM4 doubles the interface to 2048 bits. Its base die moves to logic processes (TSMC, Samsung 4nm), which is why foundry capacity now matters for memory." },
+  { id:"r-hybrid", name:"Hybrid bonding (Cu–Cu)", stage:2, note:"In production for 3D cache and image sensors; spreading to HBM and logic stacks.", detail:"Copper pads bond directly with oxide-to-oxide fusion, no solder bumps, reaching pitches below 10 µm. It needs CMP flatness at the nanometre level and particle-free bonding." },
+  { id:"r-cpo", name:"Co-packaged optics", stage:2, note:"First AI switch products shipping.", detail:"Optical engines sit in the same package as the switch chip, replacing power-hungry pluggable transceivers. Silicon photonics fabs (GlobalFoundries, TSMC COUPE) are scaling up." },
+  { id:"r-glass", name:"Glass core substrates", stage:1, note:"Pilot lines at Intel and substrate makers.", detail:"Glass replaces organic package cores for flatter, more stable substrates with finer through-glass vias, which suits very large AI packages." },
+  { id:"r-cfet", name:"CFET (stacked n/p transistors)", stage:0, note:"Research at imec, TSMC, Intel; expected after 2030.", detail:"A complementary FET stacks the nMOS on top of the pMOS, shrinking a standard cell by up to about half. Monolithic and sequential integration routes are both under study." },
+  { id:"r-2d", name:"2D-material channels", stage:0, note:"Lab devices in MoS₂, WSe₂; p-type is the hard part.", detail:"Atom-thin semiconductors keep gate control at channel lengths where silicon fails. Key problems: contact resistance, p-type doping, and wafer-scale growth. See the Papers tab for 2026 results." },
+  { id:"r-fefet", name:"3D ferroelectric memory", stage:0, note:"imec 5-layer vertical FeFET stack (VLSI 2026).", detail:"Hafnium-zirconium oxide ferroelectrics are CMOS compatible and could stack like 3D NAND at lower voltage." }
+];
+const STAGES = ["Research","Pilot","Ramping","Production"];
+const STAGE_VARS = ["--stage-research","--stage-pilot","--stage-ramp","--stage-prod"];
+
+const KPIS = [
+  { label:"TSMC Q3'26 revenue", value:"$46.7B", delta:"+41.2% YoY", dir:"up", src:"TSMC", url:"https://pr.tsmc.com/english/news/3346" },
+  { label:"TSMC gross margin", value:"66.4%", delta:"−1.3 pts QoQ (N2 ramp)", dir:"down", src:"TSMC", url:"https://pr.tsmc.com/english/news/3346" },
+  { label:"ASML 2026 sales outlook", value:"€44–45B", delta:"Raised after record Q3", dir:"up", src:"MarketBeat", url:"https://www.marketbeat.com/instant-alerts/transcript-what-asml-asml-said-on-its-q3-earnings-call-2026-10-14/" },
+  { label:"Lam Research Sept-qtr revenue", value:"$8.22B", delta:"+54% YoY; Dec guide $8.6B", dir:"up", src:"Lam via Stock Titan", url:"https://www.stocktitan.net/news/LRCX/lam-research-corporation-reports-financial-results-for-the-quarter-1vsrjd00a60b.html" },
+  { label:"Texas Instruments Q3 revenue", value:"$6.06B", delta:"+28% YoY", dir:"up", src:"TI via Yahoo Finance", url:"https://finance.yahoo.com/markets/stocks/articles/ti-reports-third-quarter-2026-200100965.html" }
+];
+const TSMC_REV = [["Q3'25",33.1,false],["Q2'26",40.2,false],["Q3'26",46.7,true],["Q4'26e",53.3,"guide"]];
+
+const WATCH = [
+  ["NVDA","Nvidia","Fabless","AI accelerators; led the October selloff on AI-financing worries"],
+  ["TSM","TSMC","Foundry","Q4 guide US$52.3–54.3B; team scouting Texas for more US capacity"],
+  ["ASML","ASML","Equipment","Record Q3, 2026 outlook raised to €44–45B"],
+  ["AMAT","Applied Materials","Equipment","Deposition, etch, CMP; GAA and backside power tools"],
+  ["LRCX","Lam Research","Equipment","Record $8.22B quarter; supply limits capped Dec guide at $8.6B"],
+  ["KLAC","KLA","Equipment","Inspection and metrology; process control"],
+  ["INTC","Intel","IDM / Foundry","Q3 results 29 Oct after close; consensus about $16.45B revenue"],
+  ["AVGO","Broadcom","Fabless","Custom AI chips; CEO comments on AI capital constraints"],
+  ["AMD","AMD","Fabless","AI GPUs and CPUs on TSMC nodes"],
+  ["MU","Micron","Memory","HBM roadmap to HBM6 in 2030; Taoyuan union warning strike"],
+  ["GFS","GlobalFoundries","Foundry","CHIPS award amended toward photonics and packaging"],
+  ["SOXX","iShares Semiconductor ETF","Index ETF","Broad basket tracking the sector"]
+];
+const EVENTS = [
+  { title:"Littelfuse Q3 2026 results", date:"28 Oct 2026", body:"Power semiconductors and protection devices.", url:"https://www.businesswire.com/newsroom/industry/technology/semiconductor" },
+  { title:"Cohu Q3 2026 results", date:"28 Oct 2026", body:"Test handlers and inspection; a read on back-end demand.", url:"https://www.businesswire.com/newsroom/industry/technology/semiconductor" },
+  { title:"SK hynix Q3 2026 results", date:"28 Oct 2026 (Korea time)", body:"First hard number to test Bernstein's estimate that Samsung passed SK hynix in HBM revenue.", url:"https://www.tipranks.com/stocks/skhy/earnings" },
+  { title:"Intel Q3 2026 results", date:"29 Oct 2026", body:"After market close; call at 2 p.m. PT. Watch 18A yields and 14A customer news.", url:"https://www.intc.com/news-events/press-releases/detail/1782/intel-to-report-third-quarter-2026-financial-results" },
+  { title:"EU Chips Act 2.0 expert review", date:"29 Oct 2026", body:"Member-state experts examine the Irish presidency's new compromise text.", url:"https://agenceurope.eu/en/bulletin/article/13966/26/chips-act-clarification-on-latest-working-text-from-irish-presidency-of-eu-council" },
+  { title:"IEEE IEDM 2026", date:"Early December", body:"The year's biggest device conference: CFET, 2D channels, backside power papers land here.", url:"https://www.ieee-iedm.org/" }
+];
+
+const JOBS = [
+  { id:"j-tsmc-az", org:"TSMC Arizona", loc:"Phoenix, Arizona, USA", region:"Americas", title:"Fall 2026 engineering hiring", roles:["Process Integration","Yield Excellence","Process Engineer"], body:"Campaign hiring for the Phoenix fabs. The second fab is planned for N3 and N2 and to be running in 2028.", url:"https://ro.careers.tsmc.com/job/Phoenix-Fall-2026-TSMC-Arizona-Engineering-Career-Opportunities-AZ-85001/1366233566/" },
+  { id:"j-esmc", org:"ESMC (TSMC, Bosch, Infineon, NXP)", loc:"Dresden, Germany", region:"Europe", title:"Process Engineer (m/f/d)", roles:["Process Engineer"], body:"Building Europe's TSMC-run fab. Posted May 2026 with an October 2026 start, so check it is still open; similar roles are posted regularly.", url:"https://careers.tsmc.com/en_US/careers/JobDetail/Process-Engineer-m-f-d/16035" },
+  { id:"j-samsung-taylor", org:"Samsung Semiconductor", loc:"Taylor & Austin, Texas, USA", region:"Americas", title:"Taylor fab ramp and Fab 2 build-out", roles:["Process","Equipment","Facilities","Technician"], body:"A 19 Oct report says Samsung plans to start building a second Taylor fab in November 2026 and expects about 1,500 staff on site by the end of 2026. Check Samsung's own careers pages for live postings.", url:"https://jobs.semiconductorjobs.com/blog/samsung-taylor-fab-2-expansion-texas-jobs" },
+  { id:"j-tata", org:"Tata Electronics", loc:"Dholera, Gujarat & Jagiroad, Assam, India", region:"India", title:"Fab and OSAT ramp-up", roles:["Process","Equipment","Facilities","OSAT"], body:"India's first commercial fab (with PSMC) and the Assam assembly and test unit are expected to create over 20,000 jobs.", url:"https://www.tataelectronics.com/" },
+  { id:"j-micron", org:"Micron", loc:"Sanand (India), Boise, Hiroshima, Taichung, New York", region:"Global", title:"Memory fab and ATMP roles", roles:["Process","Equipment","Test","Packaging"], body:"HBM and DRAM expansion across Japan and Taiwan, plus the Sanand assembly and test plant.", url:"https://careers.micron.com/" },
+  { id:"j-intel", org:"Intel", loc:"Chandler AZ, Hillsboro OR, Ireland, Malaysia", region:"Americas", title:"18A and 14A manufacturing", roles:["Process","Yield","Lithography","Packaging"], body:"Fab 52 runs 18A. Note that the Ohio site has slipped to 2030 or later, so its jobs are not hiring at scale yet.", url:"https://jobs.intel.com/" },
+  { id:"j-gf", org:"GlobalFoundries", loc:"Malta NY, Essex VT, Dresden, Singapore", region:"Global", title:"Specialty fab roles", roles:["Process","Photonics","Equipment"], body:"New CHIPS-backed investment focuses on silicon photonics, SiGe and advanced packaging.", url:"https://gf.com/careers/" },
+  { id:"j-asml", org:"ASML", loc:"Veldhoven NL, San Diego, Wilton CT, Taiwan, Korea", region:"Global", title:"EUV system and field service engineers", roles:["Field Service","Optics","Mechatronics"], body:"Customer-site engineers install and maintain EUV and DUV scanners worldwide.", url:"https://www.asml.com/en/careers" },
+  { id:"j-imec", org:"imec", loc:"Leuven, Belgium", region:"Europe", title:"Researchers and PhD positions", roles:["R&D","Lithography","Devices","Packaging"], body:"Pre-competitive research on 2nm and beyond, with the NanoIC EU pilot line.", url:"https://www.imec-int.com/en" },
+  { id:"j-lam", org:"Lam Research / Applied Materials / TEL / KLA", loc:"US, Korea, Taiwan, Japan, India, Europe", region:"Global", title:"Equipment process and customer support", roles:["Equipment","Process","Applications"], body:"Tool makers hire process engineers to tune tools at customer fabs. Often the fastest way into the industry.", url:"https://careers.lamresearch.com/" },
+  { id:"j-tesla-terafab", org:"Tesla Terafab", loc:"Palo Alto, California, USA", region:"Americas", title:"Process Integration Engineer, Terafab", roles:["Process Integration","Yield"], body:"Senior role for Tesla's in-house chip fab push. The listing asks for 10+ years in process development and yield, with GAA, backside power or CFET experience.", url:"https://www.tesla.com/careers/search/job/process-integration-engineer-terafab-260877" },
+  { id:"j-search", org:"Search all openings", loc:"LinkedIn job search", region:"Global", title:"\"Semiconductor process engineer\"", roles:["All"], body:"A live search across employers. Filter by location once it opens.", url:"https://www.linkedin.com/jobs/search/?keywords=semiconductor%20process%20engineer" }
+];
+const JOB_REGIONS = ["All","Americas","Europe","Asia","India","Global"];
+
+const ROLES = [
+  { name:"Process engineer", does:"Owns one step (etch, deposition, litho...) on a set of tools. Keeps recipes on target, runs experiments, fixes excursions.", study:"Chemical eng., materials science, physics. SPC, DOE, plasma basics." },
+  { name:"Process integration engineer", does:"Owns the whole flow for a device. Connects electrical test failures back to the step that caused them.", study:"Device physics, electrical engineering, data analysis." },
+  { name:"Yield engineer", does:"Finds why dies fail. Works with defect maps, inline data and failure analysis to raise good dies per wafer.", study:"Statistics, Python/SQL, JMP, defect inspection." },
+  { name:"Equipment engineer", does:"Keeps tools running: preventive maintenance, hardware fixes, uptime. Works closely with vendor field engineers.", study:"Mechanical, electrical or mechatronics; vacuum and RF basics." },
+  { name:"Lithography engineer", does:"Overlay, focus, dose and CD control on scanners; mask and OPC issues.", study:"Optics, physics, image processing." },
+  { name:"Fab technician", does:"Runs tools, handles wafers, does first-line maintenance. A common entry point with on-the-job training.", study:"Diploma or associate degree; cleanroom training." }
+];
+
+const PAPERS = [
+  { id:"p-nucleation", topic:"Materials", venue:"Nature", date:"2026-10-07", title:"Spatially deterministic nucleation of 2D semiconductors by etching flux", take:"Oxygen from an oxide barrier etches away stray nuclei so one crystal grows at the centre of each patterned site. The KAIST-led team got single crystals at 397 of 400 sites and built MoS₂ transistors.", url:"https://www.nature.com/articles/s41586-026-11095-1" },
+  { id:"p-mos2-sub5", topic:"2D devices", venue:"Nature Communications", date:"2026-09", title:"Wafer-scale 2D MoS₂ transistors with sub-5 nm channel length and subthreshold performance beyond the silicon limit", take:"A wafer-scale process for monolayer MoS₂ transistors with channels shorter than 5 nm. Authors include teams from CMU, UF and MIT.", url:"https://www.nature.com/articles/s41467-026-77186-9" },
+  { id:"p-alga2o3", topic:"Materials", venue:"Nature", date:"2026-10-07", title:"A 7-eV bandgap semiconductor based on silicon-doped α-(AlxGa1−x)2O3", take:"Silicon doping makes a material with an insulator-like 7 eV bandgap conduct. The team built a Schottky diode and a field-effect transistor (the AlphaFET) on it.", url:"https://www.nature.com/articles/s41586-026-11085-3" },
+  { id:"p-wse2-oxy", topic:"2D devices", venue:"Nature Communications", date:"2026-10", title:"Low contact resistance and high current density in ballistic p-type transistors based on oxygen-doped WSe2 monolayers", take:"Oxygen p-doping cuts contact resistance in monolayer WSe₂ pFETs, the side of 2D CMOS that has lagged. Contacts, not mobility, are now the main limit.", url:"https://www.nature.com/articles/s41467-026-78157-w" },
+  { id:"p-weak-dis", topic:"2D devices", venue:"Nature Communications", date:"2026-10-14", title:"High-performance p-type two-dimensional transistors enabled by weak disorder engineering", take:"Creates sulfur vacancies then passivates them with oxygen to improve hole doping in MoS₂ and WS₂, targeting the weak p-type side of 2D CMOS.", url:"https://www.nature.com/articles/s41467-026-78628-0" },
+  { id:"p-cfet2d", topic:"Transistors", venue:"arXiv preprint", date:"2026-07", title:"Are gate-all-around 2D CFETs the optimal architecture for the A2 node and beyond?", take:"Compares stacked 2D CFET options for nodes after 2nm, citing an EUV-patterned 50 nm-pitch 2D n/pMOS route.", url:"https://arxiv.org/pdf/2607.12707" },
+  { id:"p-bspd2d", topic:"Interconnect", venue:"Nature Nanotechnology (review)", date:"2026", title:"Two-dimensional materials for advanced back-end-of-line and wafer backside technologies", take:"Reviews 2D materials as liners, barriers and interconnects, including in backside power delivery networks.", url:"https://www.nature.com/articles/s41565-026-02274-2" },
+  { id:"p-wse2", topic:"2D devices", venue:"Nature Electronics", date:"2026-06", title:"High-performance p-type monolayer tungsten diselenide transistors", take:"Monolayer WSe₂ pFETs reaching a hole mobility of 137 cm²/V·s.", url:"https://www.nature.com/articles/s41928-026-01637-w" },
+  { id:"p-vmesfet", topic:"2D devices", venue:"Nature Communications", date:"2026-06-19", title:"All-2D vertical metal-semiconductor FET with sub-10 nm channel and contact lengths", take:"A vertical all-2D transistor with on/off ratio above 10⁷ at about 0.5 V.", url:"https://www.nature.com/articles/s41467-026-74555-2" },
+  { id:"p-ribbon", topic:"2D devices", venue:"Nature Nanotechnology (News & Views)", date:"2026-06", title:"2D transistor goes narrower", take:"Commentary on 2D nanoribbon transistors whose channel width is scaled below 100 nm.", url:"https://www.nature.com/articles/s41565-026-02162-9" },
+  { id:"p-culitho", topic:"Lithography", venue:"arXiv (NVIDIA + imec)", date:"2026-02", title:"Transforming computational lithography with accelerated computing and AI", take:"57× end-to-end OPC speed-up with cuLitho; silicon tests show 35% better process window and 19% better EPE.", url:"https://arxiv.org/abs/2602.15036" },
+  { id:"p-neuro", topic:"Sensors", venue:"Nature Communications", date:"2026", title:"High-linearity all-2D heterojunction neuromorphic image-sensing transistor array", take:"An in-sensor computing array for dynamic vision using a sandwiched tunnelling layer.", url:"https://www.nature.com/articles/s41467-026-75159-6" }
+];
+const VENUES = [
+  { name:"IEEE IEDM", what:"Devices and process, December. Where CFET and backside power debut.", url:"https://www.ieee-iedm.org/" },
+  { name:"VLSI Symposium", what:"Technology and circuits, June, alternating Kyoto and Honolulu.", url:"https://www.vlsisymposium.org/" },
+  { name:"SPIE Advanced Lithography + Patterning", what:"EUV, resists, OPC and metrology, February in San Jose.", url:"https://spie.org/conferences-and-exhibitions/advanced-lithography-and-patterning" },
+  { name:"arXiv: applied physics", what:"Daily preprints on devices and materials.", url:"https://arxiv.org/list/physics.app-ph/recent" }
+];
+
+const EQUIP = [
+  { id:"e-euv", name:"EUV lithography scanner", short:"Prints the smallest patterns using 13.5 nm light.",
+    principle:"Resolution follows the Rayleigh criterion, CD = k₁·λ/NA. Cutting the wavelength from 193 nm to 13.5 nm makes features near 13 nm printable in one exposure at NA 0.33.",
+    how:["A CO₂ laser hits about 50,000 molten tin droplets per second, making a plasma that emits 13.5 nm light.","All air absorbs EUV, so the whole light path is in vacuum.","Light bounces off Mo/Si multilayer mirrors (about 70% reflective each) and a reflective photomask.","Projection optics shrink the mask pattern 4× onto the resist-coated wafer while stages scan at high speed."],
+    numbers:[["Wavelength","13.5 nm"],["NA","0.33 (High-NA: 0.55)"],["Throughput","~200 wafers/hour class"],["Price","~€200M, High-NA ~€350M+"]],
+    novelty:"High-NA (EXE series) uses anamorphic optics, 4× in one direction and 8× in the other, to reach about 8 nm resolution. The trade-off is a half-size exposure field.",
+    vendors:"ASML (sole supplier)",
+    quiz:{ q:"Why does an EUV scanner use mirrors instead of lenses?", opts:["Mirrors are cheaper","Almost every material absorbs 13.5 nm light","Lenses would blur the pattern"], a:1 } },
+  { id:"e-duv", name:"DUV immersion scanner (ArF 193i)", short:"The workhorse for most layers, using 193 nm light and water.",
+    principle:"Placing ultrapure water between the final lens and the wafer raises the refractive index, letting NA reach 1.35 and improving resolution by the same factor.",
+    how:["An ArF excimer laser emits 193 nm pulses.","Lens optics project the reticle image 4× reduced.","A water film is held under the lens while the wafer scans beneath it.","For features below ~38 nm pitch, multiple patterning (LELE, SAQP) splits one layer into several exposures."],
+    numbers:[["Wavelength","193 nm"],["NA","up to 1.35"],["Overlay","~1–2 nm class"],["Throughput","~300 wafers/hour"]],
+    novelty:"Self-aligned quadruple patterning keeps DUV in use for critical layers in China and for cost-sensitive nodes. Canon's nanoimprint is emerging as an alternative for some memory layers.",
+    vendors:"ASML, Nikon, Canon",
+    quiz:{ q:"What raises the NA above 1.0 in immersion lithography?", opts:["Water between the lens and wafer","A shorter laser wavelength","Vacuum in the light path"], a:0 } },
+  { id:"e-etch", name:"Plasma etcher (RIE / ICP / CCP)", short:"Carves the printed pattern into the film below.",
+    principle:"RF power turns gases (fluorine, chlorine, bromine chemistries) into a plasma. Chemically reactive radicals remove material, while ions accelerated by the sheath voltage hit the wafer vertically, so etching goes down much faster than sideways (anisotropy).",
+    how:["The wafer is clamped on an electrostatic chuck with temperature control.","Process gases enter and RF (inductive or capacitive) ignites a plasma.","A bias on the wafer pulls ions straight down.","Optical emission or interferometry detects the end point when the target layer is cleared."],
+    numbers:[["Pressure","~1–100 mTorr"],["Aspect ratio",">60:1 for 3D NAND holes"],["Key metrics","Rate, selectivity, CD, profile"],["Uniformity","<1–2% across 300 mm"]],
+    novelty:"Atomic layer etching removes one atomic layer per cycle for GAA nanosheet release. Cryogenic etch (below −60 °C) speeds deep 3D NAND channel holes.",
+    vendors:"Lam Research, Tokyo Electron, Applied Materials",
+    quiz:{ q:"What makes plasma etching anisotropic?", opts:["High temperature","Directional ion bombardment","Liquid acids"], a:1 } },
+  { id:"e-cvd", name:"CVD / PECVD deposition", short:"Grows thin films from gas-phase chemical reactions.",
+    principle:"Precursor gases react at or near the heated wafer surface and leave a solid film behind (for example SiH₄ + O₂ → SiO₂). Adding a plasma (PECVD) supplies energy so films form at 300–400 °C instead of 600 °C or more.",
+    how:["Precursor gases flow over the heated wafer.","Molecules adsorb and react on the surface.","By-products are pumped away.","Film thickness is set by time, temperature, pressure and gas flow."],
+    numbers:[["Temperature","~300–800 °C"],["Films","SiO₂, Si₃N₄, a-Si, low-k, W"],["Rate","nm to tens of nm/min"],["Uniformity","~1%"]],
+    novelty:"Flowable CVD fills tiny high aspect ratio gaps. Low-k and air-gap dielectrics reduce RC delay in the interconnect stack.",
+    vendors:"Applied Materials, Lam Research, Tokyo Electron, ASM",
+    quiz:{ q:"Why add plasma to CVD?", opts:["To deposit at lower temperature","To etch the film","To make it conductive"], a:0 } },
+  { id:"e-ald", name:"Atomic layer deposition (ALD)", short:"Deposits films one atomic layer at a time.",
+    principle:"Two precursors are pulsed separately with purges in between. Each half-reaction is self-limiting: it stops once every surface site has reacted. So each cycle adds a fixed ~0.1 nm and coats deep 3D structures evenly.",
+    how:["Pulse precursor A (e.g. a hafnium compound); it bonds to the surface.","Purge the excess with inert gas.","Pulse precursor B (e.g. H₂O or O₃) to complete the layer.","Purge and repeat until the target thickness is reached."],
+    numbers:[["Growth","~0.05–0.1 nm/cycle"],["Conformality","~100% in deep trenches"],["Films","HfO₂ high-k, TiN, Al₂O₃"],["Throughput","Slow; batch and spatial ALD help"]],
+    novelty:"Area-selective ALD grows only on chosen surfaces, saving lithography steps. It is essential for wrapping gate stacks around nanosheets.",
+    vendors:"ASM International, Tokyo Electron, Lam Research, Applied Materials",
+    quiz:{ q:"What makes ALD thickness so precise?", opts:["Very slow gas flow","Self-limiting surface reactions","Lasers measure each layer"], a:1 } },
+  { id:"e-pvd", name:"PVD sputtering", short:"Coats metals by knocking atoms off a target.",
+    principle:"Argon ions from a magnetron plasma strike a metal target and eject atoms by momentum transfer. The atoms fly to the wafer and condense into a film.",
+    how:["The chamber is pumped to high vacuum.","Argon plasma forms in front of the target; magnets trap electrons to keep it dense.","Sputtered atoms travel to the wafer.","Ionised PVD steers metal ions into vias to coat sidewalls."],
+    numbers:[["Base vacuum","~10⁻⁸ Torr"],["Uses","Ta/TaN barriers, Cu seed, Ti, Al, Co"],["Thickness","nm to µm"],["Step coverage","Weaker than ALD"]],
+    novelty:"As copper lines shrink below ~20 nm, resistance rises. Ruthenium and molybdenum lines without barriers are being developed.",
+    vendors:"Applied Materials (dominant), Ulvac, Evatec",
+    quiz:{ q:"What removes atoms from the target in sputtering?", opts:["Heat evaporation","Chemical reaction","Ion bombardment"], a:2 } },
+  { id:"e-implant", name:"Ion implanter", short:"Shoots dopant atoms into silicon to set its electrical type.",
+    principle:"Dopant ions (B for p-type; P or As for n-type) are accelerated to keV–MeV energies. Energy sets the depth and the dose (ions/cm²) sets concentration. A later anneal moves them onto lattice sites so they become electrically active.",
+    how:["The source ionises a dopant gas.","An analyser magnet selects one ion mass.","An accelerator sets energy; the beam is scanned over the wafer.","Faraday cups count charge to measure dose."],
+    numbers:[["Energy","~0.2 keV–several MeV"],["Dose","10¹¹–10¹⁶ ions/cm²"],["Types","High-current, medium-current, high-energy"],["Uniformity","<0.5%"]],
+    novelty:"High-energy and hot implants serve SiC power devices and image sensors. Plasma doping helps very shallow, 3D junctions.",
+    vendors:"Axcelis, Applied Materials (Varian), Sumitomo Heavy Industries",
+    quiz:{ q:"What controls how deep the dopants go?", opts:["Ion energy","Dose","Wafer size"], a:0 } },
+  { id:"e-cmp", name:"Chemical mechanical polishing (CMP)", short:"Flattens the wafer between layers.",
+    principle:"A slurry chemically softens the surface while abrasive particles and a rotating pad remove it mechanically. Removal rate roughly follows Preston's equation: rate ∝ pressure × velocity.",
+    how:["The wafer is held face down in a carrier head.","It presses on a rotating pad while slurry flows.","Zones in the head adjust pressure to even out the profile.","End-point sensors stop the polish; a clean removes slurry."],
+    numbers:[["Planarity","nm-level"],["Uses","STI oxide, W plugs, Cu damascene"],["Defects","Scratches, dishing, erosion"],["Consumables","Pads, slurry, conditioners"]],
+    novelty:"Hybrid bonding needs atomically smooth surfaces and tightly controlled copper recess, which makes CMP a key packaging step too.",
+    vendors:"Applied Materials, Ebara",
+    quiz:{ q:"Which two actions does CMP combine?", opts:["Heat and light","Chemistry and abrasion","Plasma and vacuum"], a:1 } },
+  { id:"e-thermal", name:"Thermal processing (furnace, RTP, laser anneal)", short:"Oxidises, anneals and activates dopants with heat.",
+    principle:"Heat drives oxidation (described by the Deal–Grove model), repairs implant damage and activates dopants. Shorter, hotter anneals activate dopants while limiting how far they diffuse.",
+    how:["Batch furnaces process 100+ wafers for oxidation and long anneals.","Rapid thermal processing uses lamps to heat one wafer in seconds.","Millisecond flash or laser anneals heat only the surface layer.","Ambient gas (O₂, N₂, H₂) sets the chemistry."],
+    numbers:[["Furnace","600–1200 °C, hours"],["RTP","~1000 °C, seconds"],["Laser","~1300 °C, microseconds–ms"],["Gate oxide","~1 nm control"]],
+    novelty:"Low-temperature processing matters for stacking transistors (CFET) and backside power, where lower layers cannot take high heat.",
+    vendors:"Applied Materials, Tokyo Electron, Kokusai Electric, Mattson",
+    quiz:{ q:"Why use millisecond anneals?", opts:["To save electricity","To activate dopants with little diffusion","To clean the wafer"], a:1 } },
+  { id:"e-epi", name:"Epitaxy reactor", short:"Grows crystal layers that continue the substrate's lattice.",
+    principle:"Silicon or SiGe is deposited from gases such as dichlorosilane and germane so the new atoms line up with the crystal underneath. Mismatched lattices (SiGe on Si) create strain that speeds up carriers.",
+    how:["A hydrogen bake strips native oxide.","Precursor gases flow at 500–1100 °C.","Selective epi grows only on exposed silicon.","In-situ doping adds B or P during growth."],
+    numbers:[["Uses","Source/drain, SiGe channels, Si/SiGe superlattice"],["Control","Sub-nm layers"],["Temp","~500–1100 °C"],["Defects","Dislocations, faceting"]],
+    novelty:"GAA nanosheets start as an epitaxial Si/SiGe stack; the SiGe is later etched away to free the silicon ribbons.",
+    vendors:"Applied Materials, ASM International",
+    quiz:{ q:"What do GAA nanosheets start from?", opts:["A Si/SiGe epitaxial stack","A copper film","A thick oxide"], a:0 } },
+  { id:"e-clean", name:"Wet clean & single-wafer spin", short:"Removes particles, metals and residues between steps.",
+    principle:"Standard RCA chemistry: SC-1 (NH₄OH/H₂O₂/H₂O) lifts particles and organics; SC-2 (HCl/H₂O₂/H₂O) removes metals; dilute HF strips oxide. Megasonic energy loosens particles.",
+    how:["The wafer spins while chemicals are dispensed.","Each chemical is followed by an ultrapure water rinse.","Drying uses spin or IPA vapour to avoid watermarks.","Cleans happen before and after almost every step."],
+    numbers:[["Share of steps","~20–25% of all steps"],["Particle spec","~10s of nm"],["Water","Ultrapure, ~18.2 MΩ·cm"],["Damage","Must not collapse fragile features"]],
+    novelty:"Supercritical CO₂ and special drying prevent pattern collapse in tall, thin features.",
+    vendors:"SCREEN, Tokyo Electron, Lam Research, SEMES",
+    quiz:{ q:"What does dilute HF remove?", opts:["Metals","Particles","Silicon oxide"], a:2 } },
+  { id:"e-metro", name:"Metrology & inspection", short:"Measures and finds defects so every step stays on target.",
+    principle:"Optical scatterometry fits measured light spectra to models to infer 3D shapes. CD-SEMs image features with electrons. Brightfield and e-beam inspection compare dies to find defects.",
+    how:["Sample wafers are pulled after key steps.","Tools measure thickness, CD, overlay and defects.","Statistical process control flags drift.","Data feeds back to adjust the next lots (APC)."],
+    numbers:[["CD precision","sub-nm"],["Overlay","~1 nm class"],["Defect size","~10 nm class"],["Speed","Trade-off with resolution"]],
+    novelty:"AI de-noising of CD-SEM images and multi-beam e-beam inspection are speeding up checks at 2nm and below.",
+    vendors:"KLA, Applied Materials, Hitachi High-Tech, ASML (HMI), Onto Innovation, Nova",
+    quiz:{ q:"What does scatterometry (OCD) do?", opts:["Images with electrons","Infers shapes from reflected light spectra","Cuts the wafer"], a:1 } },
+  { id:"e-bond", name:"Hybrid bonding & advanced packaging", short:"Stacks dies with direct copper-to-copper links.",
+    principle:"Two very flat surfaces with copper pads in oxide are pressed together. The oxide bonds at room temperature; an anneal then expands the copper so pads fuse.",
+    how:["CMP leaves copper slightly recessed below the oxide.","Surfaces are plasma-activated and cleaned.","Die-to-wafer or wafer-to-wafer alignment, then bonding.","An anneal at ~200–400 °C forms the Cu–Cu bond."],
+    numbers:[["Pitch","<10 µm, heading to ~1 µm"],["Alignment","~100 nm or better"],["Uses","3D cache, image sensors, HBM, SoIC"],["Killer","Particles cause voids"]],
+    novelty:"Chiplets plus hybrid bonding let companies mix nodes in one package. Packaging is now a core part of AI chip performance.",
+    vendors:"BESI, Applied Materials, EV Group, Tokyo Electron, ASMPT",
+    quiz:{ q:"Why must CMP leave copper slightly recessed?", opts:["So copper expands into contact during anneal","To reduce cost","For colour"], a:0 } }
+];
+
+const FLOW = [
+  { t:"Bare wafer & clean", d:"A polished single-crystal silicon wafer (300 mm, 775 µm thick) is cleaned of particles and metals.", tool:"e-clean" },
+  { t:"Oxidation", d:"A thin SiO₂ layer is grown in a furnace to protect the surface and isolate devices.", tool:"e-thermal" },
+  { t:"Thin film deposition", d:"A film (nitride, polysilicon, or metal) is deposited by CVD, ALD or PVD.", tool:"e-cvd" },
+  { t:"Photoresist coat", d:"A light-sensitive polymer is spun onto the wafer and baked.", tool:"e-duv" },
+  { t:"Exposure", d:"The scanner projects the mask pattern; exposed resist changes its solubility.", tool:"e-euv" },
+  { t:"Develop", d:"Developer dissolves the exposed resist, leaving a resist pattern.", tool:"e-duv" },
+  { t:"Etch", d:"Plasma etch transfers the pattern into the film, down to the oxide.", tool:"e-etch" },
+  { t:"Resist strip & clean", d:"Oxygen plasma ashing and wet clean remove the leftover resist.", tool:"e-clean" },
+  { t:"Ion implantation", d:"Dopants are shot into the exposed silicon to form source and drain regions.", tool:"e-implant" },
+  { t:"Anneal", d:"A fast anneal activates dopants and repairs crystal damage.", tool:"e-thermal" },
+  { t:"Metallization", d:"Contacts and copper wires are deposited to connect transistors.", tool:"e-pvd" },
+  { t:"CMP", d:"Polishing removes extra metal and leaves a flat surface for the next layer.", tool:"e-cmp" },
+  { t:"Test & package", d:"Wafer probe tests each die; good dies are cut, packaged, and tested again.", tool:"e-bond" }
+];
+
+const BIZ = [
+  { name:"Fabless", ex:"Nvidia, AMD, Qualcomm, MediaTek", how:"Designs chips, pays a foundry to make them. Margin comes from IP and software.", capex:"Low: $5M–$100M+ to first product" },
+  { name:"Foundry", ex:"TSMC, GlobalFoundries, UMC, SMIC", how:"Makes other companies' chips on its process. Sells wafers.", capex:"Very high: $10–30B per leading-edge fab" },
+  { name:"IDM", ex:"Intel, Samsung, Texas Instruments, Infineon", how:"Designs and manufactures its own chips.", capex:"Very high" },
+  { name:"OSAT", ex:"ASE, Amkor, JCET, Tata (Assam)", how:"Outsourced assembly and test: packaging, bumping, final test.", capex:"Medium: $100M–$1B+" },
+  { name:"Equipment", ex:"ASML, Applied Materials, Lam, TEL, KLA", how:"Builds and services fab tools. Service contracts give recurring revenue.", capex:"Medium; R&D heavy" },
+  { name:"Materials & gases", ex:"Shin-Etsu, SUMCO, JSR, Entegris, Linde", how:"Wafers, photoresists, slurries, specialty gases and chemicals.", capex:"Medium" },
+  { name:"EDA & IP", ex:"Synopsys, Cadence, Siemens EDA, Arm", how:"Design software and licensable blocks, sold as licences and royalties.", capex:"Low capex; very high R&D" }
+];
+
+const ROADMAP = [
+  { t:"Pick the segment and the pain point", d:"Choose where you play (fabless chip, IP, equipment sub-system, materials, test, services) and a customer problem with budget behind it." },
+  { t:"Validate with customers", d:"Talk to 20–30 potential buyers. Get letters of intent or paid evaluation agreements before you design anything." },
+  { t:"Build the core team", d:"For a chip: architecture, RTL design, verification (usually the largest group), physical design, analog if needed, and a business lead." },
+  { t:"Secure EDA tools and IP", d:"Use startup programs from Cadence, Synopsys and Siemens. License standard blocks (CPU, PHYs, memory compilers) rather than building them." },
+  { t:"Raise seed funding and grants", d:"Combine angel or VC money with government programs such as India's DLI scheme, US CHIPS R&D programs or EU Chips Act calls." },
+  { t:"Prototype on a multi-project wafer (MPW)", d:"Share a mask set with other teams through shuttles (Europractice, MOSIS, foundry shuttles) to get first silicon cheaply on a mature node." },
+  { t:"Tape-out, bring-up and validation", d:"Characterise silicon across voltage and temperature, fix bugs in a respin, and build evaluation boards and software." },
+  { t:"Qualification and reliability", d:"Pass JEDEC reliability tests, and AEC-Q100 if you target automotive. Plan 6–12 months." },
+  { t:"Set up the supply chain", d:"Sign wafer supply with a foundry, packaging and test with an OSAT, and plan inventory and second sources." },
+  { t:"Win designs and scale", d:"Design-win cycles take 12–36 months. Sell through reference designs, field application engineers and distributors." }
+];
+
+const FUNDING = [
+  { name:"India: Design Linked Incentive (DLI)", body:"Support for Indian chip design startups and MSMEs: a share of eligible design costs, plus incentives linked to sales, and access to EDA tools through the ChipIN centre.", url:"https://www.ism.gov.in/" },
+  { name:"India Semiconductor Mission (ISM)", body:"Fiscal support for fabs, display fabs, and ATMP/OSAT units, as used by Tata, Micron and CG Semi.", url:"https://www.ism.gov.in/" },
+  { name:"US CHIPS R&D programs", body:"National Semiconductor Technology Center and advanced packaging programs fund research partnerships and prototyping.", url:"https://www.nist.gov/chips" },
+  { name:"EU Chips Act pilot lines", body:"Pilot lines at imec, CEA-Leti, Fraunhofer and others give startups access to advanced processes for prototyping.", url:"https://digital-strategy.ec.europa.eu/en/policies/european-chips-act" },
+  { name:"Europractice MPW shuttles", body:"Affordable shared-wafer runs for universities and startups across many foundry processes.", url:"https://europractice-ic.com/" }
+];
+
+/* ---------- STATE ---------- */
+const LS = "waferline.v1";
+const state = { tab:"today", cat:"all", region:"All", seg:"All", jobRegion:"All", paperTopic:"All", savedFilter:"all", learn:"equip", flow:0,
+  saved:{}, notes:{}, road:{}, haptics:true, theme:"system" };
+/* In the Android app, saved items live in native storage so they survive the page moving between offline copy and website */
+const NS = window.AndroidStore || null;
+function loadLocal(){ try {
+  const ls = localStorage.getItem(LS); let raw = NS ? NS.get() : "";
+  if(!raw && ls){ raw = ls; if(NS) NS.set(ls); }
+  const s = JSON.parse(raw || ls || "{}"); Object.assign(state, pick(s)); } catch(e){} }
+function pick(s){ const o={}; ["saved","notes","road","haptics","theme"].forEach(k=>{ if(s && s[k]!==undefined) o[k]=s[k]; }); return o; }
+function saveLocal(){ try { const j = JSON.stringify(pick(state)); localStorage.setItem(LS, j); if(NS) NS.set(j); } catch(e){} queueRemote(); }
+
+/* Remote sync: the viewer's private library document in the artifact db */
+let dbDoc = null, remoteTimer = null;
+function queueRemote(){ if(!dbDoc) return; clearTimeout(remoteTimer); remoteTimer = setTimeout(async()=>{
+  try { await dbDoc.set({ saved:state.saved, notes:state.notes, road:state.road, updated:Date.now() }); setSync(true); } catch(e){ setSync(false); }
+}, 700); }
+function setSync(ok){ const el = $("#syncNote"); if(!el) return; el.innerHTML = ok ? '<span class="live-dot"></span>Synced to your Claude account' : 'Saved on this device'; }
+async function initRemote(){
+  try {
+    if(!window.claude || !claude.use) return setSync(false);
+    const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+    if(!db || !user) return setSync(false);
+    const uid = await user.id(); if(!uid) return setSync(false);
+    dbDoc = db.doc("data/users/" + uid + "/library");
+    const snap = await dbDoc.get();
+    if(snap.exists){ const d = snap.data() || {};
+      state.saved = Object.assign({}, d.saved || {}, state.saved);
+      state.notes = Object.assign({}, d.notes || {}, state.notes);
+      state.road = Object.assign({}, d.road || {}, state.road);
+      try { localStorage.setItem(LS, JSON.stringify(pick(state))); } catch(e){}
+      renderAll();
+    }
+    setSync(true); queueRemote();
+  } catch(e){ dbDoc = null; setSync(false); }
+}
+
+/* ---------- HELPERS ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const fmtDate = iso => { const p = iso.split("-"); const m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]; return p.length===3 ? `${+p[2]} ${m[+p[1]-1]} ${p[0]}` : p.length===2 ? `${m[+p[1]-1]} ${p[0]}` : iso; };
+function buzz(pattern){ if(!state.haptics) return; const p = pattern || 10;
+  try { if(window.AndroidHaptics){ window.AndroidHaptics.vibrate(String([].concat(p))); return; } if(navigator.vibrate) navigator.vibrate(p); } catch(e){} }
+let toastT; function toast(msg){ const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(()=> t.hidden = true, 1800); }
+const ICON = {
+  bookmark:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  ext:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  spark:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>'
+};
+function saveBtn(type, id){ const on = !!state.saved[id]; return `<button class="btn save tap" data-save="${type}|${id}" aria-pressed="${on}">${ICON.bookmark}<span>${on?"Saved":"Save"}</span></button>`; }
+function toggleSave(type, id, btn){
+  if(state.saved[id]){ delete state.saved[id]; buzz(8); toast("Removed from Saved"); }
+  else { state.saved[id] = { type, at: Date.now() }; buzz([12,40,12]); toast("Saved"); }
+  saveLocal(); updateBadge();
+  document.querySelectorAll(`[data-save="${type}|${id}"]`).forEach(b=>{ const on=!!state.saved[id]; b.setAttribute("aria-pressed", on); b.querySelector("span").textContent = on?"Saved":"Save"; });
+  if(btn){ btn.classList.remove("pulse"); void btn.offsetWidth; btn.classList.add("pulse"); }
+  if(state.tab === "saved") renderSaved();
+}
+function findItem(id){
+  return NEWS.find(x=>x.id===id) && { type:"news", item:NEWS.find(x=>x.id===id) }
+    || PAPERS.find(x=>x.id===id) && { type:"paper", item:PAPERS.find(x=>x.id===id) }
+    || JOBS.find(x=>x.id===id) && { type:"job", item:JOBS.find(x=>x.id===id) }
+    || EQUIP.find(x=>x.id===id) && { type:"equip", item:EQUIP.find(x=>x.id===id) }
+    || RADAR.find(x=>x.id===id) && { type:"radar", item:RADAR.find(x=>x.id===id) };
+}
+
+/* ---------- CARDS ---------- */
+function newsCard(n){
+  return `<article class="card">
+    <div class="meta"><span class="tag ${n.cat}">${esc(CATS.find(c=>c[0]===n.cat)[1])}</span><span>${esc(n.region)}</span><span class="mono">${fmtDate(n.date)}</span></div>
+    <h3>${esc(n.title)}</h3>
+    <p>${esc(n.summary)}</p>
+    <p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>
+    <div class="actions">${saveBtn("news", n.id)}
+      <button class="btn tap" data-explain="${n.id}">${ICON.spark}Explain</button>
+      <a class="btn ghost tap" href="${n.url}" target="_blank" rel="noopener">${esc(n.src)} ${ICON.ext}</a></div>
+  </article>`;
+}
+function paperCard(p){
+  return `<article class="card">
+    <div class="meta"><span class="tag">${esc(p.topic)}</span><span>${esc(p.venue)}</span><span class="mono">${fmtDate(p.date)}</span></div>
+    <h3>${esc(p.title)}</h3><p>${esc(p.take)}</p>
+    <div class="actions">${saveBtn("paper", p.id)}<button class="btn tap" data-explain="${p.id}">${ICON.spark}Explain</button><a class="btn ghost tap" href="${p.url}" target="_blank" rel="noopener">Read paper ${ICON.ext}</a></div>
+  </article>`;
+}
+function jobCard(j){
+  return `<article class="card job">
+    <div class="meta"><span class="tag">${esc(j.region)}</span></div>
+    <h3>${esc(j.org)}</h3>
+    <div><b>${esc(j.title)}</b><div class="loc">${esc(j.loc)}</div></div>
+    <p>${esc(j.body)}</p>
+    <div class="roles">${j.roles.map(r=>`<span>${esc(r)}</span>`).join("")}</div>
+    <div class="actions">${saveBtn("job", j.id)}<a class="btn primary tap" href="${j.url}" target="_blank" rel="noopener">View openings ${ICON.ext}</a></div>
+  </article>`;
+}
+function equipCard(e){
+  return `<button class="card equip tap" data-equip="${e.id}">
+    <div class="row"><div class="glyph">${equipGlyph(e.id)}</div><h3>${esc(e.name)}</h3></div>
+    <p class="muted">${esc(e.short)}</p>
+    <div class="meta"><span>${esc(e.vendors)}</span></div>
+  </button>`;
+}
+function equipGlyph(id){
+  const g = { "e-euv":'<circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>', "e-duv":'<path d="M4 6h16M7 6l5 12 5-12"/>', "e-etch":'<path d="M4 18h16M6 18V9h3v9M15 18V9h3v9"/>', "e-cvd":'<path d="M4 18h16M7 14c0-3 2-3 2-6M12 14c0-3 2-3 2-6M17 14c0-3 2-3 2-6"/>', "e-ald":'<path d="M4 18h16M4 15h16M4 12h16"/>', "e-pvd":'<rect x="5" y="3" width="14" height="4"/><path d="M8 9l-1 3M12 9v3M16 9l1 3M4 18h16"/>', "e-implant":'<path d="M4 4l8 8M9 4l8 8M14 4l6 6M4 18h16"/>', "e-cmp":'<circle cx="12" cy="10" r="6"/><path d="M4 19h16"/>', "e-thermal":'<path d="M12 3v10a4 4 0 1 0 0 0"/><circle cx="12" cy="16" r="3"/>', "e-epi":'<path d="M4 18h16M6 14h12M8 10h8M10 6h4"/>', "e-clean":'<path d="M12 3c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/>', "e-metro":'<circle cx="10" cy="10" r="6"/><path d="M15 15l5 5"/>', "e-bond":'<rect x="5" y="4" width="14" height="6"/><rect x="5" y="14" width="14" height="6"/><path d="M9 10v4M15 10v4"/>' }[id];
+  return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">${g}</svg>`;
+}
+
+/* ---------- RENDER: TODAY ---------- */
+function renderChips(el, list, current, attr){
+  el.innerHTML = list.map(([v,l])=>`<button class="chip tap" data-${attr}="${v}" aria-pressed="${v===current}">${esc(l)}</button>`).join("");
+}
+function renderToday(){
+  $("#briefDate").textContent = "Daily briefing · " + fmtDate(FEED_DATE);
+  $("#briefList").innerHTML = [
+    "TSMC has sent a team to scout Texas for more US capacity and is reported to be in talks with Tesla's Terafab.",
+    "SK hynix halted its review of a US IPO for Solidigm, but says Solidigm still needs a US fab.",
+    "The SMH chip ETF ended the week down about 4.6% on AI spending worries, despite record results from TSMC, ASML and Lam.",
+    "Next week: SK hynix reports on 28 Oct and Intel on 29 Oct; Rapidus says its 2nm line is on track for late 2027."
+  ].map(t=>`<li>${esc(t)}</li>`).join("");
+  $("#feedStamp").textContent = `${NEWS.length} stories · compiled ${fmtDate(FEED_DATE)}`;
+  renderChips($("#catChips"), CATS, state.cat, "cat");
+  const regions = ["All", ...new Set(NEWS.map(n=>n.region))];
+  renderChips($("#regionChips"), regions.map(r=>[r, r==="All"?"All regions":r]), state.region, "region");
+  const list = NEWS.filter(n => (state.cat==="all"||n.cat===state.cat) && (state.region==="All"||n.region===state.region)).sort((a,b)=>b.date.localeCompare(a.date));
+  $("#newsGrid").innerHTML = list.length ? list.map(newsCard).join("") : `<div class="empty"><b>No stories match</b><span class="muted">Try another category or region.</span></div>`;
+  $("#radar").innerHTML = RADAR.map(r=>`<button class="radar-row tap" data-radar="${r.id}">
+    <div><b>${esc(r.name)}</b><small>${esc(r.note)}</small></div>
+    <div class="track">${STAGES.map((s,i)=>`<span class="${i<=r.stage?"on":""}" style="${i<=r.stage?`background:var(${STAGE_VARS[r.stage]})`:""}">${s}</span>`).join("")}</div>
+  </button>`).join("");
+}
+
+/* ---------- RENDER: MARKETS ---------- */
+function renderMarkets(){
+  $("#kpis").innerHTML = KPIS.map(k=>`<div class="kpi"><span class="eyebrow">${esc(k.label)}</span><b>${esc(k.value)}</b>
+    <span class="${k.dir==="up"?"delta-up":"delta-down"}">${k.dir==="up"?"▲":"▼"} ${esc(k.delta)}</span><a href="${k.url}" target="_blank" rel="noopener">Source: ${esc(k.src)}</a></div>`).join("");
+  // bar chart
+  const W=560,H=220,pl=10,pr=10,pt=24,pb=30,max=60, bw=(W-pl-pr)/TSMC_REV.length;
+  const y = v => pt + (H-pt-pb)*(1 - v/max);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="TSMC revenue by quarter">`;
+  [0,20,40,60].forEach(v=>{ s += `<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${W-pr}" y="${y(v)-4}" text-anchor="end">${v}</text>`; });
+  TSMC_REV.forEach(([q,v,hl],i)=>{ const x = pl + i*bw + bw*0.22, w = bw*0.56;
+    const fill = hl==="guide" ? "none" : hl ? "var(--accent)" : "var(--surface-2)";
+    const stroke = hl==="guide" ? 'stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 4"' : 'stroke="var(--line)"';
+    s += `<rect x="${x}" y="${y(v)}" width="${w}" height="${y(0)-y(v)}" rx="4" fill="${fill}" ${stroke}/>`;
+    s += `<text class="val" x="${x+w/2}" y="${y(v)-6}" text-anchor="middle">$${v.toFixed(1)}B</text>`;
+    s += `<text x="${x+w/2}" y="${H-10}" text-anchor="middle">${q}</text>`; });
+  $("#tsmcChart").innerHTML = s + "</svg>";
+  const segs = ["All", ...new Set(WATCH.map(w=>w[2]))];
+  renderChips($("#segChips"), segs.map(x=>[x,x]), state.seg, "seg");
+  $("#watchBody").innerHTML = WATCH.filter(w=>state.seg==="All"||w[2]===state.seg).map(([t,n,s,c])=>`<tr>
+    <td><a class="ticker" href="https://finance.yahoo.com/quote/${t}" target="_blank" rel="noopener">${t}</a></td><td>${esc(n)}</td><td>${esc(s)}</td><td>${esc(c)}</td>
+    <td>${saveBtn("stock","s-"+t)}</td></tr>`).join("");
+  $("#events").innerHTML = EVENTS.map(e=>`<div class="card"><div class="meta"><span class="mono">${esc(e.date)}</span></div><h3>${esc(e.title)}</h3><p>${esc(e.body)}</p><div class="actions"><a class="btn ghost tap" href="${e.url}" target="_blank" rel="noopener">Details ${ICON.ext}</a></div></div>`).join("");
+}
+
+/* ---------- RENDER: JOBS & PAPERS ---------- */
+function renderJobs(){
+  renderChips($("#jobChips"), JOB_REGIONS.map(r=>[r, r==="All"?"All regions":r]), state.jobRegion, "jobregion");
+  $("#jobsGrid").innerHTML = JOBS.filter(j=>state.jobRegion==="All"||j.region===state.jobRegion).map(jobCard).join("") || `<div class="empty"><b>No hubs in this region yet</b></div>`;
+  $("#rolesGrid").innerHTML = ROLES.map(r=>`<div class="card"><h3>${esc(r.name)}</h3><p>${esc(r.does)}</p><dl class="kv"><dt>Study</dt><dd>${esc(r.study)}</dd></dl></div>`).join("");
+}
+function renderPapers(){
+  const topics = ["All", ...new Set(PAPERS.map(p=>p.topic))];
+  renderChips($("#paperChips"), topics.map(t=>[t,t]), state.paperTopic, "topic");
+  $("#papersGrid").innerHTML = PAPERS.filter(p=>state.paperTopic==="All"||p.topic===state.paperTopic).map(paperCard).join("");
+  $("#venues").innerHTML = VENUES.map(v=>`<div class="card"><h3>${esc(v.name)}</h3><p class="muted">${esc(v.what)}</p><div class="actions"><a class="btn ghost tap" href="${v.url}" target="_blank" rel="noopener">Open ${ICON.ext}</a></div></div>`).join("");
+}
+
+/* ---------- RENDER: LEARN ---------- */
+function renderLearn(){
+  document.querySelectorAll("#learnTabs button").forEach(b=>b.setAttribute("aria-selected", b.dataset.l===state.learn));
+  ["equip","flow","biz"].forEach(k=> $("#l-"+k).hidden = state.learn!==k);
+  $("#equipGrid").innerHTML = EQUIP.map(equipCard).join("");
+  renderFlow(); renderBiz();
+}
+function xsection(step){
+  // cross-section of one transistor region; layers appear as the step index advances
+  const W=320,H=200, L=[];
+  const sub = `<rect x="0" y="130" width="${W}" height="70" fill="color-mix(in srgb, var(--info) 22%, var(--surface-2))"/>`;
+  L.push(sub);
+  const patterned = step>=6;
+  if(step>=1) L.push(patterned ? `<rect x="0" y="122" width="${W}" height="8" fill="color-mix(in srgb, var(--up) 40%, var(--surface))"/>` : `<rect x="0" y="122" width="${W}" height="8" fill="color-mix(in srgb, var(--up) 40%, var(--surface))"/>`);
+  if(step>=2){
+    if(!patterned) L.push(`<rect x="0" y="100" width="${W}" height="22" fill="color-mix(in srgb, var(--stage-research) 45%, var(--surface))"/>`);
+    else L.push(`<rect x="120" y="100" width="80" height="22" fill="color-mix(in srgb, var(--stage-research) 45%, var(--surface))"/>`);
+  }
+  if(step>=3 && step<=6){
+    if(step<=4) L.push(`<rect x="0" y="80" width="${W}" height="20" fill="color-mix(in srgb, var(--accent) 60%, var(--surface))"/>`);
+    else L.push(`<rect x="120" y="80" width="80" height="20" fill="color-mix(in srgb, var(--accent) 60%, var(--surface))"/>`);
+    if(step===4){ L.push(`<rect x="0" y="80" width="120" height="20" fill="color-mix(in srgb, var(--accent) 30%, var(--surface))"/><rect x="200" y="80" width="120" height="20" fill="color-mix(in srgb, var(--accent) 30%, var(--surface))"/>`);
+      for(let x=20;x<W;x+=40){ if(x>120&&x<200) continue; L.push(`<path d="M${x} 10 L${x} 74" stroke="var(--stage-research)" stroke-width="2" stroke-dasharray="4 4"/><path d="M${x-4} 68 L${x} 76 L${x+4} 68" fill="none" stroke="var(--stage-research)" stroke-width="2"/>`); }
+      L.push(`<rect x="110" y="6" width="100" height="10" fill="var(--ink)"/><text x="160" y="32" text-anchor="middle" font-size="10" fill="var(--muted)" font-family="IBM Plex Mono, monospace">mask</text>`); }
+  }
+  if(step>=8){ const c = step>=9 ? "var(--down)" : "color-mix(in srgb, var(--down) 50%, var(--surface))";
+    L.push(`<path d="M40 130 h70 v${step>=9?22:14} q-35 ${step>=9?14:8} -70 0 z" fill="${c}" opacity="${step>=9?0.75:0.5}"/><path d="M210 130 h70 v${step>=9?22:14} q-35 ${step>=9?14:8} -70 0 z" fill="${c}" opacity="${step>=9?0.75:0.5}"/>`);
+    if(step===8) for(let x=50;x<W;x+=30){ if(x>115&&x<205) continue; L.push(`<path d="M${x} 40 L${x} 115" stroke="var(--down)" stroke-width="1.5"/><circle cx="${x}" cy="118" r="2" fill="var(--down)"/>`); } }
+  if(step>=10){ L.push(`<rect x="60" y="${step>=11?60:52}" width="30" height="${step>=11?62:70}" fill="#B87333"/><rect x="230" y="${step>=11?60:52}" width="30" height="${step>=11?62:70}" fill="#B87333"/><rect x="150" y="${step>=11?60:52}" width="20" height="${step>=11?40:48}" fill="#B87333"/>`);
+    L.push(`<rect x="0" y="${step>=11?60:44}" width="${W}" height="${step>=11?0:8}" fill="#B87333"/>`); }
+  if(step>=12){ L.push(`<rect x="2" y="2" width="${W-4}" height="${H-4}" rx="10" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"/>`); }
+  L.push(`<text x="8" y="194" font-size="10" fill="var(--muted)" font-family="IBM Plex Mono, monospace">Si substrate</text>`);
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Wafer cross-section after step ${step+1}">${L.join("")}</svg>`;
+}
+function renderFlow(){
+  const s = state.flow, f = FLOW[s], tool = EQUIP.find(e=>e.id===f.tool);
+  $("#xsecSvg").innerHTML = xsection(s);
+  $("#flowRange").value = s;
+  $("#flowSteps").innerHTML = FLOW.map((x,i)=>`<button class="tap ${i<s?"done":""}" data-flow="${i}" ${i===s?'aria-current="step"':""} aria-label="Step ${i+1}: ${esc(x.t)}">${i+1}</button>`).join("");
+  $("#flowCard").innerHTML = `<span class="eyebrow">Step ${s+1} of ${FLOW.length}</span><h3>${esc(f.t)}</h3><p>${esc(f.d)}</p>
+    <div class="actions"><button class="btn tap" data-flowstep="-1" ${s===0?"disabled":""}>Back</button><button class="btn primary tap" data-flowstep="1" ${s===FLOW.length-1?"disabled":""}>Next step</button>
+    <button class="btn ghost tap" data-equip="${tool.id}">Tool: ${esc(tool.name)}</button></div>`;
+}
+function renderBiz(){
+  $("#bizModels").innerHTML = BIZ.map(b=>`<div class="card"><h3>${esc(b.name)}</h3><p>${esc(b.how)}</p><dl class="kv"><dt>Examples</dt><dd>${esc(b.ex)}</dd><dt>Capital</dt><dd>${esc(b.capex)}</dd></dl></div>`).join("");
+  $("#roadmap").innerHTML = ROADMAP.map((r,i)=>`<div class="rstep ${state.road[i]?"done":""}"><button class="num tap" data-road="${i}" aria-pressed="${!!state.road[i]}" aria-label="Mark step ${i+1} done">${state.road[i]?"✓":i+1}</button><div><h3>${esc(r.t)}</h3><p class="muted">${esc(r.d)}</p></div></div>`).join("");
+  const pct = Math.round(100 * Object.values(state.road).filter(Boolean).length / ROADMAP.length);
+  $("#roadPct").textContent = pct + "% done"; $("#roadBar").style.width = pct + "%";
+  $("#funding").innerHTML = FUNDING.map(f=>`<div class="card"><h3>${esc(f.name)}</h3><p>${esc(f.body)}</p><div class="actions"><a class="btn ghost tap" href="${f.url}" target="_blank" rel="noopener">Official site ${ICON.ext}</a></div></div>`).join("");
+  calc();
+}
+function calc(){
+  const A = +$("#cDie").value, D0 = +$("#cD0").value, cost = +$("#cWafer").value, d = +$("#cDiam").value;
+  $("#oDie").textContent = A + " mm²"; $("#oD0").textContent = D0.toFixed(2) + " /cm²"; $("#oWafer").textContent = "$" + cost.toLocaleString();
+  const gross = Math.max(0, Math.floor(Math.PI*(d/2)**2/A - Math.PI*d/Math.sqrt(2*A)));
+  const Y = Math.exp(-(A/100)*D0), good = Math.floor(gross*Y);
+  $("#rGross").textContent = gross.toLocaleString(); $("#rYield").textContent = (Y*100).toFixed(1) + "%"; $("#rGood").textContent = good.toLocaleString();
+  $("#rCost").textContent = good ? "$" + (cost/good).toFixed(cost/good < 10 ? 2 : 0) : "—";
+  // wafer map
+  const R = 96, side = Math.sqrt(A) * (2*R/d); let s = `<circle cx="100" cy="100" r="${R}" fill="var(--surface-2)" stroke="var(--line)"/>`;
+  let seed = Math.round(A*7 + D0*1000);
+  const rnd = () => (seed = (seed*9301 + 49297) % 233280) / 233280;
+  if(side >= 2.2){
+    for(let y=100-R; y<100+R; y+=side) for(let x=100-R; x<100+R; x+=side){
+      const corners = [[x,y],[x+side,y],[x,y+side],[x+side,y+side]];
+      if(corners.every(([cx,cy])=>Math.hypot(cx-100,cy-100)<=R)) s += `<rect x="${x+.3}" y="${y+.3}" width="${side-.6}" height="${side-.6}" fill="${rnd()<Y?"var(--up)":"var(--down)"}" opacity=".85"/>`;
+    }
+  } else s += `<text x="100" y="104" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="IBM Plex Mono, monospace">${gross.toLocaleString()} dies</text>`;
+  s += `<rect x="94" y="${100+R-4}" width="12" height="5" fill="var(--bg)"/>`;
+  $("#waferViz").innerHTML = s;
+}
+
+/* ---------- RENDER: SAVED ---------- */
+function updateBadge(){ const n = Object.keys(state.saved).length; const b = $("#savedBadge"); if(b){ b.textContent = n; b.hidden = !n; } }
+function renderSaved(){
+  const types = [["all","All"],["news","News"],["paper","Papers"],["job","Jobs"],["equip","Learning"],["stock","Stocks"],["radar","Radar"]];
+  renderChips($("#savedChips"), types, state.savedFilter, "savedf");
+  const ids = Object.keys(state.saved).sort((a,b)=>state.saved[b].at - state.saved[a].at)
+    .filter(id => state.savedFilter==="all" || state.saved[id].type===state.savedFilter);
+  if(!ids.length){
+    $("#savedGrid").innerHTML = `<div class="empty"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="1.6"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+      <b>Nothing saved ${state.savedFilter==="all"?"yet":"here yet"}</b><span class="muted">Tap Save on a story, paper, job, stock or tool to keep it here with your own notes.</span>
+      <button class="btn primary tap" data-go="today">Browse today's news</button></div>`;
+    return;
+  }
+  $("#savedGrid").innerHTML = ids.map(id=>{
+    const t = state.saved[id].type; let title, sub, link, open = "";
+    if(t==="stock"){ const tk = id.slice(2); const w = WATCH.find(x=>x[0]===tk); title = tk + (w?" · "+w[1]:""); sub = w?w[3]:""; link = "https://finance.yahoo.com/quote/"+tk; }
+    else { const f = findItem(id); if(!f) return ""; const it = f.item;
+      title = it.title || it.name || it.org; sub = it.summary || it.take || it.short || it.note || it.body || "";
+      link = it.url || ""; if(t==="equip") open = `<button class="btn tap" data-equip="${id}">Open lesson</button>`; if(t==="radar") open = `<button class="btn tap" data-radar="${id}">Open</button>`; }
+    const label = { news:"News", paper:"Paper", job:"Job", equip:"Learning", stock:"Stock", radar:"Radar" }[t];
+    return `<article class="card saved-item"><div class="meta"><span class="tag">${label}</span><span class="mono">Saved ${new Date(state.saved[id].at).toLocaleDateString()}</span></div>
+      <h3>${esc(title)}</h3><p class="muted">${esc(sub)}</p>
+      <label class="muted" for="note-${id}" style="font-size:.78rem">Your note</label>
+      <textarea id="note-${id}" data-note="${id}" placeholder="Why this matters to you, follow-ups, interview prep...">${esc(state.notes[id]||"")}</textarea>
+      <div class="actions">${open}${link?`<a class="btn ghost tap" href="${link}" target="_blank" rel="noopener">Open source ${ICON.ext}</a>`:""}<button class="btn ghost tap" data-unsave="${t}|${id}">Remove</button></div></article>`;
+  }).join("");
+}
+
+/* ---------- SEARCH ---------- */
+function renderSearch(q){
+  const s = q.toLowerCase(); const hit = o => JSON.stringify(o).toLowerCase().includes(s);
+  const res = [...NEWS.filter(hit).map(newsCard), ...PAPERS.filter(hit).map(paperCard), ...JOBS.filter(hit).map(jobCard), ...EQUIP.filter(hit).map(equipCard)];
+  $("#searchTitle").textContent = `${res.length} result${res.length===1?"":"s"} for “${q}”`;
+  $("#searchGrid").innerHTML = res.join("") || `<div class="empty"><b>No matches</b><span class="muted">Try a company (TSMC), a tool (etch) or a topic (HBM).</span></div>`;
+}
+
+/* ---------- SHEET ---------- */
+let sampleFn = null, sampleCtl = null;
+function openSheet(html){
+  const sh = $("#sheet"), p = $("#sheetPanel"); p.innerHTML = `<div class="grab"></div>` + html; sh.hidden = false; p.scrollTop = 0;
+  requestAnimationFrame(()=> p.classList.remove("enter")); buzz(8);
+  const first = p.querySelector("button, a, input"); if(first) first.focus({ preventScroll:true });
+}
+function closeSheet(){ const p = $("#sheetPanel"); if(sampleCtl) sampleCtl.abort(); p.classList.add("enter"); setTimeout(()=> $("#sheet").hidden = true, 200); }
+function askBlock(context, placeholder, starters){
+  return `<div class="ask" data-context="${esc(context)}"><b>${sampleFn ? "Ask Claude" : "Ask a doubt"}</b>
+    <div class="chips">${starters.map(s=>`<button class="chip tap" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+    <form class="ask-row" data-askform><input id="askInput" placeholder="${esc(placeholder)}" aria-label="Your question">${sampleFn ? '<button class="btn primary tap" type="submit">Ask</button>' : ""}</form>
+    <div class="actions"><a class="btn tap" data-ext="pplx" href="https://www.perplexity.ai/" target="_blank" rel="noopener">Search Perplexity ${ICON.ext}</a><a class="btn tap" data-ext="claude" href="https://claude.ai/new" target="_blank" rel="noopener">Ask in Claude ${ICON.ext}</a></div>
+    <div class="answer" aria-live="polite"></div></div>`;
+}
+/* Instant search: opens Perplexity or Claude with the question plus the topic it is about */
+function extUrl(kind, box){
+  const q = box.querySelector("#askInput").value.trim() || "Explain this for a semiconductor engineering student";
+  const full = q + "\n\nContext: " + box.dataset.context.slice(0, 700);
+  return (kind === "pplx" ? "https://www.perplexity.ai/search?q=" : "https://claude.ai/new?q=") + encodeURIComponent(full);
+}
+async function runAsk(box, question){
+  const out = box.querySelector(".answer"); if(sampleCtl) sampleCtl.abort(); sampleCtl = new AbortController(); const ctl = sampleCtl;
+  out.textContent = "Thinking…"; buzz(10);
+  const prompt = `You are a friendly semiconductor fabrication tutor inside a learning app. Context the learner is looking at:\n\n${box.dataset.context}\n\nLearner's question: ${question}\n\nAnswer in plain text (no markdown headers), at most 180 words, clear for an engineering student. Use concrete numbers where helpful.`;
+  try { await sampleFn(prompt, { signal: ctl.signal, onText: ({text}) => { out.textContent = text; } }); buzz([8,30,8]); }
+  catch(e){ if(e && e.code==="cancelled") return; out.textContent = (e && e.text) || "";
+    const msg = { not_granted:"Claude access was not allowed for this page.", rate_limited:"Too many questions right now. Try again in a minute.", sampling_disabled:"Claude isn't available for this account." }[e && e.code] || "Couldn't get an answer. Try again.";
+    out.textContent += (out.textContent ? "\n\n" : "") + msg; }
+}
+function openEquip(id){
+  const e = EQUIP.find(x=>x.id===id); if(!e) return;
+  openSheet(`<div class="sheet-head"><div><span class="eyebrow">Fab equipment</span><h2 id="sheetTitle">${esc(e.name)}</h2></div><button class="icon-btn tap" data-close aria-label="Close">✕</button></div>
+    <section><h3>Principle</h3><p>${esc(e.principle)}</p></section>
+    <section><h3>How it works</h3><ol>${e.how.map(h=>`<li>${esc(h)}</li>`).join("")}</ol></section>
+    <section><h3>Key numbers</h3><dl class="kv">${e.numbers.map(([k,v])=>`<dt>${esc(k)}</dt><dd class="mono">${esc(v)}</dd>`).join("")}</dl></section>
+    <section><h3>What's new</h3><p class="why">${esc(e.novelty)}</p></section>
+    <section><h3>Who makes it</h3><p>${esc(e.vendors)}</p></section>
+    <section><h3>Check yourself</h3><div class="quiz" data-quiz="${e.id}"><p>${esc(e.quiz.q)}</p>${e.quiz.opts.map((o,i)=>`<button class="tap" data-ans="${i}">${esc(o)}</button>`).join("")}</div></section>
+    ${askBlock(`${e.name}. ${e.principle} ${e.novelty}`, "Ask anything about this tool", ["Explain like I'm new to fabs","What can go wrong in this step?","How is it different at 2nm?"])}
+    <div class="actions">${saveBtn("equip", e.id)}</div>`);
+}
+function openExplain(id){
+  const f = findItem(id); if(!f) return; const it = f.item;
+  const title = it.title, body = it.summary || it.take;
+  openSheet(`<div class="sheet-head"><div><span class="eyebrow">${f.type==="paper"?"Paper":"News"} explainer</span><h2 id="sheetTitle">${esc(title)}</h2></div><button class="icon-btn tap" data-close aria-label="Close">✕</button></div>
+    <p>${esc(body)}</p>${it.why?`<p class="why">${esc(it.why)}</p>`:""}
+    ${askBlock(`${title}. ${body} ${it.why||""}`, "Ask a follow-up", ["Explain the technology behind this","What does this mean for jobs?","Who wins and who loses?"])}
+    <div class="actions">${saveBtn(f.type, id)}<a class="btn ghost tap" href="${it.url}" target="_blank" rel="noopener">Read source ${ICON.ext}</a></div>`);
+}
+function openRadar(id){
+  const r = RADAR.find(x=>x.id===id); if(!r) return;
+  openSheet(`<div class="sheet-head"><div><span class="eyebrow">Innovation radar · ${STAGES[r.stage]}</span><h2 id="sheetTitle">${esc(r.name)}</h2></div><button class="icon-btn tap" data-close aria-label="Close">✕</button></div>
+    <p>${esc(r.detail)}</p><p class="muted">${esc(r.note)}</p>
+    ${askBlock(`${r.name}: ${r.detail}`, "Ask about this technology", ["How does it work physically?","Which companies lead it?","What still blocks it?"])}
+    <div class="actions">${saveBtn("radar", r.id)}</div>`);
+}
+
+/* ---------- NAV ---------- */
+const TABS = [
+  ["today","Today",'<path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5"/>'],
+  ["markets","Markets",'<path d="M4 19h16M6 15l4-4 3 3 5-6"/>'],
+  ["jobs","Jobs",'<rect x="4" y="7" width="16" height="12" rx="2"/><path d="M9 7V5h6v2"/>'],
+  ["papers","Papers",'<path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/>'],
+  ["learn","Learn",'<path d="M3 9l9-5 9 5-9 5zM7 11v5c3 2 7 2 10 0v-5"/>'],
+  ["saved","Saved",'<path d="M6 3h12v18l-6-4-6 4z"/>']
+];
+function renderTabs(){
+  $("#tabBar").innerHTML = TABS.map(([k,l,p])=>`<button class="tap" data-tab="${k}" ${state.tab===k?'aria-current="page"':""}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">${p}</svg>${l}${k==="saved"?'<span class="badge" id="savedBadge" hidden></span>':""}</button>`).join("");
+  updateBadge();
+}
+function go(tab, quiet){
+  state.tab = tab; $("#q").value = ""; $("#v-search").hidden = true;
+  document.querySelectorAll("main > .view[data-view]").forEach(v=> v.hidden = v.dataset.view !== tab);
+  document.querySelectorAll("#tabBar button").forEach(b=> b.dataset.tab===tab ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current"));
+  if(tab==="saved") renderSaved();
+  if(!quiet){ buzz(6); window.scrollTo({ top:0, behavior:"smooth" }); }
+  try { history.replaceState(null, "", "#" + tab); } catch(e){}
+}
+function renderAll(){ renderToday(); renderMarkets(); renderJobs(); renderPapers(); renderLearn(); renderSaved(); updateBadge(); }
+
+/* ---------- EVENTS ---------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("button, a"); if(!t) { if(!e.target.closest("#menu") && !e.target.closest("#settingsBtn")) $("#menu").hidden = true; return; }
+  const d = t.dataset;
+  if(d.tab) return go(d.tab);
+  if(d.go) return go(d.go);
+  if(d.save){ const [ty,id] = d.save.split("|"); return toggleSave(ty, id, t); }
+  if(d.unsave){ const [ty,id] = d.unsave.split("|"); return toggleSave(ty, id); }
+  if(d.cat){ state.cat = d.cat; buzz(6); return renderToday(); }
+  if(d.region){ state.region = d.region; buzz(6); return renderToday(); }
+  if(d.seg){ state.seg = d.seg; buzz(6); return renderMarkets(); }
+  if(d.jobregion){ state.jobRegion = d.jobregion; buzz(6); return renderJobs(); }
+  if(d.topic){ state.paperTopic = d.topic; buzz(6); return renderPapers(); }
+  if(d.savedf){ state.savedFilter = d.savedf; buzz(6); return renderSaved(); }
+  if(d.l){ state.learn = d.l; buzz(6); return renderLearn(); }
+  if(d.equip) return openEquip(d.equip);
+  if(d.explain) return openExplain(d.explain);
+  if(d.radar) return openRadar(d.radar);
+  if(d.close !== undefined) return closeSheet();
+  if(d.flow){ state.flow = +d.flow; buzz(8); return renderFlow(); }
+  if(d.flowstep){ state.flow = Math.max(0, Math.min(FLOW.length-1, state.flow + +d.flowstep)); buzz(8); return renderFlow(); }
+  if(d.road){ const i = +d.road; state.road[i] = !state.road[i]; buzz(state.road[i] ? [15,40,15] : 8); saveLocal(); renderBiz();
+    if(Object.values(state.road).filter(Boolean).length === ROADMAP.length) toast("Roadmap complete. Go build it."); return; }
+  if(d.ans){ const q = t.closest("[data-quiz]"); const eq = EQUIP.find(x=>x.id===q.dataset.quiz); const ok = +d.ans === eq.quiz.a;
+    q.querySelectorAll("button").forEach((b,i)=>{ b.classList.toggle("right", i===eq.quiz.a && ok); b.classList.toggle("wrong", false); });
+    if(ok){ buzz([10,30,10]); toast("Correct"); } else { t.classList.add("wrong"); buzz([30,60,30]); toast("Not quite, try again"); } return; }
+  if(d.ext){ t.href = extUrl(d.ext, t.closest(".ask")); buzz(6); return; }
+  if(d.starter){ const box = t.closest(".ask"); box.querySelector("#askInput").value = d.starter; buzz(6); if(sampleFn) return runAsk(box, d.starter); return; }
+  if(t.id==="settingsBtn"){ const m = $("#menu"); m.hidden = !m.hidden; t.setAttribute("aria-expanded", !m.hidden); buzz(6); return; }
+  if(t.tagName === "A") buzz(6);
+});
+document.addEventListener("submit", e => { if(e.target.matches("[data-askform]")){ e.preventDefault(); const box = e.target.closest(".ask"); const q = box.querySelector("#askInput").value.trim(); if(q && sampleFn) runAsk(box, q); } });
+let noteT; document.addEventListener("input", e => {
+  if(e.target.dataset.note){ state.notes[e.target.dataset.note] = e.target.value; clearTimeout(noteT); noteT = setTimeout(saveLocal, 500); }
+  if(["cDie","cD0","cWafer"].includes(e.target.id)) calc();
+  if(e.target.id==="flowRange"){ state.flow = +e.target.value; renderFlow(); buzz(4); }
+});
+$("#cDiam").addEventListener("change", calc);
+$("#sheetBg").addEventListener("click", closeSheet);
+document.addEventListener("keydown", e => { if(e.key==="Escape" && !$("#sheet").hidden) closeSheet(); });
+$("#hapticsToggle").addEventListener("change", e => { state.haptics = e.target.checked; saveLocal(); if(state.haptics) buzz([10,40,10]); toast(state.haptics ? "Haptics on" : "Haptics off"); });
+$("#themeSel").addEventListener("change", e => { state.theme = e.target.value; applyTheme(); saveLocal(); buzz(6); });
+/* Android app back button: close the top layer first, then return to Today */
+window.__wlBack = () => {
+  if(!$("#sheet").hidden){ closeSheet(); return true; }
+  if(!$("#menu").hidden){ $("#menu").hidden = true; return true; }
+  if($("#q").value){ go(state.tab, true); return true; }
+  if(state.tab !== "today"){ go("today"); return true; }
+  return false;
+};
+function applyTheme(){ if(state.theme==="system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", state.theme); }
+let qT; $("#q").addEventListener("input", e => { clearTimeout(qT); qT = setTimeout(()=>{ const q = e.target.value.trim();
+  if(!q){ $("#v-search").hidden = true; document.querySelectorAll("main > .view[data-view]").forEach(v=> v.hidden = v.dataset.view !== state.tab); return; }
+  document.querySelectorAll("main > .view[data-view]").forEach(v=> v.hidden = true); $("#v-search").hidden = false; renderSearch(q); }, 180); });
+
+/* ---------- LIVE FEED ----------
+   On the website the Android app loads, a GitHub job refreshes live.json every few hours (headlines, arXiv papers,
+   chip stock prices), so the app stays current even when the curated daily refresh has not run. Elsewhere it is absent. */
+const LIVE_LABELS = { semi:"Live semiconductor headlines", labs:"Live from R&D labs", jobs:"Live hiring news", world:"World news", arxiv:"Fresh on arXiv" };
+function ago(iso){ const m = Math.max(1, Math.round((Date.now() - Date.parse(iso)) / 60000));
+  return m < 60 ? m + "m ago" : m < 1440 ? Math.round(m/60) + "h ago" : Math.round(m/1440) + "d ago"; }
+function liveBox(id, key, items, after){
+  if(!items || !items.length) return;
+  let box = document.getElementById(id);
+  if(!box){ box = document.createElement("div"); box.id = id; box.className = "live-box"; after.insertAdjacentElement("afterend", box); }
+  box.innerHTML = `<div class="section-head"><h2>${LIVE_LABELS[key]}</h2><span class="note-strip"><span class="live-dot"></span>auto-updated</span></div>
+    <ul class="live-list">${items.map(i=>`<li><a class="tap" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.t)}</a>
+    <span class="meta">${esc(i.src || "")}${i.time ? " · " + ago(i.time) : ""}</span></li>`).join("")}</ul>`;
+}
+async function loadLive(){
+  if(!/^https?:$/.test(location.protocol)) return;
+  try {
+    const r = await fetch("live.json?" + Date.now(), { cache:"no-store" }); if(!r.ok) return;
+    const d = await r.json(), s = d.sections || {};
+    liveBox("liveSemi", "semi", s.semi, $("#v-today .brief"));
+    liveBox("liveWorld", "world", (s.world || []).slice(0, 6), $("#radar"));
+    liveBox("liveLabs", "labs", s.labs, $("#liveSemi") || $("#v-today .brief"));
+    liveBox("liveJobs", "jobs", s.jobs, $("#v-jobs .section-head"));
+    liveBox("liveArxiv", "arxiv", s.arxiv, $("#v-papers .section-head"));
+    if(d.stocks && d.stocks.length){
+      let k = $("#liveStocks"); if(!k){ k = document.createElement("div"); k.id = "liveStocks"; k.className = "kpis"; $("#v-markets .section-head").insertAdjacentElement("afterend", k); }
+      k.innerHTML = d.stocks.map(q=>`<a class="kpi tap" href="https://finance.yahoo.com/quote/${encodeURIComponent(q.sym)}" target="_blank" rel="noopener"><span class="eyebrow">${esc(q.label)}</span><b>${q.price.toLocaleString(undefined,{maximumFractionDigits:2})}</b>
+        <span class="${q.pct>=0?"delta-up":"delta-down"}">${q.pct>=0?"▲":"▼"} ${Math.abs(q.pct).toFixed(2)}%</span></a>`).join("");
+    }
+    if(d.updated) $("#feedStamp").textContent += ` · live ${ago(d.updated)}`;
+  } catch(e){}
+}
+
+/* ---------- BOOT ---------- */
+loadLocal(); applyTheme();
+$("#hapticsToggle").checked = state.haptics; $("#themeSel").value = state.theme;
+if(window.AndroidHaptics) $("#liveLink").hidden = false;
+renderTabs(); renderAll();
+const startTab = (location.hash || "").slice(1);
+go(TABS.some(t=>t[0]===startTab) ? startTab : "today", true);
+setSync(false);
+(async () => {
+  try { if(window.claude && claude.use){ sampleFn = await claude.use("sample"); } } catch(e){ sampleFn = null; }
+  initRemote();
+})();
+loadLive();
+</script>
+
+</body></html></body></html>
