@@ -279,6 +279,15 @@ body::before { background: var(--bg); }
 #player b { display: block; font-size: .88rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #player .meta { color: inherit; opacity: .7; }
 #player .icon-btn { color: inherit; background: transparent; border: 0; font-size: 1rem; }
+/* Keep every screen inside the phone's width: let flex/grid children shrink and long text wrap */
+main, .view, .view > *, #podBody, #liveJobList, .live-box, .section-head > * { min-width: 0; }
+.section-head { flex-wrap: wrap; }
+.seg { max-width: 100%; overflow-x: auto; }
+.live-list a, .live-list .meta, .ep b, .ep .meta, .vcard .vt { overflow-wrap: anywhere; }
+.tabs .inner { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.tabs button { min-width: 0; overflow: hidden; white-space: nowrap; }
+@media (max-width: 340px) { .tabs button { font-size: .56rem; } }
+html, body { overflow-x: hidden; }
 </style>
 
 <header class="top">
