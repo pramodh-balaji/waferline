@@ -263,6 +263,7 @@ body::before { background: var(--bg); }
 .small { font-size: .8rem; } .small-h { font-size: .95rem; margin: 14px 0 8px; }
 .eps { list-style: none; margin: 0 0 8px; padding: 0; }
 .ep { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.ep > div { flex: 1; min-width: 0; }
 .ep b { display: block; font-weight: 500; line-height: 1.35; }
 .play { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--accent); color: var(--accent-fg); font-size: .85rem; cursor: pointer; }
 .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; margin-bottom: 10px; }
@@ -1230,6 +1231,10 @@ const CHANNELS = [["Asianometry","https://www.youtube.com/@Asianometry"],["TechT
   ["SemiAnalysis","https://www.youtube.com/@SemiAnalysis"],["Anastasi In Tech","https://www.youtube.com/@AnastasiInTech"],
   ["Chip Stock Investor","https://www.youtube.com/@ChipStockInvestor"],["Branch Education","https://www.youtube.com/@BranchEducation"]];
 const liveSec = k => (LIVE && LIVE.sections && LIVE.sections[k]) || [];
+/* "4007" (seconds) or "1:06:47" -> "1h 7m" / "18m" */
+function fmtDur(d){ const p = String(d).split(":").map(Number); if(p.some(isNaN)) return d;
+  const sec = p.reduce((a,b)=>a*60+b, 0), h = Math.floor(sec/3600), m = Math.round(sec%3600/60); return h ? `${h}h ${m}m` : `${m}m`; }
+const freshEps = () => liveSec("audio").map((e,i)=>[e,i]).filter(([e])=>!e.time || Date.now()-Date.parse(e.time) < 120*86400000);
 function videoCard(v){ return `<button class="vcard tap" data-video="${esc(v.vid)}" data-vtitle="${esc(v.t)}"><img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(v.vid)}/mqdefault.jpg" alt="">
   <span class="vt">${esc(v.t)}</span><span class="meta">${esc(v.src)}${v.time ? " · " + ago(v.time) : ""}</span></button>`; }
 function renderPodcasts(){
@@ -1240,8 +1245,8 @@ function renderPodcasts(){
       <div class="chips">${CHANNELS.map(([n,u])=>`<a class="chip tap" href="${u}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div>`; return; }
   const shows = ["All", ...new Set(vids.map(v=>v.src))];
   box.innerHTML = `<div class="section-head"><h3>Listen</h3><span class="muted small">Keeps playing with the screen off</span></div>
-    <ul class="eps">${eps.slice(0,12).map((ep,i)=>`<li class="ep"><button class="play tap" data-ep="${i}" aria-label="Play">▶</button>
-      <div><b>${esc(ep.t)}</b><span class="meta">${esc(ep.src)}${ep.dur ? " · " + esc(ep.dur) : ""}${ep.time ? " · " + ago(ep.time) : ""}</span></div></li>`).join("")}</ul>
+    <ul class="eps">${freshEps().slice(0,12).map(([ep,i])=>`<li class="ep"><button class="play tap" data-ep="${i}" aria-label="Play">▶</button>
+      <div><b>${esc(ep.t)}</b><span class="meta">${esc(ep.src)}${ep.dur ? " · " + esc(fmtDur(ep.dur)) : ""}${ep.time ? " · " + ago(ep.time) : ""}</span></div></li>`).join("")}</ul>
     <div class="section-head"><h3>Watch</h3><span class="muted small">Semiconductor YouTube</span></div>
     <div class="chips">${shows.map(x=>`<button class="chip tap" data-pod="${esc(x)}" aria-pressed="${x===state.pod}">${esc(x)}</button>`).join("")}</div>
     <div class="vgrid">${vids.filter(v=>state.pod==="All"||v.src===state.pod).slice(0,24).map(videoCard).join("")}</div>`;
