@@ -8,7 +8,9 @@ last 30 days, here Hacker News points and YouTube views, which need no keys.
 Runs on GitHub Actions on a schedule (see .github/workflows/refresh.yml), so the app stays current with the PC off.
 Standard library only. A source that fails keeps its previous data from the existing live.json.
 """
+import html
 import json
+import os
 import re
 import sys
 import time
@@ -20,7 +22,13 @@ from email.utils import parsedate_to_datetime
 
 UA = "Mozilla/5.0 (Waferline live feed)"
 GN = "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q="
+BING = "https://www.bing.com/news/search?format=rss&count=30&q="  # has a short summary for each story
 
+BING_FEEDS = {  # Bing returns nothing for OR-queries, so each section merges a few simple searches
+    "semi": ["semiconductor", "TSMC chip", "chipmaker", "ASML lithography", "chip fab plant"],
+    "labs": ["semiconductor research breakthrough", "chip lithography transistor research", "imec research chip"],
+    "jobs": ["semiconductor hiring engineers", "chip fab jobs workforce"],
+}
 FEEDS = {
     "semi": (GN + urllib.parse.quote('semiconductor OR chipmaker OR TSMC OR ASML OR "chip fab" when:1d'), 10),
     "labs": (GN + urllib.parse.quote('(imec OR "CEA-Leti" OR "IBM Research" OR transistor OR lithography OR "chip research") '
@@ -59,6 +67,34 @@ WORKDAY = [  # (host, tenant, site, company)
 JOB_TERMS = ["process engineer", "yield engineer", "lithography", "equipment engineer", "India"]
 CHIP_WORDS = re.compile(r"chip|semicon|TSMC|fab\b|fabs\b|lithograph|ASML|wafer|Intel|Nvidia|transistor|foundr|Micron|EUV|HBM|DRAM|Samsung|SK hynix|silicon", re.I)
 INDIA = re.compile(r"India|Bangalore|Bengaluru|Hyderabad|Chennai|Noida|Pune|Gujarat|Sanand|Dholera", re.I)
+WORKDAY += [("globalfoundries.wd1.myworkdayjobs.com", "globalfoundries", "External", "GlobalFoundries")]
+JOB_TERMS += ["Singapore", "Germany", "Ireland", "Netherlands"]
+GREENHOUSE = [("tenstorrent", "Tenstorrent"), ("graphcore", "Graphcore"), ("lightmatter", "Lightmatter"), ("psiquantum", "PsiQuantum")]
+SMARTRECRUITERS = [("BoschGroup", "Bosch Semiconductors", "semiconductor")]
+TECH_ROLE = re.compile(r"engineer|scientist|technician|physicist|process|design|verification|research|fab|packag|yield|litho|manufactur", re.I)
+REGIONS = [
+    ("Singapore", re.compile(r"Singapore|\bSGP\b|, SG\b", re.I)),
+    ("India", INDIA),
+    ("Europe", re.compile(r"Germany|Dresden|Munich|M\u00fcnchen|Reutlingen|Ireland|Leixlip|Dublin|Netherlands|Eindhoven|Veldhoven|Belgium|Leuven|"
+                          r"France|Grenoble|Crolles|Italy|Agrate|Catania|Austria|Villach|Graz|United Kingdom|\bUK\b|England|Bristol|"
+                          r"Cambridge, UK|Scotland|Serbia|Belgrade|Poland|Spain|Sweden|Finland|Denmark|Switzerland|Israel|Hungary|Budapest|"
+                          r"Romania|Milano|Milan|Nijmegen|Heimstetten|\b(DEU|FRA|NLD|ITA|IRL|GBR|AUT|BEL|HUN|ROU|POL|ESP)\b|"
+                          r", (DE|FR|NL|IT|IE|GB|AT|BE|HU|RO|PL|ES|SE|FI|CH)\b", re.I)),
+    ("US", re.compile(r"^US\b|United States|USA|\b(CA|TX|OR|AZ|NY|ID|MA|WA|NM|VT|FL|CO|NC|UT|MN|PA|VA|DC)\b|California|Texas|Oregon|"
+                      r"Arizona|New York|Idaho|Boise|Massachusetts|Washington|New Mexico|Vermont|Santa Clara|San Jose|Austin|Hillsboro|"
+                      r"Chandler|Phoenix|Malta|Albany|Boston|Mountain View|Roseville|Palo Alto", re.I)),
+]
+
+
+def region_of(loc, title=""):
+    """Region from the location; the title is only a fallback, and never for US state codes (OR, ID, CA are words)."""
+    for name, rx in REGIONS:
+        if rx.search(loc):
+            return name
+    for name, rx in REGIONS[:3]:
+        if rx.search(title):
+            return name
+    return "US" if re.search(r"United States|\bUSA\b", title) else "Other"
 
 
 def get(url, data=None, headers=None):
@@ -73,19 +109,53 @@ def iso(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def brief(text, n=200):
+    """Plain-text summary: drop HTML and feed boilerplate, cut at a sentence or word boundary."""
+    t = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    t = re.sub(r"The post .* appeared first on .*$", "", t)
+    t = " ".join(t.split())
+    if len(t) <= n:
+        return t
+    cut = t[:n]
+    end = cut.rfind(". ")
+    return cut[: end + 1] if end > n * 0.5 else cut[: cut.rfind(" ")] + "…"
+
+
+def bing(queries, limit, seen):
+    """Round-robin merge of several Bing News searches, newest first within each."""
+    lists = []
+    for q in queries:
+        try:
+            lists.append(rss(BING + urllib.parse.quote(q), limit, seen))
+        except Exception as e:
+            print(f"bing {q}: {e}", file=sys.stderr)
+    merged = [x for group in zip(*[l + [None] * (limit - len(l)) for l in lists]) for x in group if x] if lists else []
+    merged.sort(key=lambda x: x.get("time", ""), reverse=True)
+    return merged[:limit]
+
+
 def rss(url, limit, seen):
     root = ET.fromstring(get(url))
     out = []
     for item in root.iter("item"):
-        title = (item.findtext("title") or "").strip()
+        title = html.unescape((item.findtext("title") or "").strip())
         src = (item.findtext("source") or "").strip()
+        for child in item:  # Bing puts the publisher in <News:Source>
+            if child.tag.endswith("}Source") and child.text:
+                src = child.text.strip()
         if src and title.endswith(" - " + src):
             title = title[: -len(src) - 3]
         key = re.sub(r"\W+", "", title.lower())[:80]
         if not title or key in seen:
             continue
         seen.add(key)
-        entry = {"t": title, "url": (item.findtext("link") or "").strip(), "src": src or "BBC News"}
+        link = (item.findtext("link") or "").strip()
+        if "bing.com/news/apiclick" in link:  # unwrap Bing's redirect to the publisher's own page
+            link = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url", [link])[0]
+        entry = {"t": title, "url": link, "src": src or "BBC News"}
+        desc = brief(item.findtext("description") or "")
+        if desc and not desc.startswith(title[:40]):
+            entry["d"] = desc
         try:
             entry["time"] = iso(parsedate_to_datetime(item.findtext("pubDate")))
         except (TypeError, ValueError):
@@ -107,19 +177,22 @@ def arxiv():
             "url": e.findtext("a:id", "", ns).replace("http://", "https://"),
             "src": "arXiv · " + (authors[0] + (" et al." if len(authors) > 1 else "") if authors else ""),
             "time": e.findtext("a:published", "", ns),
+            "d": brief(e.findtext("a:summary", "", ns), 220),
         })
     return out
 
 
 def quote(sym, label):
-    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym) + "?range=1d&interval=1d"
-    meta = json.loads(get(url))["chart"]["result"][0]["meta"]
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym) + "?range=1mo&interval=1d"
+    res = json.loads(get(url))["chart"]["result"][0]
+    meta = res["meta"]
+    closes = [round(c, 2) for c in res["indicators"]["quote"][0]["close"] if c is not None]
     price = meta["regularMarketPrice"]
-    prev = meta.get("chartPreviousClose") or meta.get("previousClose")
-    pct = meta.get("regularMarketChangePercent")
-    if pct is None and prev:
-        pct = (price - prev) / prev * 100
-    return {"sym": sym, "label": label, "price": round(price, 2), "pct": round(pct or 0, 2)}
+    prev = closes[-2] if len(closes) > 1 else meta.get("chartPreviousClose")
+    pct = (price - prev) / prev * 100 if prev else 0
+    month = (price - closes[0]) / closes[0] * 100 if closes else 0
+    return {"sym": sym, "label": label, "price": round(price, 2), "pct": round(pct, 2), "month": round(month, 1),
+            "spark": closes, "cur": meta.get("currency", "")}
 
 
 def youtube():
@@ -194,10 +267,58 @@ def jobs():
                     continue
                 seen.add(path)
                 loc = j.get("locationsText", "")
-                out.append({"t": j.get("title", ""), "org": company, "loc": loc, "posted": j.get("postedOn", ""),
-                            "india": bool(INDIA.search(loc + " " + j.get("title", ""))),
+                title = j.get("title", "")
+                out.append({"t": title, "org": company, "loc": loc, "posted": j.get("postedOn", ""),
+                            "region": region_of(loc, title), "india": bool(INDIA.search(loc + " " + title)),
                             "url": f"https://{host}/{site}{path}"})
     return out
+
+
+def board_jobs():
+    """Greenhouse and SmartRecruiters job APIs, which allow automated readers (they also work from GitHub's servers)."""
+    out = []
+    for board, company in GREENHOUSE:
+        try:
+            data = json.loads(get(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs"))
+        except Exception as e:
+            print(f"greenhouse {board}: {e}", file=sys.stderr)
+            continue
+        for j in data.get("jobs", []):
+            title, loc = j.get("title", ""), (j.get("location") or {}).get("name", "")
+            if TECH_ROLE.search(title):
+                out.append({"t": title, "org": company, "loc": loc, "posted": (j.get("updated_at") or "")[:10],
+                            "region": region_of(loc, title), "india": bool(INDIA.search(loc)), "url": j.get("absolute_url", "")})
+    for cid, company, q in SMARTRECRUITERS:
+        try:
+            data = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{cid}/postings?limit=100&q={urllib.parse.quote(q)}"))
+        except Exception as e:
+            print(f"smartrecruiters {cid}: {e}", file=sys.stderr)
+            continue
+        for p in data.get("content", []):
+            l = p.get("location") or {}
+            loc = ", ".join(x for x in (l.get("city"), l.get("country", "").upper()) if x)
+            country = {"DE": "Germany", "US": "United States", "SG": "Singapore", "IN": "India"}.get(l.get("country", "").upper(), "")
+            out.append({"t": p.get("name", ""), "org": company, "loc": loc, "posted": (p.get("releasedDate") or "")[:10],
+                        "region": region_of(loc + " " + country), "india": l.get("country", "").lower() == "in",
+                        "url": f"https://jobs.smartrecruiters.com/{cid}/{p.get('id')}"})
+    return out
+
+
+def all_jobs(path):
+    """Workday blocks GitHub's servers, so the PC fetches it (jobs_workday.json) and the cloud merges that file in."""
+    wd_path = os.path.join(os.path.dirname(os.path.abspath(path)), "jobs_workday.json")
+    if os.environ.get("GITHUB_ACTIONS") or os.environ.get("WAFERLINE_SKIP_WORKDAY"):
+        try:
+            with open(wd_path, encoding="utf-8") as f:
+                wd = json.load(f)
+        except (OSError, ValueError):
+            wd = []
+    else:
+        wd = jobs()
+        if wd:
+            with open(wd_path, "w", encoding="utf-8") as f:
+                json.dump(wd, f, ensure_ascii=False)
+    return wd + board_jobs()
 
 
 def buzz():
@@ -224,7 +345,12 @@ def main(path):
     sections, seen, ok = {}, set(), 0
     for key, (url, limit) in FEEDS.items():
         try:
-            sections[key] = rss(url, limit, seen)
+            items = bing(BING_FEEDS.get(key, []), limit, seen)
+        except Exception as e:
+            print(f"bing {key}: {e}", file=sys.stderr)
+            items = []
+        try:
+            sections[key] = items if len(items) >= limit // 2 else items + rss(url, limit - len(items), seen)
             ok += 1
         except Exception as e:  # keep yesterday's items for this section
             print(f"{key}: {e}", file=sys.stderr)
@@ -235,7 +361,7 @@ def main(path):
     except Exception as e:
         print(f"arxiv: {e}", file=sys.stderr)
         sections["arxiv"] = old.get("sections", {}).get("arxiv", [])
-    for key, fn in (("podcasts", youtube), ("audio", audio), ("joblist", jobs), ("buzz", buzz)):
+    for key, fn in (("podcasts", youtube), ("audio", audio), ("joblist", lambda: all_jobs(path)), ("buzz", buzz)):
         try:
             sections[key] = fn()
             if sections[key]:

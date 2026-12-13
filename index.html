@@ -1,9 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Waferline</title><meta name="robots" content="noindex"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Waferline</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: a phone-first app shell. Sticky top bar with search, one scrolling view, fixed bottom tab bar, slide-up detail sheet. */
 :root {
@@ -288,6 +285,12 @@ main, .view, .view > *, #podBody, #liveJobList, .live-box, .section-head > * { m
 .tabs button { min-width: 0; overflow: hidden; white-space: nowrap; }
 @media (max-width: 340px) { .tabs button { font-size: .56rem; } }
 html, body { overflow-x: hidden; }
+/* v1.7 */
+.brief-d { margin: 2px 0 0; font-size: .86rem; line-height: 1.45; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+#liveStocks .kpi { border: 1px solid var(--line); text-align: left; cursor: pointer; font: inherit; }
+.spark { display: block; width: 100%; height: 28px; margin-top: 4px; }
+.bigspark .spark { height: 140px; margin: 12px 0 6px; }
+#liveStocks { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 </style>
 
 <header class="top">
@@ -1205,6 +1208,8 @@ document.addEventListener("click", e => {
   if(d.pstop !== undefined) return stopPlay();
   if(d.pod){ state.pod = d.pod; buzz(6); return renderPodcasts(); }
   if(d.joborg){ state.jobOrg = d.joborg; buzz(6); return renderLiveJobs(); }
+  if(d.jobreg){ state.jobReg = d.jobreg; state.jobOrg = "All"; buzz(6); return renderLiveJobs(); }
+  if(d.stock){ buzz(8); return openStock(+d.stock); }
   if(d.starter){ const box = t.closest(".ask"); box.querySelector("#askInput").value = d.starter; buzz(6); if(sampleFn) return runAsk(box, d.starter); return; }
   if(t.id==="settingsBtn"){ const m = $("#menu"); m.hidden = !m.hidden; t.setAttribute("aria-expanded", !m.hidden); buzz(6); return; }
   if(t.tagName === "A") buzz(6);
@@ -1235,7 +1240,10 @@ let qT; $("#q").addEventListener("input", e => { clearTimeout(qT); qT = setTimeo
 
 /* ---------- PODCASTS, LIVE JOBS, ASK SEARCH, AUDIO PLAYER (v1.6) ---------- */
 let LIVE = null;
-state.pod = "All"; state.jobOrg = "All";
+state.pod = "All"; state.jobOrg = "All"; state.jobReg = "Mine";
+const JOB_REGS = [["Mine","Europe · Singapore · US"],["Europe","Europe"],["Singapore","Singapore"],["US","US"],["India","India"],["All","All"]];
+const regionOk = j => { const r = j.region || (j.india ? "India" : "Other");
+  return state.jobReg==="All" || (state.jobReg==="Mine" ? ["Europe","Singapore","US"].includes(r) : r===state.jobReg); };
 const CHANNELS = [["Asianometry","https://www.youtube.com/@Asianometry"],["TechTechPotato","https://www.youtube.com/@TechTechPotato"],
   ["SemiAnalysis","https://www.youtube.com/@SemiAnalysis"],["Anastasi In Tech","https://www.youtube.com/@AnastasiInTech"],
   ["Chip Stock Investor","https://www.youtube.com/@ChipStockInvestor"],["Branch Education","https://www.youtube.com/@BranchEducation"]];
@@ -1293,12 +1301,15 @@ function liveSearch(q){
 function renderLiveJobs(){
   const list = liveSec("joblist"); if(!list.length) return;
   let box = $("#liveJobList"); if(!box){ box = document.createElement("div"); box.id = "liveJobList"; $("#v-jobs .section-head").insertAdjacentElement("afterend", box); }
-  const orgs = ["All", "India", ...new Set(list.map(j=>j.org))];
-  const shown = list.filter(j=> state.jobOrg==="All" || (state.jobOrg==="India" ? j.india : j.org===state.jobOrg));
+  const inReg = list.filter(regionOk), orgs = ["All", ...new Set(inReg.map(j=>j.org))];
+  if(!orgs.includes(state.jobOrg)) state.jobOrg = "All";
+  const shown = inReg.filter(j=> state.jobOrg==="All" || j.org===state.jobOrg);
   box.innerHTML = `<div class="section-head"><h2>Open roles</h2><span class="note-strip"><span class="live-dot"></span>${list.length} live from company career sites</span></div>
+    <div class="chips">${JOB_REGS.map(([k,l])=>`<button class="chip tap" data-jobreg="${k}" aria-pressed="${k===state.jobReg}">${esc(l)} <span class="muted">${list.filter(j=>{const o=state.jobReg; state.jobReg=k; const r=regionOk(j); state.jobReg=o; return r;}).length}</span></button>`).join("")}</div>
     <div class="chips">${orgs.map(o=>`<button class="chip tap" data-joborg="${esc(o)}" aria-pressed="${o===state.jobOrg}">${esc(o)}</button>`).join("")}</div>
     <ul class="live-list">${shown.slice(0,40).map(j=>`<li><a class="tap" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.t)}</a>
-      <span class="meta">${esc(j.org)} · ${esc(j.loc)}${j.posted ? " · " + esc(j.posted) : ""}</span></li>`).join("") || '<li class="muted">No roles for this filter right now.</li>'}</ul>`;
+      <span class="meta">${esc(j.org)} · ${esc(j.loc)}${j.posted ? " · " + esc(j.posted) : ""}</span></li>`).join("") || '<li class="muted">No roles for this filter right now.</li>'}</ul>
+    ${shown.length > 40 ? `<p class="muted small">Showing 40 of ${shown.length}. Pick a company to see more.</p>` : ""}`;
 }
 /* Audio: the Android app plays through a native service (continues with the screen off, stops when the app is closed);
    browsers use an <audio> element. */
@@ -1333,6 +1344,24 @@ function renderPlayer(){
 /* Called by the Android app when playback changes outside the page (notification buttons, episode end). */
 window.__wlAudio = st => { if(st === "stopped"){ Player.i = -1; Player.playing = false; } else Player.playing = st === "playing"; renderPlayer(); };
 
+/* ---------- MARKET CHARTS (v1.7) ---------- */
+function spark(pts, w, h){
+  if(!pts || pts.length < 2) return "";
+  const lo = Math.min(...pts), hi = Math.max(...pts), span = hi - lo || 1, up = pts[pts.length-1] >= pts[0];
+  const xy = pts.map((v,i)=>`${(i/(pts.length-1)*w).toFixed(1)},${(h - 2 - (v-lo)/span*(h-4)).toFixed(1)}`).join(" ");
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${xy}" fill="none" stroke="var(${up?"--up":"--down"})" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function openStock(i){
+  const q = (LIVE && LIVE.stocks || [])[i]; if(!q) return;
+  const fmt = v => v.toLocaleString(undefined,{maximumFractionDigits:2});
+  openSheet(`<span class="eyebrow">${esc(q.sym)}</span><h2>${esc(q.label)} ${fmt(q.price)} <small class="muted">${esc(q.cur||"")}</small></h2>
+    <p><span class="${q.pct>=0?"delta-up":"delta-down"}">${q.pct>=0?"▲":"▼"} ${Math.abs(q.pct).toFixed(2)}% today</span> ·
+       <span class="${(q.month||0)>=0?"delta-up":"delta-down"}">${(q.month||0)>=0?"+":""}${q.month||0}% this month</span></p>
+    <div class="bigspark">${spark(q.spark, 320, 140)}</div>
+    <p class="muted small">Daily closes, past month${q.spark ? ` · low ${fmt(Math.min(...q.spark))} · high ${fmt(Math.max(...q.spark))}` : ""}. Prices are delayed and not investment advice.</p>
+    <div class="actions"><a class="btn tap" href="https://finance.yahoo.com/quote/${encodeURIComponent(q.sym)}" target="_blank" rel="noopener">Full quote ${ICON.ext}</a></div>`);
+}
+
 /* ---------- LIVE FEED ----------
    On the website the Android app loads, a GitHub job refreshes live.json every few hours (headlines, arXiv papers,
    chip stock prices), so the app stays current even when the curated daily refresh has not run. Elsewhere it is absent. */
@@ -1345,14 +1374,23 @@ function liveBox(id, key, items, after){
   if(!box){ box = document.createElement("div"); box.id = id; box.className = "live-box"; after.insertAdjacentElement("afterend", box); }
   box.innerHTML = `<div class="section-head"><h2>${LIVE_LABELS[key]}</h2><span class="note-strip"><span class="live-dot"></span>auto-updated</span></div>
     <ul class="live-list">${items.map(i=>`<li><a class="tap" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.t)}</a>
-    <span class="meta">${esc(i.src || "")}${i.time ? " · " + ago(i.time) : ""}</span></li>`).join("")}</ul>`;
+    ${i.d ? `<p class="brief-d">${esc(i.d)}</p>` : ""}<span class="meta">${esc(i.src || "")}${i.time ? " · " + ago(i.time) : ""}</span></li>`).join("")}</ul>`;
 }
+const LIVE_KEY = "waferline.live";
 async function loadLive(){
   if(!/^https?:$/.test(location.protocol)) return;
+  try { const c = localStorage.getItem(LIVE_KEY); if(c) applyLive(JSON.parse(c)); } catch(e){}
   try {
     const r = await fetch("live.json?" + Date.now(), { cache:"no-store" }); if(!r.ok) return;
-    const d = await r.json(), s = d.sections || {};
+    const t = await r.text(); applyLive(JSON.parse(t));
+    try { localStorage.setItem(LIVE_KEY, t); } catch(e){}
+  } catch(e){}
+}
+function applyLive(d){
+  try {
+    const s = d.sections || {};
     LIVE = d; renderPodcasts(); renderLiveJobs();
+    if(d.stocks) LIVE.stocks = d.stocks;
     liveBox("liveSemi", "semi", s.semi, $("#v-today .brief"));
     liveBox("liveWorld", "world", (s.world || []).slice(0, 6), $("#radar"));
     liveBox("liveLabs", "labs", s.labs, $("#liveSemi") || $("#v-today .brief"));
@@ -1361,10 +1399,10 @@ async function loadLive(){
     liveBox("liveArxiv", "arxiv", s.arxiv, $("#v-papers .section-head"));
     if(d.stocks && d.stocks.length){
       let k = $("#liveStocks"); if(!k){ k = document.createElement("div"); k.id = "liveStocks"; k.className = "kpis"; $("#v-markets .section-head").insertAdjacentElement("afterend", k); }
-      k.innerHTML = d.stocks.map(q=>`<a class="kpi tap" href="https://finance.yahoo.com/quote/${encodeURIComponent(q.sym)}" target="_blank" rel="noopener"><span class="eyebrow">${esc(q.label)}</span><b>${q.price.toLocaleString(undefined,{maximumFractionDigits:2})}</b>
-        <span class="${q.pct>=0?"delta-up":"delta-down"}">${q.pct>=0?"▲":"▼"} ${Math.abs(q.pct).toFixed(2)}%</span></a>`).join("");
+      k.innerHTML = d.stocks.map((q,i)=>`<button class="kpi tap" data-stock="${i}"><span class="eyebrow">${esc(q.label)}</span><b>${q.price.toLocaleString(undefined,{maximumFractionDigits:2})}</b>
+        <span class="${q.pct>=0?"delta-up":"delta-down"}">${q.pct>=0?"▲":"▼"} ${Math.abs(q.pct).toFixed(2)}%</span>${spark(q.spark, 120, 28)}</button>`).join("");
     }
-    if(d.updated) $("#feedStamp").textContent += ` · live ${ago(d.updated)}`;
+    if(d.updated){ const fs = $("#feedStamp"); fs.textContent = fs.textContent.replace(/ · live .*$/, "") + ` · live ${ago(d.updated)}`; }
   } catch(e){}
 }
 
