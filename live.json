@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-13T02:07:14Z",
+ "updated": "2026-12-13T02:29:44Z",
  "sections": {
   "semi": [
-   {
-    "t": "PM Modi inaugurates Micron Technology’s Semiconductor plant at Sanand in Gujarat",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUWVjSlFkVko4c2Ytd0V1cXZtN0kzbWxXNktTYTZEV2RTTUpNWmtiMXVNT3lwUVcyWGZaaUk5M001SjdMOU1aV185VWl6TVQtOWdsaWdXNngxcmg1TkppV2JIQ3lDOHJBWHJYZ3J4MWZWTTR2OWo1aHZ3ZEd2dVR4c2pYSkgwbVZJNUd3ejB4bkpHYzktYVNBT0Z0NldfZmxFUkQ1dmpUOTBUb083V2h3Q0NKeFhnT2RlZUpLREdzQQ?oc=5",
-    "src": "News On AIR",
-    "time": "2026-12-13T00:02:43Z"
-   },
    {
     "t": "Semiconductor and AI Revolution",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5",
@@ -61,6 +55,12 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0VNMXJibWtRUS1GWFBWV19uSkZBUTljUVp0RGZOelBfY0pEUVVIbmRfLXZYWUdMZ2YyMnQ0VFh3cmMtVjdhb3BpNV8zSjZPdmFZZW03TWV2ZnlGZ3ZtTWRxUzRiUHVlU0M1TmhXOUxZUTJMMURQYkVtWk82WEgzR2syeGplZ2duSlJqaVpBWGp4aURIZW1XS2dja3FSNkk0cGJlSl9GLVBsdnRzb0FGNkRTbE53ZVh3VTNscnRqM0FWekR2alE?oc=5",
     "src": "scanx.trade",
     "time": "2026-12-12T12:29:44Z"
+   },
+   {
+    "t": "Electronics Minister Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in Tokyo",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYUIzOGtjVl82UjVqcl9TOVdmN2xkQmVSeFhEWTRJQTlrRlQxLTdfS2doTndCcFF6Wmd2clRRejhKV1NfTHV0LTNkMDNXQmVFSGwzQl81aU5HZzJhRXJ2R0hIX21PREctZzljaFRDVnE4aTg3UnJlYXRkN1lGS2ctVXRIamhJcnhSMjhoWF9iUUtXel8zVzNiUERYekYzNUxaYW1wLXJxVjVzbmVqQWFZTTJpcWl4TGFpdVBiamRXSThzXzc2cFFnTmpweEVoel9zczhER2hMaHk?oc=5",
+    "src": "News On AIR",
+    "time": "2026-12-12T14:16:11Z"
    }
   ],
   "labs": [
@@ -144,7 +144,7 @@
     "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "time": "2026-12-12T21:08:28Z"
+    "time": "2026-12-13T02:09:38Z"
    },
    {
     "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -237,6 +237,1909 @@
     "url": "https://arxiv.org/abs/2612.05706v1",
     "src": "arXiv · M. G. Mikulicz et al.",
     "time": "2026-12-03T13:48:23Z"
+   }
+  ],
+  "podcasts": [
+   {
+    "t": "Why This Software Stock Could Thrive in the AI Era (VEEV)",
+    "vid": "Dl2Z_VSmN2g",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=Dl2Z_VSmN2g",
+    "time": "2026-12-12T15:00:08+00:00",
+    "views": 2552
+   },
+   {
+    "t": "The Market Thinks Marvell Will Miss Its $35 Target  #chipstockinvestor #semiconductors",
+    "vid": "-MTxLFQd6oM",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=-MTxLFQd6oM",
+    "time": "2026-12-12T15:00:03+00:00",
+    "views": 778
+   },
+   {
+    "t": "Stop Writing Off Big Tech as AI Losers",
+    "vid": "zQWVyFWVpQY",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=zQWVyFWVpQY",
+    "time": "2026-12-12T14:00:01+00:00",
+    "views": 471
+   },
+   {
+    "t": "Jensen Rehired, Encryption Scary! // The Tech Poutine 11th December 2026",
+    "vid": "-n7rNvzMmz0",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=-n7rNvzMmz0",
+    "time": "2026-12-12T06:31:50+00:00",
+    "views": 5562
+   },
+   {
+    "t": "The Fed Hiked. Is This 2022 All Over Again for Stocks?",
+    "vid": "tqLKxQRQWvg",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=tqLKxQRQWvg",
+    "time": "2026-12-11T15:00:08+00:00",
+    "views": 6605
+   },
+   {
+    "t": "How do AI Processors Work?",
+    "vid": "vDwLVl_A_Sk",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=vDwLVl_A_Sk",
+    "time": "2026-12-11T13:21:12+00:00",
+    "views": 321196
+   },
+   {
+    "t": "The Soviet UNIX Connected a Dying Country",
+    "vid": "82bDdAJ_UnI",
+    "src": "Asianometry",
+    "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
+    "time": "2026-12-10T23:00:06+00:00",
+    "views": 148006
+   },
+   {
+    "t": "The Market Doesn't Believe Marvell's $35 EPS Target",
+    "vid": "ISAQ2SKOmxc",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=ISAQ2SKOmxc",
+    "time": "2026-12-10T15:00:13+00:00",
+    "views": 7225
+   },
+   {
+    "t": "Everyone wants fast tokens. Few will pay the premium.",
+    "vid": "icjpiZtrRKk",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=icjpiZtrRKk",
+    "time": "2026-12-09T18:55:07+00:00",
+    "views": 265
+   },
+   {
+    "t": "#CrowdStrike + #Zscaler: Great Deal, But Don't Rush In",
+    "vid": "naly6GaEAlk",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=naly6GaEAlk",
+    "time": "2026-12-09T16:00:13+00:00",
+    "views": 605
+   },
+   {
+    "t": "Is Amazon coming for NVIDIA?🚨",
+    "vid": "9PNerL87fCU",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=9PNerL87fCU",
+    "time": "2026-12-08T19:43:33+00:00",
+    "views": 429
+   },
+   {
+    "t": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
+    "vid": "D3dB9OAHXSE",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=D3dB9OAHXSE",
+    "time": "2026-12-08T18:35:21+00:00",
+    "views": 8157
+   },
+   {
+    "t": "Sodium Ion Batteries are Here. Now What?",
+    "vid": "fqZ9olqIEwM",
+    "src": "Asianometry",
+    "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
+    "time": "2026-12-06T23:00:08+00:00",
+    "views": 658601
+   },
+   {
+    "t": "China Just Built America's Worst Fear",
+    "vid": "ib1xhxNvo_k",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=ib1xhxNvo_k",
+    "time": "2026-12-06T17:00:12+00:00",
+    "views": 338536
+   },
+   {
+    "t": "NVIDIA is putting a data center in space. No joke.",
+    "vid": "YYrDjobqNV0",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=YYrDjobqNV0",
+    "time": "2026-12-05T20:43:06+00:00",
+    "views": 1302
+   },
+   {
+    "t": "Austria Revolutionized Steelmaking with Pure Oxygen",
+    "vid": "6TW3BTOsS3U",
+    "src": "Asianometry",
+    "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
+    "time": "2026-12-03T23:00:31+00:00",
+    "views": 231545
+   },
+   {
+    "t": "Jensen called chip smuggling into China fake news. Our model says 1.5 GW got through.",
+    "vid": "z3YKdGZDSBg",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=z3YKdGZDSBg",
+    "time": "2026-12-03T12:01:07+00:00",
+    "views": 1360
+   },
+   {
+    "t": "Warren Buffett passed away today at 96.",
+    "vid": "XXyztext2E4",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=XXyztext2E4",
+    "time": "2026-12-02T03:14:56+00:00",
+    "views": 670
+   },
+   {
+    "t": "Hollow Core: Breakthrough Optical Fiber",
+    "vid": "g6mOO3D9Mkc",
+    "src": "Asianometry",
+    "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
+    "time": "2026-11-29T23:00:24+00:00",
+    "views": 899173
+   },
+   {
+    "t": "Elon Musk Just Broke Every Data Center Rule",
+    "vid": "5UYzv09kq2E",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=5UYzv09kq2E",
+    "time": "2026-11-25T18:01:17+00:00",
+    "views": 466293
+   },
+   {
+    "t": "Why the Soviet GitHub Failed",
+    "vid": "CIFWlxQrl88",
+    "src": "Asianometry",
+    "url": "https://www.youtube.com/watch?v=CIFWlxQrl88",
+    "time": "2026-11-22T23:00:22+00:00",
+    "views": 421989
+   },
+   {
+    "t": "TSMC Making 3D DRAM?",
+    "vid": "nIzRMNjTm50",
+    "src": "Asianometry",
+    "url": "https://www.youtube.com/watch?v=nIzRMNjTm50",
+    "time": "2026-11-19T23:00:31+00:00",
+    "views": 205060
+   },
+   {
+    "t": "What exactly IS Binary?",
+    "vid": "ETHe--0iTic",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=ETHe--0iTic",
+    "time": "2026-11-19T19:20:19+00:00",
+    "views": 36110
+   },
+   {
+    "t": "AMD's Biggest Week of The Year... // The Tech Poutine 16th November2026",
+    "vid": "PFVzkVsmwOY",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=PFVzkVsmwOY",
+    "time": "2026-11-16T17:08:37+00:00",
+    "views": 17879
+   },
+   {
+    "t": "The Top 10 Candidates to Run NVIDIA",
+    "vid": "Z8IXQA6voHQ",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=Z8IXQA6voHQ",
+    "time": "2026-11-15T16:38:27+00:00",
+    "views": 15986
+   },
+   {
+    "t": "Everyone's Asking About The Bubble // The Tech Poutine 12th November 2026",
+    "vid": "Hcbpty6yUY4",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=Hcbpty6yUY4",
+    "time": "2026-11-12T17:37:33+00:00",
+    "views": 15327
+   },
+   {
+    "t": "Japan Just Reinvented Chipmaking",
+    "vid": "XnWlPhnHrK4",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=XnWlPhnHrK4",
+    "time": "2026-11-10T17:00:39+00:00",
+    "views": 643478
+   },
+   {
+    "t": "The 3-Nanometer Air Gap Inside Every Hard Drive",
+    "vid": "ZZTC_dXcC2o",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=ZZTC_dXcC2o",
+    "time": "2026-11-07T18:39:55+00:00",
+    "views": 360947
+   },
+   {
+    "t": "Episode 50!!  Where is all my memory? // 4th November 2026",
+    "vid": "SdpLpfAgj0k",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=SdpLpfAgj0k",
+    "time": "2026-11-05T06:34:21+00:00",
+    "views": 10098
+   },
+   {
+    "t": "This New Chip Factory Makes NO Chips",
+    "vid": "Sta9rF6sqAo",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=Sta9rF6sqAo",
+    "time": "2026-10-30T19:25:36+00:00",
+    "views": 199871
+   },
+   {
+    "t": "Conference Season! // The Tech Poutine 29th October 2026",
+    "vid": "OHtNaTeiQPQ",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=OHtNaTeiQPQ",
+    "time": "2026-10-29T16:30:30+00:00",
+    "views": 7813
+   },
+   {
+    "t": "The Flattest Surface in the World",
+    "vid": "VUPxowV0fsk",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=VUPxowV0fsk",
+    "time": "2026-10-16T20:56:05+00:00",
+    "views": 788594
+   },
+   {
+    "t": "China Just Built What America Feared Most",
+    "vid": "kWY3xuZnBEk",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=kWY3xuZnBEk",
+    "time": "2026-10-14T16:56:01+00:00",
+    "views": 686582
+   },
+   {
+    "t": "Printing 92 GPU Chips in Just 18 Seconds! 🤯",
+    "vid": "V8m9UTl9aqw",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=V8m9UTl9aqw",
+    "time": "2026-10-05T17:14:33+00:00",
+    "views": 354018
+   },
+   {
+    "t": "The Impossible Technology Every Chipmaker Is Chasing",
+    "vid": "rELx3ktdcx4",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=rELx3ktdcx4",
+    "time": "2026-09-30T16:41:51+00:00",
+    "views": 258479
+   },
+   {
+    "t": "How Does Tap to Pay Work? The Hidden Circuit in Your Credit Card",
+    "vid": "N_6k_jd5pnA",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=N_6k_jd5pnA",
+    "time": "2026-09-21T12:30:53+00:00",
+    "views": 791685
+   }
+  ],
+  "audio": [
+   {
+    "t": "Podcast EP383: How Quadric is Enabling the Next Wave of AI Deployment with Veer Kheterpal",
+    "src": "SemiWiki",
+    "audio": "https://semiwiki.com/wp-content/uploads/2026/11/Podcast-EP383.mp3",
+    "url": "https://semiwiki.com/podcast/podcast-ep383-how-quadric-is-enabling-the-next-wave-of-ai-deployment-with-veer-kheterpal/",
+    "dur": "17:47",
+    "time": "2026-12-11T18:00:03Z"
+   },
+   {
+    "t": "Robots: China-West Competition and Taiwan's Role in the Supply Chain | DSET Sunny Cheung & Nathanael Cheng",
+    "src": "ChinaTalk",
+    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL4268529565.mp3",
+    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL4268529565.mp3",
+    "dur": "4007",
+    "time": "2026-12-09T17:39:00Z"
+   },
+   {
+    "t": "AWS re:Invent, AI diffusion, and more AI compute and adoption trends.",
+    "src": "The Circuit",
+    "audio": "https://media.transistor.fm/489a9eb0/e44016ab.mp3",
+    "url": "https://share.transistor.fm/s/489a9eb0",
+    "dur": "3263",
+    "time": "2026-12-07T17:06:16Z"
+   },
+   {
+    "t": "Video EP13: Will Cowley Explains How Mach42 Automates Analog Design Optimization",
+    "src": "SemiWiki",
+    "audio": "https://semiwiki.com/wp-content/uploads/2026/12/Video-EP13-V2.mp4",
+    "url": "https://semiwiki.com/podcast/video-ep13-will-cowley-explains-how-mach42-automates-analog-design-optimization/",
+    "dur": "6:33",
+    "time": "2026-12-07T14:00:11Z"
+   },
+   {
+    "t": "Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
+    "src": "ChinaTalk",
+    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5479024768.mp3",
+    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5479024768.mp3",
+    "dur": "4204",
+    "time": "2026-12-07T11:39:00Z"
+   },
+   {
+    "t": "Podcast EP382: Charlie Janac Explains What Arteris Has Learned After Completing 1,000 Customer Design Starts",
+    "src": "SemiWiki",
+    "audio": "https://semiwiki.com/wp-content/uploads/2026/12/Podcast-EP382.mp3",
+    "url": "https://semiwiki.com/podcast/podcast-ep382-charlie-janac-explains-what-arteris-has-learned-after-completing-1000-customer-design-starts/",
+    "dur": "16:29",
+    "time": "2026-12-04T20:00:06Z"
+   },
+   {
+    "t": "WarTalk: Cyberpocalypse, Jensen, GTA the Great American Novel?",
+    "src": "ChinaTalk",
+    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL8068763004.mp3",
+    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL8068763004.mp3",
+    "dur": "2709",
+    "time": "2026-12-04T14:42:00Z"
+   },
+   {
+    "t": "NVDA Earnings, Ecosystem Analysis, Anthropic IPO",
+    "src": "The Circuit",
+    "audio": "https://media.transistor.fm/f316a1ec/7ce1cb5a.mp3",
+    "url": "https://share.transistor.fm/s/f316a1ec",
+    "dur": "3051",
+    "time": "2026-11-23T17:44:04Z"
+   },
+   {
+    "t": "Jensen Huang Resigns: NVIDIA's Succession Crisis and the Fate of the AI Supply Chain",
+    "src": "The Circuit",
+    "audio": "https://media.transistor.fm/69deac31/df30f14f.mp3",
+    "url": "https://share.transistor.fm/s/69deac31",
+    "dur": "3264",
+    "time": "2026-11-13T03:45:53Z"
+   },
+   {
+    "t": "One-on-One With proteanTecs CEO Shai Cohen",
+    "src": "Inside Chips",
+    "audio": "https://traffic.libsyn.com/secure/926e618d-5a8c-4d6e-8ff5-e8c8cd2ce898/shaifinal_-_HD_1080p.m4a?dest-id=4986820",
+    "url": "https://926e618d-5a8c-4d6e-8ff5-e8c8cd2ce898.libsyn.com/one-on-one-with-proteantecs-ceo-shai-cohen",
+    "dur": "28:01",
+    "time": "2026-02-17T08:01:00Z"
+   },
+   {
+    "t": "Big Changes Ahead For Semiconductor Manufacturing",
+    "src": "Inside Chips",
+    "audio": "https://traffic.libsyn.com/secure/926e618d-5a8c-4d6e-8ff5-e8c8cd2ce898/Kibarian_audio.m4a?dest-id=4986820",
+    "url": "https://926e618d-5a8c-4d6e-8ff5-e8c8cd2ce898.libsyn.com/big-changes-ahead-for-semiconductor-manufacturing",
+    "dur": "23:01",
+    "time": "2026-01-19T17:14:00Z"
+   },
+   {
+    "t": "One-On-One With Arteris CEO Charlie Janac",
+    "src": "Inside Chips",
+    "audio": "https://traffic.libsyn.com/secure/926e618d-5a8c-4d6e-8ff5-e8c8cd2ce898/Janac2audio.m4a?dest-id=4986820",
+    "url": "https://926e618d-5a8c-4d6e-8ff5-e8c8cd2ce898.libsyn.com/one-on-one-with-arteris-ceo-charlie-janac",
+    "dur": "15:02",
+    "time": "2025-09-12T07:00:00Z"
+   },
+   {
+    "t": "Inside Intel 2/2 – Digital Twins, AI, and the Future of Semiconductors",
+    "src": "The Future of Semiconductors",
+    "audio": "https://siemens.fm/assets/podcasts/363423cb464ab8c8dde6569c86eeb84134dad86fd080274aabdcd3e00712cb29/episodes/7df9da73851e33069625532ce650afed/bee4c73e82bbdc9c.mp3?source=rss&type=download",
+    "url": "https://siemens.fm/public/podcasts/363423cb464ab8c8dde6569c86eeb84134dad86fd080274aabdcd3e00712cb29/episodes/7df9da73851e33069625532ce650afed/details",
+    "dur": "00:17:56",
+    "time": "2025-07-08T08:20:49Z"
+   },
+   {
+    "t": "Inside Intel 1/2 – Digital Twins, AI, and the Future of Semiconductors",
+    "src": "The Future of Semiconductors",
+    "audio": "https://siemens.fm/assets/podcasts/363423cb464ab8c8dde6569c86eeb84134dad86fd080274aabdcd3e00712cb29/episodes/f82bc3467e16b45355ecff6dae4ae6c4/a59ce181b8d04654.mp3?source=rss&type=download",
+    "url": "https://siemens.fm/public/podcasts/363423cb464ab8c8dde6569c86eeb84134dad86fd080274aabdcd3e00712cb29/episodes/f82bc3467e16b45355ecff6dae4ae6c4/details",
+    "dur": "00:15:30",
+    "time": "2025-07-02T10:10:47Z"
+   },
+   {
+    "t": "Siemens & Analog Devices: Transforming Semiconductors with Sustainable Collaboration",
+    "src": "The Future of Semiconductors",
+    "audio": "https://siemens.fm/assets/podcasts/363423cb464ab8c8dde6569c86eeb84134dad86fd080274aabdcd3e00712cb29/episodes/fc0b22f5f8e3b66963d8d9a17e7b80f0/4bb8c7a7504a00c7.mp3?source=rss&type=download",
+    "url": "https://siemens.fm/public/podcasts/363423cb464ab8c8dde6569c86eeb84134dad86fd080274aabdcd3e00712cb29/episodes/fc0b22f5f8e3b66963d8d9a17e7b80f0/details",
+    "dur": "00:06:07",
+    "time": "2024-12-10T05:20:36Z"
+   }
+  ],
+  "joblist": [
+   {
+    "t": "Senior Process Engineer",
+    "org": "NVIDIA",
+    "loc": "Israel, Yokneam",
+    "posted": "Posted 4 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Process-Engineer_JR2029970"
+   },
+   {
+    "t": "Senior Assembly Process Engineer",
+    "org": "NVIDIA",
+    "loc": "2 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Senior-Assembly-Process-Engineer_JR2028277-1"
+   },
+   {
+    "t": "Senior Operations Process Engineer",
+    "org": "NVIDIA",
+    "loc": "US, CA, Santa Clara",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Operations-Process-Engineer_JR2023773"
+   },
+   {
+    "t": "Senior IC Packaging Process Engineer",
+    "org": "NVIDIA",
+    "loc": "Israel, Yokneam",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-IC-Packaging-Process-Engineer_JR2028291"
+   },
+   {
+    "t": "Senior Co-Packaged Optics Process Engineer",
+    "org": "NVIDIA",
+    "loc": "2 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Senior-Co-Packaged-Optics-Process-Engineer_JR2013095"
+   },
+   {
+    "t": "Manager, SMTA Engineering",
+    "org": "NVIDIA",
+    "loc": "Taiwan, Hsinchu",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Manager--SMTA-Engineering_JR2018566"
+   },
+   {
+    "t": "Senior PCB Engineer",
+    "org": "NVIDIA",
+    "loc": "US, CA, Santa Clara",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-PCB-Engineer_JR2017724"
+   },
+   {
+    "t": "Senior PCB Engineer",
+    "org": "NVIDIA",
+    "loc": "China, Shenzhen",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Senior-PCB-Engineer_JR2021109"
+   },
+   {
+    "t": "Senior Co-packaged Optics Product Engineer",
+    "org": "NVIDIA",
+    "loc": "Taiwan, Hsinchu",
+    "posted": "Posted 25 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Senior-Co-packaged-Optics-Product-Engineer_JR2029576-1"
+   },
+   {
+    "t": "Senior RMA Customer Service Transformation Engineer",
+    "org": "NVIDIA",
+    "loc": "US, CA, Santa Clara",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-RMA-Customer-Service-Transformation-Engineer_JR2021539"
+   },
+   {
+    "t": "Electrical Failure Analysis Engineer",
+    "org": "NVIDIA",
+    "loc": "Taiwan, Hsinchu",
+    "posted": "Posted 10 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Electrical-Failure-Analysis-Engineer_JR2025293"
+   },
+   {
+    "t": "Staff Product Engineer, Failure Analysis - Manufacturing",
+    "org": "NVIDIA",
+    "loc": "Mexico, Remote",
+    "posted": "Posted 11 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Mexico-Remote/Staff-Product-Engineer--Failure-Analysis---Manufacturing_JR2026208"
+   },
+   {
+    "t": "Test Product Engineer",
+    "org": "NVIDIA",
+    "loc": "Israel, Yokneam",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Test-Product-Engineer_JR2011845"
+   },
+   {
+    "t": "Senior Director, Board Product Development Engineering",
+    "org": "NVIDIA",
+    "loc": "US, CA, Santa Clara",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Director--Board-Product-Development-Engineering_JR2023311"
+   },
+   {
+    "t": "Senior Product Development Engineer - Boards",
+    "org": "NVIDIA",
+    "loc": "US, CA, Santa Clara",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Development-Engineer---Boards_JR2016909"
+   },
+   {
+    "t": "IC Test Engineer",
+    "org": "NVIDIA",
+    "loc": "Israel, Yokneam",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/IC-Test-Engineer_JR2023378"
+   },
+   {
+    "t": "Senior Product Development Engineer",
+    "org": "NVIDIA",
+    "loc": "US, CA, Santa Clara",
+    "posted": "Posted 13 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Development-Engineer_JR2026579"
+   },
+   {
+    "t": "Manager, ATE Test Engineering",
+    "org": "NVIDIA",
+    "loc": "US, CA, Santa Clara",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--ATE-Test-Engineering_JR2025681"
+   },
+   {
+    "t": "Product Engineer - Server",
+    "org": "NVIDIA",
+    "loc": "Taiwan, Hsinchu",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Product-Engineer---Server_JR2022862"
+   },
+   {
+    "t": "Product Engineer - Board",
+    "org": "NVIDIA",
+    "loc": "Taiwan, Hsinchu",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Product-Engineer---Board_JR2024426"
+   },
+   {
+    "t": "Research Scientist - Nemotron India",
+    "org": "NVIDIA",
+    "loc": "3 Locations",
+    "posted": "Posted 23 Days Ago",
+    "india": true,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Research-Scientist---Nemotron-India_JR2028483"
+   },
+   {
+    "t": "Workplace Designer, APAC and India",
+    "org": "NVIDIA",
+    "loc": "Taiwan, Taipei",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Workplace-Designer--APAC-and-India_JR2022998"
+   },
+   {
+    "t": "Manager, AI/HPC Infrastructure Technical Delivery — India",
+    "org": "NVIDIA",
+    "loc": "India, Pune",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Manager--AI-HPC-Infrastructure-Technical-Delivery---India_JR2024696"
+   },
+   {
+    "t": "System Specialist - Trade Compliance",
+    "org": "NVIDIA",
+    "loc": "India, Pune",
+    "posted": "Posted 8 Days Ago",
+    "india": true,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Specialist---Trade-Compliance_JR2030575"
+   },
+   {
+    "t": "Senior Developer Relations Manager",
+    "org": "NVIDIA",
+    "loc": "India, Bengaluru",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Developer-Relations-Manager_JR2021991"
+   },
+   {
+    "t": "Senior Developer Relations Manager",
+    "org": "NVIDIA",
+    "loc": "3 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Developer-Relations-Manager_JR2021999"
+   },
+   {
+    "t": "Senior Network Infrastructure Engineer",
+    "org": "NVIDIA",
+    "loc": "5 Locations",
+    "posted": "Posted 29 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Remote/Senior-Network-Infrastructure-Engineer_JR2015526"
+   },
+   {
+    "t": "Senior Developer Relations Manager",
+    "org": "NVIDIA",
+    "loc": "5 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Developer-Relations-Manager_JR2009801"
+   },
+   {
+    "t": "Senior Platform Engineer, Network Infrastructure",
+    "org": "NVIDIA",
+    "loc": "4 Locations",
+    "posted": "Posted 5 Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/Senior-Platform-Engineer--Network-Infrastructure_JR2021500"
+   },
+   {
+    "t": "Senior High-Performance Storage Architect - NVIS",
+    "org": "NVIDIA",
+    "loc": "4 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Mumbai/Senior-High-Performance-Storage-Architect---NVIS_JR2024694"
+   },
+   {
+    "t": "Module Process Engineer",
+    "org": "Intel",
+    "loc": "Ireland, Leixlip",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Module-Process-Engineer_JR0288959"
+   },
+   {
+    "t": "Director, Process Engineer – Dry Etch",
+    "org": "Intel",
+    "loc": "2 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Director--Process-Engineer---Dry-Etch_JR0285230-1"
+   },
+   {
+    "t": "Semiconductor Packaging Process Engineering Lead",
+    "org": "Intel",
+    "loc": "US, Arizona, Phoenix",
+    "posted": "Posted 29 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Semiconductor-Packaging-Process-Engineering-Lead_JR0289081-1"
+   },
+   {
+    "t": "Senior Lithography and Photomask Process Engineer",
+    "org": "Intel",
+    "loc": "Ireland, Leixlip",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Senior-Lithography-and-Photomask-Process-Engineer_JR0287375"
+   },
+   {
+    "t": "Packaging Module Process Development Engineer",
+    "org": "Intel",
+    "loc": "US, Arizona, Phoenix",
+    "posted": "Posted 3 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Packaging-Module-Process-Development-Engineer_JR0289940"
+   },
+   {
+    "t": "Senior / Staff Dry Etch Process Development Engineer",
+    "org": "Intel",
+    "loc": "US, New Mexico, Albuquerque",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Senior---Staff-Dry-Etch-Process-Development-Engineer_JR0288602"
+   },
+   {
+    "t": "NM Silicon Photonics Lithography Process Development Engineer",
+    "org": "Intel",
+    "loc": "US, New Mexico, Albuquerque",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/NM-Silicon-Photonics-Lithography-Process-Development-Engineer_JR0289004"
+   },
+   {
+    "t": "Intel Foundry Senior Epitaxy Process Development Engineer",
+    "org": "Intel",
+    "loc": "US, Oregon, Hillsboro",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Epitaxy-Process-Development-Engineer_JR0289472-1"
+   },
+   {
+    "t": "NM Silicon Photonics Senior Lithography Process Development Engineer",
+    "org": "Intel",
+    "loc": "US, New Mexico, Albuquerque",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/NM-Silicon-Photonics-Senior-Lithography-Process-Development-Engineer_JR0289002"
+   },
+   {
+    "t": "NM Silicon Photonics Dry Etch Process Development Engineer",
+    "org": "Intel",
+    "loc": "US, New Mexico, Albuquerque",
+    "posted": "Posted 24 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/NM-Silicon-Photonics-Dry-Etch-Process-Development-Engineer_JR0289137-1"
+   },
+   {
+    "t": "Process Integration and Yield Engineer",
+    "org": "Intel",
+    "loc": "US, Arizona, Phoenix",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Process-Integration-and-Yield-Engineer_JR0286650"
+   },
+   {
+    "t": "Yield Development Engineer",
+    "org": "Intel",
+    "loc": "Malaysia, Penang",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Yield-Development-Engineer_JR0287187"
+   },
+   {
+    "t": "Yield Analytics Engineer",
+    "org": "Intel",
+    "loc": "Malaysia, Penang",
+    "posted": "Posted 23 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Yield-Analytics-Engineer_JR0289277"
+   },
+   {
+    "t": "Yield Development Engineer",
+    "org": "Intel",
+    "loc": "US, Oregon, Hillsboro",
+    "posted": "Posted 9 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Yield-Development-Engineer_JR0289248"
+   },
+   {
+    "t": "Yield Development Engineer",
+    "org": "Intel",
+    "loc": "Malaysia, Penang",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Yield-Development-Engineer_JR0289864"
+   },
+   {
+    "t": "Yield Analytics Engineer",
+    "org": "Intel",
+    "loc": "Malaysia, Kulim",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289819-1"
+   },
+   {
+    "t": "Yield Analytics Engineer",
+    "org": "Intel",
+    "loc": "Malaysia, Kulim",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289821"
+   },
+   {
+    "t": "Yield Development Engineer",
+    "org": "Intel",
+    "loc": "US, Arizona, Phoenix",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Yield-Development-Engineer_JR0289863-1"
+   },
+   {
+    "t": "Staff EMIB-T Substrate Yield Engineer",
+    "org": "Intel",
+    "loc": "3 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Staff-EMIB-T-Substrate-Yield-Engineer_JR0287730-1"
+   },
+   {
+    "t": "Staff EMIB-T Substrate Yield Engineer",
+    "org": "Intel",
+    "loc": "2 Locations",
+    "posted": "Posted 19 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Staff-EMIB-T-Substrate-Yield-Engineer_JR0287734-1"
+   },
+   {
+    "t": "Senior Computational Lithography Engineer-SMO",
+    "org": "Intel",
+    "loc": "US, Oregon, Hillsboro",
+    "posted": "Posted 11 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Senior-Computational-Lithography-Engineer-SMO_JR0288575"
+   },
+   {
+    "t": "Senior Computational Lithography Engineer – Stochastic",
+    "org": "Intel",
+    "loc": "US, Oregon, Hillsboro",
+    "posted": "Posted 11 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Senior-Computational-Lithography-Engineer---Stochastic_JR0288563"
+   },
+   {
+    "t": "Intel Foundry- Lithography Scanner Principal Engineer",
+    "org": "Intel",
+    "loc": "US, Oregon, Hillsboro",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry--Lithography-Scanner-Principal-Engineer_JR0288790"
+   },
+   {
+    "t": "Ocotillo Technology Fabrication Senior Lithography Reticle Engineer",
+    "org": "Intel",
+    "loc": "US, Arizona, Phoenix",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Ocotillo-Technology-Fabrication-Senior-Lithography-Reticle-Engineer_JR0287825"
+   },
+   {
+    "t": "Intel Foundry Principal Engineer Overlay Development Engineer - Lithography",
+    "org": "Intel",
+    "loc": "US, Oregon, Hillsboro",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-Principal-Engineer-Overlay-Development-Engineer---Lithography_JR0287902"
+   },
+   {
+    "t": "Module Development Engineer",
+    "org": "Intel",
+    "loc": "US, California, Santa Clara",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Module-Development-Engineer_JR0289457"
+   },
+   {
+    "t": "Design Automation Engineer",
+    "org": "Intel",
+    "loc": "US, Oregon, Hillsboro",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Design-Automation-Engineer_JR0288249"
+   },
+   {
+    "t": "Accountant",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Accountant_JR0283198"
+   },
+   {
+    "t": "CPU DFT Manager",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/CPU-DFT-Manager_JR0285257"
+   },
+   {
+    "t": "IP RTL Senior Design Engineer",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/IP-RTL-Senior-Design-Engineer_JR0284056-1"
+   },
+   {
+    "t": "PDK Engineer",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/PDK-Engineer_JR0286525"
+   },
+   {
+    "t": "PDK Engineer",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/PDK-Engineer_JR0286523"
+   },
+   {
+    "t": "Analog Design Flow and Infrastructure Design Automation Manager",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Analog-Design-Flow-and-Infrastructure-Design-Automation-Manager_JR0286600-1"
+   },
+   {
+    "t": "PERC Rule Deck Development Engineer",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/PERC-Rule-Deck-Development-Engineer_JR0286602"
+   },
+   {
+    "t": "SoC Design Verification Engineer",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/SoC-Design-Verification-Engineer_JR0286727"
+   },
+   {
+    "t": "LVS Runset Development Engineer",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/LVS-Runset-Development-Engineer_JR0286746-1"
+   },
+   {
+    "t": "EDA Tools Hardware Engineer",
+    "org": "Intel",
+    "loc": "India, Bangalore",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/EDA-Tools-Hardware-Engineer_JR0286973"
+   },
+   {
+    "t": "Design Engineer, DRAM",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted Today",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Design-Engineer--DRAM_JR119965"
+   },
+   {
+    "t": "Principal DRAM Design Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted Today",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Principal-DRAM-Design-Engineer_JR119960"
+   },
+   {
+    "t": "Principal Design Engineer, DRAM",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted Today",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Principal-Design-Engineer--DRAM_JR119950"
+   },
+   {
+    "t": "Senior Design Engineer, DRAM",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted Today",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Senior-Design-Engineer--DRAM_JR119964"
+   },
+   {
+    "t": "Liquid Chemical Systems Engineer – Operations & Maintenance",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Liquid-Chemical-Systems-Engineer---Operations---Maintenance_JR119360-1"
+   },
+   {
+    "t": "Ecosystem Partner Manager",
+    "org": "Micron",
+    "loc": "San Jose, CA",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Ecosystem-Partner-Manager_JR120504"
+   },
+   {
+    "t": "New College Grad - Mixed Signal Design Engineer, HBM",
+    "org": "Micron",
+    "loc": "Richardson, TX",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR110753"
+   },
+   {
+    "t": "Senior DRAM Semiconductor Design Engineer",
+    "org": "Micron",
+    "loc": "Jalisco, Mexico",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Senior-DRAM-Semiconductor-Design-Engineer_JR119563"
+   },
+   {
+    "t": "Sr Engineer, Memory CAD, Guadalajara",
+    "org": "Micron",
+    "loc": "Jalisco, Mexico",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Sr-Engineer--Memory-CAD--Guadalajara_JR85768"
+   },
+   {
+    "t": "Senior Diffusion Process Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Senior-Diffusion-Process-Engineer_JR102758"
+   },
+   {
+    "t": "Manufacturing Shift Equipment Engineer - Diffusion",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Manufacturing-Shift-Equipment-Engineer---Diffusion_JR114111"
+   },
+   {
+    "t": "FE OCT CPEE Dry Etch DMTS",
+    "org": "Micron",
+    "loc": "Boise, ID - North Office",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---North-Office/FE-OCT-CPEE-Dry-Etch-DMTS_JR114413"
+   },
+   {
+    "t": "Senior Photolithography Equipment Owner Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Senior-Photolithography-Equipment-Owner-Engineer_JR120495"
+   },
+   {
+    "t": "ID1 Fab Engineer - Nitrogen (N2 Load Port) Tool Install Coordinator",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/ID1-Fab-Engineer---Nitrogen--N2--Tool-Install-Coordinator_JR119827"
+   },
+   {
+    "t": "ID1 Fab PAC (Pump, Abatement and Chiller) Tool Install Coordinator",
+    "org": "Micron",
+    "loc": "2 Locations",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/ID1-Fab-PAC--Pump--Abatement-and-Chiller--Tool-Install-Coordinator_JR119826"
+   },
+   {
+    "t": "SIG Senior PCB Layout Designer (HVM)",
+    "org": "Micron",
+    "loc": "Boise, ID - SIG Building",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---SIG-Building/SIG-Senior-PCB-Layout-Designer--HVM-_JR117273"
+   },
+   {
+    "t": "Senior Wet Etch Equipment Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Senior-Wet-Etch-Equipment-Engineer_JR102754"
+   },
+   {
+    "t": "Senior CMP Process Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/CMP-Process-Engineer_JR101724"
+   },
+   {
+    "t": "Wet Process Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Wet-Process-Engineer_JR106526"
+   },
+   {
+    "t": "Senior Engineer - AMD RET Design",
+    "org": "Micron",
+    "loc": "5 Locations",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Senior-Engineer---AMD-RET-Design_JR119372"
+   },
+   {
+    "t": "Dry Etch Advanced DRAM Process Development Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Dry-Etch-Advanced-DRAM-Process-Development-Engineer_JR119811-1"
+   },
+   {
+    "t": "Principal EUV Lithography Pathfinding Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - Main Site",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/EUV-Lithography-Pathfinding-Engineer--TPG_JR89829"
+   },
+   {
+    "t": "Engineer – RET Design",
+    "org": "Micron",
+    "loc": "5 Locations",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Engineer---RET-Design_JR119543"
+   },
+   {
+    "t": "Engineer – RET Design",
+    "org": "Micron",
+    "loc": "5 Locations",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Engineer---RET-Design_JR119445"
+   },
+   {
+    "t": "Engineer – RET Design",
+    "org": "Micron",
+    "loc": "5 Locations",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Engineer---RET-Design_JR119379-1"
+   },
+   {
+    "t": "Engineer – RET Design",
+    "org": "Micron",
+    "loc": "5 Locations",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Engineer---RET-Design_JR119376"
+   },
+   {
+    "t": "New College Grad - Photolithography Process Engineer",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted 3 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/New-College-Grad---Photolithography-Process-Engineer_JR101714"
+   },
+   {
+    "t": "INTERN - ATE PROCESS ENGINEER ID1",
+    "org": "Micron",
+    "loc": "Boise, ID - ID1",
+    "posted": "Posted 3 Days Ago",
+    "india": false,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/INTERN---ATE-PROCESS-ENGINEER-ID1_JR117486"
+   },
+   {
+    "t": "Principal Engineer - Advanced Patterning and DTCO",
+    "org": "Micron",
+    "loc": "Hyderabad - Phoenix Aquila, India",
+    "posted": "Posted 3 Days Ago",
+    "india": true,
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principal-Engineer---Advanced-Patterning-and-DTCO_JR119399-1"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer_R2616162"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer_R2616811"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Phoenix,AZ",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/PhoenixAZ/Process-Engineer_R2618070-1"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer_R2620975"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer_R2626234"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer_R2626629"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Process-Engineer_R2629819"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Tainan,TWN",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/TainanTWN/Process-Engineer_R2629820"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer_R2631277"
+   },
+   {
+    "t": "Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer_R2631273"
+   },
+   {
+    "t": "Senior Yield Engineer (m/f/d)",
+    "org": "Applied Materials",
+    "loc": "Heimstetten,DEU",
+    "posted": "Posted 6 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/HeimstettenDEU/Senior-Yield-Engineer--m-f-d-_R2633927"
+   },
+   {
+    "t": "Application Engineer III- PDC",
+    "org": "Applied Materials",
+    "loc": "Chandler,AZ",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Application-Engineer-III--E3-_R2622654-1"
+   },
+   {
+    "t": "Process Control Defectivity Engineer",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Process-Integration-Engineer_R2625537"
+   },
+   {
+    "t": "Product Engineer",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 2 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Process-Integration-Engineer_R2634742"
+   },
+   {
+    "t": "Process Engineer (BEOL)",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Ramp-Process-Engineer--BEOL-_R2625641"
+   },
+   {
+    "t": "Process Engineer (BEOL)",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 17 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Process-Engineer--BEOL-_R2632439"
+   },
+   {
+    "t": "Module Process Engineer",
+    "org": "Applied Materials",
+    "loc": "2 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/HsinchuTWN/Module-Process-Engineer_R2633197"
+   },
+   {
+    "t": "Productivity Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Productivity-Process-Engineer-IV_R2628904"
+   },
+   {
+    "t": "Productivity Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 19 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Productivity-Process-Engineer_R2628903"
+   },
+   {
+    "t": "DDP/MDP Module Process Engineer",
+    "org": "Applied Materials",
+    "loc": "Icheon-Gwango,KOR",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Icheon-GwangoKOR/DDP-MDP-Module-Process-Engineer_R2632157"
+   },
+   {
+    "t": "1804223 - Field Service Engineer Lithography/Photomask Engineer III",
+    "org": "Applied Materials",
+    "loc": "Boise,ID",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BoiseID/XMLNAME-1804223---Field-Service-Engineer-Lithography-Photomask-Engineer-III_R2630277"
+   },
+   {
+    "t": "Process Engineer II - Office of the CTO",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer-II---Office-of-the-CTO_R2614560"
+   },
+   {
+    "t": "Senior Director, Research & Development  - E-Beam Technology (m/f/d)",
+    "org": "Applied Materials",
+    "loc": "Heimstetten,DEU",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/HeimstettenDEU/Senior-Director--Research---Development----E-Beam-Technology--m-f-d-_R2620865"
+   },
+   {
+    "t": "Process Engineer E4",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer-E4_R2631982"
+   },
+   {
+    "t": "Process Engineer (BEOL)",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Process-Engineer--BEOL-_R2515490"
+   },
+   {
+    "t": "Senior / Lead Ramp Process Engineer (PVD)",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Ramp-Process-Engineer--PVD-_R2515489"
+   },
+   {
+    "t": "Principal/ Senior Reliability Engineer",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Principal--Senior-Reliability-Engineer_R2516821"
+   },
+   {
+    "t": "Lead / Senior Process Engineer (Wet Cleans)",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Lead---Senior-Process-Engineer--Wet-Cleans-_R2516729"
+   },
+   {
+    "t": "NPI - Product Technical Expert (m/f/d) - for semiconductor industry",
+    "org": "Applied Materials",
+    "loc": "Heimstetten,DEU",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/HeimstettenDEU/NPI---Product-Technical-Expert--m-f-d----for-semiconductor-industry_R2626361"
+   },
+   {
+    "t": "Quality Engineer - FEOL",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Quality-Engineer---FEOL_R2628545"
+   },
+   {
+    "t": "Metrology Equipment Engineer",
+    "org": "Applied Materials",
+    "loc": "Xi'an,CHN",
+    "posted": "Posted 3 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/XianCHN/Metrology-Equipment-Engineer_R2635270"
+   },
+   {
+    "t": "Equipment Engineer III (E3)",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Equipment-Engineer-III--E3-_R2629970"
+   },
+   {
+    "t": "Equipment Trainer Engineer",
+    "org": "Applied Materials",
+    "loc": "Treviso,ITA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/TrevisoITA/Equipment-Trainer-Engineer_R2631377"
+   },
+   {
+    "t": "Industrial & Equipment Engineer (m/f/d) – Semiconductor Manufacturing",
+    "org": "Applied Materials",
+    "loc": "Heimstetten,DEU",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/HeimstettenDEU/Industrial---Equipment-Engineer--m-f-d----Semiconductor-Manufacturing_R2629404"
+   },
+   {
+    "t": "Capital Equipment Hardware engineer  - Advanced Packaging",
+    "org": "Applied Materials",
+    "loc": "Santa Clara,CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Global-Product-Support--GPS--Engineer----Advanced-Packaging_R2625216-1"
+   },
+   {
+    "t": "Electrical Design Engineer - Semiconductor Equipment",
+    "org": "Applied Materials",
+    "loc": "Bangalore,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Electrical-Design-Engineer---Semiconductor-Equipment_R2632857"
+   },
+   {
+    "t": "Equipment and Manufacturing Technician",
+    "org": "Applied Materials",
+    "loc": "Tempe,AZ",
+    "posted": "Posted 12 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/TempeAZ/Equipment-and-Manufacturing-Technician----T5-_R2616612"
+   },
+   {
+    "t": "Global Product Support (GPS) Engineer (Equipment)",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 12 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Global-Product-Support--GPS--Engineer_R2632621"
+   },
+   {
+    "t": "Semiconductor Equipment Order Management IV",
+    "org": "Applied Materials",
+    "loc": "Austin,TX",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Semiconductor-Equipment-Order-Management-IV_R2629648"
+   },
+   {
+    "t": "(Experienced) Customer Engineer – Semiconductor Equipment Specialist (m/f/d)",
+    "org": "Applied Materials",
+    "loc": "Dresden,DEU",
+    "posted": "Posted 9 Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/DresdenDEU/Customer-Engineer_R2625833"
+   },
+   {
+    "t": "Physical Automation ( India Based Job)",
+    "org": "Applied Materials",
+    "loc": "Singapore,SGP",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Physical-Automation---India-Based-Job-_R2519973"
+   },
+   {
+    "t": "Chief of Staff ( Role to be based in India)",
+    "org": "Applied Materials",
+    "loc": "7 Locations",
+    "posted": "Posted 19 Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Home--MobileIndia/Chief-of-Staff---Role-to-be-based-in-India-_R2634064"
+   },
+   {
+    "t": "Chief of Staff ( Role to be based in India)",
+    "org": "Applied Materials",
+    "loc": "6 Locations",
+    "posted": "Posted 19 Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Chief-of-Staff---Role-to-be-based-in-India-_R2634291"
+   },
+   {
+    "t": "Regional Category Manager, Capital Construction (APAC)",
+    "org": "Applied Materials",
+    "loc": "Bangalore,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Regional-Category-Manager--Capital-Construction--APAC-_R2614160"
+   },
+   {
+    "t": "Supplier Account Manager -Machining",
+    "org": "Applied Materials",
+    "loc": "Bangalore,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Supplier-Account-Manager--B4-_R2623908"
+   },
+   {
+    "t": "Supplier Account Management - Integration",
+    "org": "Applied Materials",
+    "loc": "Bangalore,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Materials-Project-Management_R2612363"
+   },
+   {
+    "t": "Supplier Account Manager - OEM",
+    "org": "Applied Materials",
+    "loc": "Bangalore,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Supplier-Account-Manager---OEM_R2614991"
+   },
+   {
+    "t": "Supplier Account Manager - Chemical Delivery (CD)",
+    "org": "Applied Materials",
+    "loc": "Bangalore,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Supplier-Account-Manager---Chemical-Delivery--CD-_R2614990"
+   },
+   {
+    "t": "Supplier Account Manager - OEM",
+    "org": "Applied Materials",
+    "loc": "Bangalore,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Supplier-Account-Manager---OEM_R2622335"
+   },
+   {
+    "t": "Software Product Support Engineer",
+    "org": "Applied Materials",
+    "loc": "Mumbai,IND",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/MumbaiIND/Software-Tech-Support-Engineer_R2628670"
+   },
+   {
+    "t": "Principal Process Engineer, Etch",
+    "org": "KLA",
+    "loc": "Newport, United Kingdom",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Newport-United-Kingdom/Principal-Process-Engineer--Etch_2640123"
+   },
+   {
+    "t": "Process Engineer (Temporary Position)",
+    "org": "KLA",
+    "loc": "Migdal Ha'emek, Israel",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Migdal-Haemek-Israel/Process-Engineer--Temporary-Position-_2639921-1"
+   },
+   {
+    "t": "PVD Senior Process Engineer (E)",
+    "org": "KLA",
+    "loc": "Newport, United Kingdom",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Newport-United-Kingdom/PVD-Senior-Process-Engineer_2638493"
+   },
+   {
+    "t": "Sr. Global Process Utilities Engineer",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 11 Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Sr-Global-Process-Engineer_2641566"
+   },
+   {
+    "t": "Image Processing Intern",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Image-Processing-Intern_2642159"
+   },
+   {
+    "t": "Algorithm Engineer (Image Processing, C++)",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 10 Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineer_2638218"
+   },
+   {
+    "t": "Principal Engineer (PVD Equipment & Process Development)",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Principal-Engineer--PVD-Equipment---Process-Development-_2641698"
+   },
+   {
+    "t": "Algorithm Engineer (Image Processing/Computer Vision)",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineer--Image-Processing-Computer-Vision-_2639184"
+   },
+   {
+    "t": "Sr. Manager Advanced Process Technology - Plasma Etch",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Sr-Manager-Advanced-Process-Technology_2641330"
+   },
+   {
+    "t": "Software Engineer ( Embedded Software/Firmware Development | Embedded Image Processing )",
+    "org": "KLA",
+    "loc": "Ann Arbor, MI",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer---Embedded-Software-Firmware-Development---Embedded-Image-Processing--_2636711-1"
+   },
+   {
+    "t": "Sr. Technical Solutions Manager - Process Control & Yield Enhancement Software Solutions – (Advanced Packaging) (E)",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Sr-Technical-Solutions-Manager---Process-Control---Yield-Enhancement-Software-Solutions----Advanced-Packaging---E-_2639021"
+   },
+   {
+    "t": "Sr. Technical Solutions Manager – Process Control & Yield Management Advanced Software Solutions & AI (E)",
+    "org": "KLA",
+    "loc": "Milpitas, CA",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Sr-Technical-Solutions-Manager---Process-Control---Yield-Management-Advanced-Software-Solutions---AI--E-_2639020"
+   },
+   {
+    "t": "Systems Engineer",
+    "org": "KLA",
+    "loc": "Hillsboro, OR",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Hillsboro-OR/Product-Development-Engineer_2636359"
+   },
+   {
+    "t": "Software Developer",
+    "org": "KLA",
+    "loc": "Migdal Ha'emek, Israel",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Migdal-Haemek-Israel/Software-Developer_2640327-1"
+   },
+   {
+    "t": "Division LS/SWIFT Regional Development Applications Engineer",
+    "org": "KLA",
+    "loc": "2 Locations",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/KOR-Gyeonggi-do-Dongtan-KLA/Division-LS-SWIFT-Regional-Development-Applications-Engineer_2641403-3"
+   },
+   {
+    "t": "Consumables Engineering Project Manager",
+    "org": "KLA",
+    "loc": "Yavne, Israel",
+    "posted": "Posted 13 Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Yavne-Israel/Consumables-Engineering-Project-Manager_2644041-1"
+   },
+   {
+    "t": "Engineering Project Manager",
+    "org": "KLA",
+    "loc": "Weilburg, Germany",
+    "posted": "Posted Yesterday",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Weilburg-Germany/Engineering-Project-Manager_2644561"
+   },
+   {
+    "t": "Customer Engagement Applications Engineer",
+    "org": "KLA",
+    "loc": "Singapore, Singapore",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/Customer-Engagement-Applications-Engineer_2638060-1"
+   },
+   {
+    "t": "Research Scientist Student",
+    "org": "KLA",
+    "loc": "Migdal Ha'emek, Israel",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Migdal-Haemek-Israel/Research-Scientist-Student_2638234-1"
+   },
+   {
+    "t": "Electrical Hardware Engineer (m/f/d)",
+    "org": "KLA",
+    "loc": "Weilburg, Germany",
+    "posted": "Posted 30+ Days Ago",
+    "india": false,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Weilburg-Germany/Electrical-Hardware-Engineer--m-f-d-_2639633"
+   },
+   {
+    "t": "Global Trade Compliance Analyst – India",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 24 Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Global-Trade-Compliance-Analyst---India_2643376-1"
+   },
+   {
+    "t": "HPC Software Manager",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/HPC-Software-Manager_2529777"
+   },
+   {
+    "t": "RPA UI Path Specialist",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/RPA-UI-Path-Specialist_2634309-1"
+   },
+   {
+    "t": "Algorithm Manager",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Algorithm-Manager_2635715"
+   },
+   {
+    "t": "Software Engineer",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 17 Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer--C----Linux----Associate--Software-Development_2636502"
+   },
+   {
+    "t": "Associate Technical Lead, DevSecOps",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 24 Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/DevSecOps-Lead_2636292-3"
+   },
+   {
+    "t": "Specialist, Software Technology",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 5 Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer_2636644-2"
+   },
+   {
+    "t": "Software Engineer (Full Stack)",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer--Full-Stack-_2636690"
+   },
+   {
+    "t": "Manager, Software Engineering",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 4 Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Manager--Software-Engineering_2636875"
+   },
+   {
+    "t": "Eng, Artificial Intelligence",
+    "org": "KLA",
+    "loc": "Chennai, India",
+    "posted": "Posted 30+ Days Ago",
+    "india": true,
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Eng--Artificial-Intelligence_2636887-1"
+   }
+  ],
+  "buzz": [
+   {
+    "t": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
+    "score": 547,
+    "src": "Hacker News · 547 points",
+    "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
+    "time": "2026-11-15T11:40:51Z"
+   },
+   {
+    "t": "TSMC Hacked",
+    "score": 115,
+    "src": "Hacker News · 115 points",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
+    "time": "2026-11-13T07:39:55Z"
+   },
+   {
+    "t": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+    "score": 108,
+    "src": "Hacker News · 108 points",
+    "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+    "time": "2026-12-03T15:11:15Z"
+   },
+   {
+    "t": "The Future of Transistor Wires Is the Topological Conductor",
+    "score": 65,
+    "src": "Hacker News · 65 points",
+    "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+    "time": "2026-12-07T07:42:20Z"
+   },
+   {
+    "t": "Dutch resist 'unacceptable' US bid to tighten semiconductor export controls",
+    "score": 39,
+    "src": "Hacker News · 39 points",
+    "url": "https://www.politico.eu/article/dutch-resist-unacceptable-us-bid-to-tighten-semiconductor-export-controls-asml/",
+    "time": "2026-11-18T13:46:35Z"
+   },
+   {
+    "t": "TSMC Has Been Hacked",
+    "score": 23,
+    "src": "Hacker News · 23 points",
+    "url": "https://mlq.ai/news/tsmc-says-employee-personal-data-was-posted-online-from-a-cloud-providers-systems/",
+    "time": "2026-11-13T07:37:59Z"
+   },
+   {
+    "t": "Lithography War: Never Interrupt the Enemy",
+    "score": 22,
+    "src": "Hacker News · 22 points",
+    "url": "https://lithowar.com/lithography-war/",
+    "time": "2026-11-30T02:26:12Z"
+   },
+   {
+    "t": "Hollow Core: Breakthrough Optical Fiber",
+    "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
+    "time": "2026-11-29T23:00:24+00:00",
+    "src": "YouTube · Asianometry · 899,173 views"
+   },
+   {
+    "t": "Sodium Ion Batteries are Here. Now What?",
+    "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
+    "time": "2026-12-06T23:00:08+00:00",
+    "src": "YouTube · Asianometry · 658,601 views"
+   },
+   {
+    "t": "Elon Musk Just Broke Every Data Center Rule",
+    "url": "https://www.youtube.com/watch?v=5UYzv09kq2E",
+    "time": "2026-11-25T18:01:17+00:00",
+    "src": "YouTube · Anastasi In Tech · 466,293 views"
+   },
+   {
+    "t": "Why the Soviet GitHub Failed",
+    "url": "https://www.youtube.com/watch?v=CIFWlxQrl88",
+    "time": "2026-11-22T23:00:22+00:00",
+    "src": "YouTube · Asianometry · 421,989 views"
+   },
+   {
+    "t": "China Just Built America's Worst Fear",
+    "url": "https://www.youtube.com/watch?v=ib1xhxNvo_k",
+    "time": "2026-12-06T17:00:12+00:00",
+    "src": "YouTube · Anastasi In Tech · 338,536 views"
    }
   ]
  },

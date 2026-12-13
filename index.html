@@ -7,16 +7,16 @@
 <style>
 /* Layout: a phone-first app shell. Sticky top bar with search, one scrolling view, fixed bottom tab bar, slide-up detail sheet. */
 :root {
-  --bg: #EDF0F2;
-  --surface: #FFFFFF;
-  --surface-2: #E3E8EC;
-  --ink: #13202A;
-  --muted: #586774;
-  --line: #D2D9DF;
-  --accent: #F2B705;        /* yellow-room light used in litho bays */
-  --accent-ink: #855700;
-  --accent-fg: #1B1400;
-  --accent-soft: #FFF1C2;
+  --bg: #F4EEE3;            /* warm beige */
+  --surface: #FBF8F2;
+  --surface-2: #EDE5D8;
+  --ink: #2A241E;
+  --muted: #7B7064;
+  --line: #E4DACB;
+  --accent: #A8642A;        /* clay brown */
+  --accent-ink: #7A4517;
+  --accent-fg: #FFFFFF;
+  --accent-soft: #F3E3CF;
   --up: #1D7F53;
   --down: #B83A26;
   --info: #2D63C8;
@@ -24,8 +24,8 @@
   --stage-pilot: #2D63C8;
   --stage-ramp: #C27A00;
   --stage-prod: #1D7F53;
-  --shadow: 0 1px 2px rgba(19,32,42,.06), 0 6px 20px rgba(19,32,42,.06);
-  --f-display: "Chakra Petch", "Bahnschrift", "Segoe UI", system-ui, sans-serif;
+  --shadow: none;
+  --f-display: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --f-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
   --r: 14px;
@@ -33,8 +33,8 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0C1217; --surface: #141C23; --surface-2: #1B252E; --ink: #E5EBEF; --muted: #93A2AE; --line: #26323C;
-    --accent: #F5C02E; --accent-ink: #F5C02E; --accent-fg: #1B1400; --accent-soft: #2E2610;
+    --bg: #1A1714; --surface: #23201C; --surface-2: #2D2924; --ink: #EFE8DD; --muted: #A89C8D; --line: #37312A;
+    --accent: #D9A066; --accent-ink: #D9A066; --accent-fg: #1A1714; --accent-soft: #3A2C1E;
     --up: #45C08A; --down: #F0735C; --info: #6E9BF0;
     --stage-research: #B48CF0; --stage-pilot: #6E9BF0; --stage-ramp: #F0A93A; --stage-prod: #45C08A;
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
@@ -42,8 +42,8 @@
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0C1217; --surface: #141C23; --surface-2: #1B252E; --ink: #E5EBEF; --muted: #93A2AE; --line: #26323C;
-  --accent: #F5C02E; --accent-ink: #F5C02E; --accent-fg: #1B1400; --accent-soft: #2E2610;
+  --bg: #1A1714; --surface: #23201C; --surface-2: #2D2924; --ink: #EFE8DD; --muted: #A89C8D; --line: #37312A;
+  --accent: #D9A066; --accent-ink: #D9A066; --accent-fg: #1A1714; --accent-soft: #3A2C1E;
   --up: #45C08A; --down: #F0735C; --info: #6E9BF0;
   --stage-research: #B48CF0; --stage-pilot: #6E9BF0; --stage-ramp: #F0A93A; --stage-prod: #45C08A;
   --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
@@ -250,6 +250,34 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
 .live-list a { color:inherit; text-decoration:none; font-weight:500; line-height:1.35; }
 .live-list a:hover { color:var(--accent); }
 #liveStocks { margin-bottom:14px; } #liveStocks .kpi { text-decoration:none; color:inherit; }
+/* v1.6: minimal beige look */
+h1, h2, h3 { letter-spacing: 0; }
+h2 { font-size: 1.15rem; }
+.top { background: var(--bg); border-bottom-color: transparent; }
+body::before { background: var(--bg); }
+.card { box-shadow: none; border-radius: 18px; }
+.search { background: var(--surface); border: 1px solid var(--line); padding: 10px 14px; }
+@media (max-width: 560px) { .brand > div { display: none; } }
+.tabs .inner { grid-template-columns: repeat(7, 1fr); }
+.tabs button { font-size: .62rem; }
+.small { font-size: .8rem; } .small-h { font-size: .95rem; margin: 14px 0 8px; }
+.eps { list-style: none; margin: 0 0 8px; padding: 0; }
+.ep { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.ep b { display: block; font-weight: 500; line-height: 1.35; }
+.play { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--accent); color: var(--accent-fg); font-size: .85rem; cursor: pointer; }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; margin-bottom: 10px; }
+.vcard { display: flex; flex-direction: column; gap: 6px; text-align: left; border: 0; background: transparent; padding: 0; cursor: pointer; color: inherit; }
+.vcard img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; background: var(--surface-2); }
+.vcard .vt { font-weight: 500; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.video { position: relative; aspect-ratio: 16/9; margin: 12px 0; border-radius: 12px; overflow: hidden; background: #000; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.ask-strip { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 14px; margin-bottom: 14px; display: flex; flex-direction: column; gap: 10px; }
+#player { position: fixed; left: 10px; right: 10px; bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 8px); z-index: 26; display: flex; gap: 12px; align-items: center;
+  background: var(--ink); color: var(--bg); border-radius: 16px; padding: 8px 10px; max-width: 700px; margin: 0 auto; }
+#player > div { flex: 1; min-width: 0; }
+#player b { display: block; font-size: .88rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#player .meta { color: inherit; opacity: .7; }
+#player .icon-btn { color: inherit; background: transparent; border: 0; font-size: 1rem; }
 </style>
 
 <header class="top">
@@ -264,7 +292,7 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
     </div>
     <label class="search" for="q">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Search news, tools, jobs, papers" autocomplete="off">
+      <input id="q" type="search" placeholder="Search or ask anything" autocomplete="off">
     </label>
     <button class="icon-btn tap" id="settingsBtn" aria-label="Settings" aria-expanded="false">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
@@ -411,9 +439,16 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
     <div class="grid" id="savedGrid"></div>
   </section>
 
+  <!-- PODCASTS -->
+  <section class="view" id="v-podcasts" data-view="podcasts" hidden>
+    <div class="section-head"><h2>Podcasts</h2><span class="eyebrow">Listen · Watch</span></div>
+    <div id="podBody"></div>
+  </section>
+
   <!-- SEARCH -->
   <section class="view" id="v-search" hidden>
     <div class="section-head"><h2 id="searchTitle">Results</h2></div>
+    <div id="searchAsk"></div>
     <div class="grid" id="searchGrid"></div>
   </section>
 </main>
@@ -1040,6 +1075,7 @@ function renderSearch(q){
   const s = q.toLowerCase(); const hit = o => JSON.stringify(o).toLowerCase().includes(s);
   const res = [...NEWS.filter(hit).map(newsCard), ...PAPERS.filter(hit).map(paperCard), ...JOBS.filter(hit).map(jobCard), ...EQUIP.filter(hit).map(equipCard)];
   $("#searchTitle").textContent = `${res.length} result${res.length===1?"":"s"} for “${q}”`;
+  $("#searchAsk").innerHTML = askStrip(q) + liveSearch(q);
   $("#searchGrid").innerHTML = res.join("") || `<div class="empty"><b>No matches</b><span class="muted">Try a company (TSMC), a tool (etch) or a topic (HBM).</span></div>`;
 }
 
@@ -1050,18 +1086,19 @@ function openSheet(html){
   requestAnimationFrame(()=> p.classList.remove("enter")); buzz(8);
   const first = p.querySelector("button, a, input"); if(first) first.focus({ preventScroll:true });
 }
-function closeSheet(){ const p = $("#sheetPanel"); if(sampleCtl) sampleCtl.abort(); p.classList.add("enter"); setTimeout(()=> $("#sheet").hidden = true, 200); }
+function closeSheet(){ const p = $("#sheetPanel"); p.querySelectorAll("iframe").forEach(f=>f.remove()); if(sampleCtl) sampleCtl.abort(); p.classList.add("enter"); setTimeout(()=> $("#sheet").hidden = true, 200); }
 function askBlock(context, placeholder, starters){
   return `<div class="ask" data-context="${esc(context)}"><b>${sampleFn ? "Ask Claude" : "Ask a doubt"}</b>
     <div class="chips">${starters.map(s=>`<button class="chip tap" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}</div>
     <form class="ask-row" data-askform><input id="askInput" placeholder="${esc(placeholder)}" aria-label="Your question">${sampleFn ? '<button class="btn primary tap" type="submit">Ask</button>' : ""}</form>
-    <div class="actions"><a class="btn tap" data-ext="pplx" href="https://www.perplexity.ai/" target="_blank" rel="noopener">Search Perplexity ${ICON.ext}</a><a class="btn tap" data-ext="claude" href="https://claude.ai/new" target="_blank" rel="noopener">Ask in Claude ${ICON.ext}</a></div>
+    <div class="actions"><a class="btn tap" data-ext="pplx" href="https://www.perplexity.ai/" target="_blank" rel="noopener">Search Perplexity ${ICON.ext}</a><a class="btn tap" data-ext="claude" href="https://claude.ai/new" target="_blank" rel="noopener">Ask in Claude ${ICON.ext}</a><a class="btn tap" data-ext="yt" href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube ${ICON.ext}</a></div>
     <div class="answer" aria-live="polite"></div></div>`;
 }
 /* Instant search: opens Perplexity or Claude with the question plus the topic it is about */
 function extUrl(kind, box){
   const q = box.querySelector("#askInput").value.trim() || "Explain this for a semiconductor engineering student";
   const full = q + "\n\nContext: " + box.dataset.context.slice(0, 700);
+  if(kind === "yt") return "https://www.youtube.com/results?search_query=" + encodeURIComponent(askTopic(box) + " semiconductor");
   return (kind === "pplx" ? "https://www.perplexity.ai/search?q=" : "https://claude.ai/new?q=") + encodeURIComponent(full);
 }
 async function runAsk(box, question){
@@ -1107,6 +1144,7 @@ const TABS = [
   ["markets","Markets",'<path d="M4 19h16M6 15l4-4 3 3 5-6"/>'],
   ["jobs","Jobs",'<rect x="4" y="7" width="16" height="12" rx="2"/><path d="M9 7V5h6v2"/>'],
   ["papers","Papers",'<path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/>'],
+  ["podcasts","Podcasts",'<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>'],
   ["learn","Learn",'<path d="M3 9l9-5 9 5-9 5zM7 11v5c3 2 7 2 10 0v-5"/>'],
   ["saved","Saved",'<path d="M6 3h12v18l-6-4-6 4z"/>']
 ];
@@ -1122,7 +1160,7 @@ function go(tab, quiet){
   if(!quiet){ buzz(6); window.scrollTo({ top:0, behavior:"smooth" }); }
   try { history.replaceState(null, "", "#" + tab); } catch(e){}
 }
-function renderAll(){ renderToday(); renderMarkets(); renderJobs(); renderPapers(); renderLearn(); renderSaved(); updateBadge(); }
+function renderAll(){ renderPodcasts(); renderToday(); renderMarkets(); renderJobs(); renderPapers(); renderLearn(); renderSaved(); updateBadge(); }
 
 /* ---------- EVENTS ---------- */
 document.addEventListener("click", e => {
@@ -1150,7 +1188,13 @@ document.addEventListener("click", e => {
   if(d.ans){ const q = t.closest("[data-quiz]"); const eq = EQUIP.find(x=>x.id===q.dataset.quiz); const ok = +d.ans === eq.quiz.a;
     q.querySelectorAll("button").forEach((b,i)=>{ b.classList.toggle("right", i===eq.quiz.a && ok); b.classList.toggle("wrong", false); });
     if(ok){ buzz([10,30,10]); toast("Correct"); } else { t.classList.add("wrong"); buzz([30,60,30]); toast("Not quite, try again"); } return; }
-  if(d.ext){ t.href = extUrl(d.ext, t.closest(".ask")); buzz(6); return; }
+  if(d.ext){ const box = t.closest(".ask"); t.href = extUrl(d.ext, box); showRelated(box); buzz(6); return; }
+  if(d.video){ buzz(8); return openVideo(d.video, d.vtitle); }
+  if(d.ep){ return playEpisode(+d.ep); }
+  if(d.ptoggle !== undefined) return togglePlay();
+  if(d.pstop !== undefined) return stopPlay();
+  if(d.pod){ state.pod = d.pod; buzz(6); return renderPodcasts(); }
+  if(d.joborg){ state.jobOrg = d.joborg; buzz(6); return renderLiveJobs(); }
   if(d.starter){ const box = t.closest(".ask"); box.querySelector("#askInput").value = d.starter; buzz(6); if(sampleFn) return runAsk(box, d.starter); return; }
   if(t.id==="settingsBtn"){ const m = $("#menu"); m.hidden = !m.hidden; t.setAttribute("aria-expanded", !m.hidden); buzz(6); return; }
   if(t.tagName === "A") buzz(6);
@@ -1179,10 +1223,106 @@ let qT; $("#q").addEventListener("input", e => { clearTimeout(qT); qT = setTimeo
   if(!q){ $("#v-search").hidden = true; document.querySelectorAll("main > .view[data-view]").forEach(v=> v.hidden = v.dataset.view !== state.tab); return; }
   document.querySelectorAll("main > .view[data-view]").forEach(v=> v.hidden = true); $("#v-search").hidden = false; renderSearch(q); }, 180); });
 
+/* ---------- PODCASTS, LIVE JOBS, ASK SEARCH, AUDIO PLAYER (v1.6) ---------- */
+let LIVE = null;
+state.pod = "All"; state.jobOrg = "All";
+const CHANNELS = [["Asianometry","https://www.youtube.com/@Asianometry"],["TechTechPotato","https://www.youtube.com/@TechTechPotato"],
+  ["SemiAnalysis","https://www.youtube.com/@SemiAnalysis"],["Anastasi In Tech","https://www.youtube.com/@AnastasiInTech"],
+  ["Chip Stock Investor","https://www.youtube.com/@ChipStockInvestor"],["Branch Education","https://www.youtube.com/@BranchEducation"]];
+const liveSec = k => (LIVE && LIVE.sections && LIVE.sections[k]) || [];
+function videoCard(v){ return `<button class="vcard tap" data-video="${esc(v.vid)}" data-vtitle="${esc(v.t)}"><img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(v.vid)}/mqdefault.jpg" alt="">
+  <span class="vt">${esc(v.t)}</span><span class="meta">${esc(v.src)}${v.time ? " · " + ago(v.time) : ""}</span></button>`; }
+function renderPodcasts(){
+  const box = $("#podBody"); if(!box) return;
+  const vids = liveSec("podcasts"), eps = liveSec("audio");
+  if(!vids.length && !eps.length){
+    box.innerHTML = `<div class="empty"><b>Podcasts load from the live feed</b><span class="muted">Open the app while online, or go straight to the channels.</span></div>
+      <div class="chips">${CHANNELS.map(([n,u])=>`<a class="chip tap" href="${u}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div>`; return; }
+  const shows = ["All", ...new Set(vids.map(v=>v.src))];
+  box.innerHTML = `<div class="section-head"><h3>Listen</h3><span class="muted small">Keeps playing with the screen off</span></div>
+    <ul class="eps">${eps.slice(0,12).map((ep,i)=>`<li class="ep"><button class="play tap" data-ep="${i}" aria-label="Play">▶</button>
+      <div><b>${esc(ep.t)}</b><span class="meta">${esc(ep.src)}${ep.dur ? " · " + esc(ep.dur) : ""}${ep.time ? " · " + ago(ep.time) : ""}</span></div></li>`).join("")}</ul>
+    <div class="section-head"><h3>Watch</h3><span class="muted small">Semiconductor YouTube</span></div>
+    <div class="chips">${shows.map(x=>`<button class="chip tap" data-pod="${esc(x)}" aria-pressed="${x===state.pod}">${esc(x)}</button>`).join("")}</div>
+    <div class="vgrid">${vids.filter(v=>state.pod==="All"||v.src===state.pod).slice(0,24).map(videoCard).join("")}</div>`;
+}
+function openVideo(vid, title){
+  openSheet(`<h2>${esc(title)}</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&playsinline=1&rel=0" title="${esc(title)}"
+    allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <div class="actions"><a class="btn tap" href="https://www.youtube.com/watch?v=${encodeURIComponent(vid)}" target="_blank" rel="noopener">Open in YouTube ${ICON.ext}</a></div>
+    <p class="muted small">Videos play while the app is open. For screen-off listening use the episodes under Listen.</p>`);
+}
+function relatedVideos(q){
+  const words = q.toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>2 && !["the","and","for","what","how","why","with","explain","this"].includes(w));
+  const vids = liveSec("podcasts").filter(v=>words.some(w=>v.t.toLowerCase().includes(w))).slice(0,6);
+  return vids.length ? `<h3 class="small-h">Related videos</h3><div class="vgrid">${vids.map(videoCard).join("")}</div>` : "";
+}
+function askTopic(box){ const v = box.querySelector("#askInput").value.trim(); return v || (box.dataset.context || "").split(/[.:\n]/)[0].slice(0, 80); }
+function showRelated(box){ const a = box.querySelector(".answer"); if(a && !a.textContent.trim()) a.innerHTML = relatedVideos(askTopic(box)); }
+function askStrip(q){
+  const ctx = encodeURIComponent(q + " (semiconductor industry)");
+  return `<div class="ask-strip"><span class="muted small">Ask about “${esc(q)}”</span><div class="actions">
+    <a class="btn primary tap" href="https://claude.ai/new?q=${ctx}" target="_blank" rel="noopener">Ask Claude ${ICON.ext}</a>
+    <a class="btn tap" href="https://www.perplexity.ai/search?q=${ctx}" target="_blank" rel="noopener">Perplexity ${ICON.ext}</a>
+    <a class="btn tap" href="https://www.youtube.com/results?search_query=${encodeURIComponent(q + " semiconductor")}" target="_blank" rel="noopener">YouTube ${ICON.ext}</a></div>
+    ${relatedVideos(q)}</div>`;
+}
+function liveSearch(q){
+  const s = q.toLowerCase(), hit = o => (o.t + " " + (o.org||"") + " " + (o.loc||"") + " " + (o.src||"")).toLowerCase().includes(s);
+  const jobs = liveSec("joblist").filter(hit).slice(0,8), news = ["semi","labs","jobs","buzz","arxiv"].flatMap(liveSec).filter(hit).slice(0,8);
+  const eps = liveSec("audio").map((e,i)=>[e,i]).filter(([e])=>hit(e)).slice(0,4);
+  const li = i => `<li><a class="tap" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.t)}</a><span class="meta">${esc(i.org ? i.org + " · " + i.loc : i.src || "")}</span></li>`;
+  return (jobs.length ? `<h3 class="small-h">Open roles</h3><ul class="live-list">${jobs.map(li).join("")}</ul>` : "")
+    + (eps.length ? `<h3 class="small-h">Podcast episodes</h3><ul class="eps">${eps.map(([e,i])=>`<li class="ep"><button class="play tap" data-ep="${i}" aria-label="Play">▶</button><div><b>${esc(e.t)}</b><span class="meta">${esc(e.src)}</span></div></li>`).join("")}</ul>` : "")
+    + (news.length ? `<h3 class="small-h">Live headlines</h3><ul class="live-list">${news.map(li).join("")}</ul>` : "");
+}
+function renderLiveJobs(){
+  const list = liveSec("joblist"); if(!list.length) return;
+  let box = $("#liveJobList"); if(!box){ box = document.createElement("div"); box.id = "liveJobList"; $("#v-jobs .section-head").insertAdjacentElement("afterend", box); }
+  const orgs = ["All", "India", ...new Set(list.map(j=>j.org))];
+  const shown = list.filter(j=> state.jobOrg==="All" || (state.jobOrg==="India" ? j.india : j.org===state.jobOrg));
+  box.innerHTML = `<div class="section-head"><h2>Open roles</h2><span class="note-strip"><span class="live-dot"></span>${list.length} live from company career sites</span></div>
+    <div class="chips">${orgs.map(o=>`<button class="chip tap" data-joborg="${esc(o)}" aria-pressed="${o===state.jobOrg}">${esc(o)}</button>`).join("")}</div>
+    <ul class="live-list">${shown.slice(0,40).map(j=>`<li><a class="tap" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.t)}</a>
+      <span class="meta">${esc(j.org)} · ${esc(j.loc)}${j.posted ? " · " + esc(j.posted) : ""}</span></li>`).join("") || '<li class="muted">No roles for this filter right now.</li>'}</ul>`;
+}
+/* Audio: the Android app plays through a native service (continues with the screen off, stops when the app is closed);
+   browsers use an <audio> element. */
+const Player = { list: [], i: -1, playing: false, el: null };
+function playEpisode(i){
+  const eps = liveSec("audio"), ep = eps[i]; if(!ep) return;
+  Player.list = eps; Player.i = i; Player.playing = true;
+  if(window.AndroidAudio) AndroidAudio.play(ep.audio, ep.t, ep.src);
+  else {
+    if(!Player.el){ Player.el = new Audio(); Player.el.addEventListener("ended", ()=>{ Player.playing = false; renderPlayer(); }); }
+    Player.el.src = ep.audio; Player.el.play().catch(()=>{});
+    if("mediaSession" in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: ep.t, artist: ep.src });
+  }
+  buzz([8,40,8]); renderPlayer();
+}
+function togglePlay(){
+  if(Player.i < 0) return; Player.playing = !Player.playing;
+  if(window.AndroidAudio){ if(Player.playing) AndroidAudio.resume(); else AndroidAudio.pause(); }
+  else if(Player.el){ if(Player.playing) Player.el.play(); else Player.el.pause(); }
+  buzz(6); renderPlayer();
+}
+function stopPlay(){
+  if(window.AndroidAudio) AndroidAudio.stop(); else if(Player.el) Player.el.pause();
+  Player.i = -1; Player.playing = false; buzz(6); renderPlayer();
+}
+function renderPlayer(){
+  let bar = $("#player"); if(!bar){ bar = document.createElement("div"); bar.id = "player"; document.body.appendChild(bar); }
+  const ep = Player.list[Player.i]; bar.hidden = !ep; if(!ep) return;
+  bar.innerHTML = `<button class="play tap" data-ptoggle aria-label="${Player.playing ? "Pause" : "Play"}">${Player.playing ? "❚❚" : "▶"}</button>
+    <div><b>${esc(ep.t)}</b><span class="meta">${esc(ep.src)}</span></div><button class="icon-btn tap" data-pstop aria-label="Stop">✕</button>`;
+}
+/* Called by the Android app when playback changes outside the page (notification buttons, episode end). */
+window.__wlAudio = st => { if(st === "stopped"){ Player.i = -1; Player.playing = false; } else Player.playing = st === "playing"; renderPlayer(); };
+
 /* ---------- LIVE FEED ----------
    On the website the Android app loads, a GitHub job refreshes live.json every few hours (headlines, arXiv papers,
    chip stock prices), so the app stays current even when the curated daily refresh has not run. Elsewhere it is absent. */
-const LIVE_LABELS = { semi:"Live semiconductor headlines", labs:"Live from R&D labs", jobs:"Live hiring news", world:"World news", arxiv:"Fresh on arXiv" };
+const LIVE_LABELS = { semi:"Live semiconductor headlines", labs:"Live from R&D labs", jobs:"Live hiring news", world:"World news", arxiv:"Fresh on arXiv", buzz:"Talked about this month" };
 function ago(iso){ const m = Math.max(1, Math.round((Date.now() - Date.parse(iso)) / 60000));
   return m < 60 ? m + "m ago" : m < 1440 ? Math.round(m/60) + "h ago" : Math.round(m/1440) + "d ago"; }
 function liveBox(id, key, items, after){
@@ -1198,9 +1338,11 @@ async function loadLive(){
   try {
     const r = await fetch("live.json?" + Date.now(), { cache:"no-store" }); if(!r.ok) return;
     const d = await r.json(), s = d.sections || {};
+    LIVE = d; renderPodcasts(); renderLiveJobs();
     liveBox("liveSemi", "semi", s.semi, $("#v-today .brief"));
     liveBox("liveWorld", "world", (s.world || []).slice(0, 6), $("#radar"));
     liveBox("liveLabs", "labs", s.labs, $("#liveSemi") || $("#v-today .brief"));
+    liveBox("liveBuzz", "buzz", s.buzz, $("#liveLabs") || $("#v-today .brief"));
     liveBox("liveJobs", "jobs", s.jobs, $("#v-jobs .section-head"));
     liveBox("liveArxiv", "arxiv", s.arxiv, $("#v-papers .section-head"));
     if(d.stocks && d.stocks.length){
