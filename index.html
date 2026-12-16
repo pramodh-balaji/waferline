@@ -328,7 +328,7 @@ html, body { overflow-x: hidden; }
   <section class="view" id="v-today" data-view="today">
     <div class="brief">
       <span class="eyebrow" id="briefDate">Daily briefing</span>
-      <h1>AI demand holds as TSMC and Broadcom post records; Micron is up next</h1>
+      <h1>AI selloff hits memory stocks as Micron reports tomorrow; IEDM shows the next DRAM cell</h1>
       <ul id="briefList"></ul>
     </div>
     <div class="section-head">
@@ -479,14 +479,39 @@ html, body { overflow-x: hidden; }
 
 <script>
 /* ---------- DATA (compiled 24 Oct 2026 from linked sources) ---------- */
-const FEED_DATE = "2026-12-15";
+const FEED_DATE = "2026-12-16";
 
 const NEWS = [
+  { id:"n-kr-selloff", cat:"markets", region:"Asia", date:"2026-12-15",
+    title:"AI selloff drags Samsung and SK hynix lower in Seoul",
+    summary:"Samsung and SK hynix led a broad Kospi drop on 15 Dec as worries about AI spending and funding hit tech shares. Reports also point to the end of SK hynix's 20 trillion won share buyback, which had been absorbing selling. Outlets differ on the size of the moves.",
+    why:"Memory stocks are now trading on fears of an AI spending pause, even while HBM supply stays tight.",
+    src:"Invezz", url:"https://invezz.com/news/2026/12/15/samsung-sk-hynix-stocks-fall-ai-stock-selloff/" },
   { id:"n-dram-iedm", cat:"innovation", region:"Asia", date:"2026-12-15",
-    title:"Samsung and SK hynix race to redesign the DRAM cell",
-    summary:"Samsung presents a design strategy for vertically stacked DRAM at IEDM on 15 Dec. DigiTimes reports both Samsung and SK hynix are showing new DRAM capacitor designs at the conference.",
-    why:"Planar DRAM is running out of room to shrink, so stacking is becoming the way forward for memory density.",
-    src:"DigiTimes", url:"https://digitimes.com/news/a20261215VL219/dram-samsung-sk-hynix-capacitor-design.html" },
+    title:"Samsung stacks DRAM 16 tiers high; SK hynix drops the capacitor",
+    summary:"At IEDM on 15 Dec, Samsung showed a fabricated 16-tier vertically stacked DRAM structure that keeps capacitors. SK hynix showed a 4F² vertical-gate DRAM with no capacitor that held data for 170 seconds at 85°C. Neither company gave a product timeline.",
+    why:"Planar DRAM is running out of room to shrink, and the two leaders are betting on different ways forward.",
+    src:"Electronic Times", url:"https://en.etnews.com/20261215200007" },
+  { id:"n-semi-279b", cat:"industry", region:"Global", date:"2026-12-09",
+    title:"SEMI lifts its 2028 chip equipment forecast to a record $279B",
+    summary:"SEMI now expects equipment sales of $182B in 2026, $240B in 2027 and $279B in 2028. The 2028 figure is up from $229.5B in July. SEMI says AI is driving spending on wafer fab, test and packaging tools.",
+    why:"Tool orders lead fab output by one to two years, so this points to more capacity and hiring through 2028.",
+    src:"SEMI", url:"https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports" },
+  { id:"n-cumi-infineon", cat:"industry", region:"India", date:"2026-12-10",
+    title:"CUMI and Infineon plan India's first 200 mm SiC substrate plant",
+    summary:"Murugappa Group's CUMI will build and run the plant, with Infineon as technology partner and a key customer. The project is about $141M and depends on support under India's ISM 2.0 scheme, which CUMI has applied for.",
+    why:"Silicon carbide wafers feed EV and power chips, and India makes none of them today.",
+    src:"The Tribune", url:"https://www.tribuneindia.com/news/business/cumi-partners-with-infineon-to-manufacture-silicon-carbide-substrate-wafers-for-compound-semiconductors-in-india/amp" },
+  { id:"n-kr-tariff", cat:"policy", region:"Asia", date:"2026-12-08",
+    title:"US proposes tariffs on Korean goods but exempts memory chips",
+    summary:"The proposal sets tariffs of up to 15% on South Korean goods, with 25% under consideration. DRAM, NAND, HBM and chipmaking tools are exempt because they already face Section 232 action. The proposal is not final.",
+    why:"Chips escape for now, but the case keeps pressure on Samsung and SK hynix to build more in the US.",
+    src:"DigiTimes", url:"https://www.digitimes.com/news/a20261207VL230/samsung-sk-hynix-manufacturing-production-dram.html" },
+  { id:"n-ymtc-export", cat:"policy", region:"Asia", date:"2026-12-07",
+    title:"China weighs export curbs on YMTC's NAND bonding technology",
+    summary:"A draft revision of China's export catalogue would cover 3D NAND design technology. Because patent licensing counts as a technology export, it could affect reported Xtacking licence deals with Samsung and SK hynix. The list is still a draft.",
+    why:"Wafer bonding is key to 400-layer-class NAND, so access to YMTC's patents could shape Korean roadmaps.",
+    src:"TrendForce", url:"https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals" },
   { id:"n-hbm-counterpoint", cat:"markets", region:"Asia", date:"2026-12-14",
     title:"Samsung cuts SK hynix's HBM lead to nine points",
     summary:"Counterpoint data puts Q3 HBM revenue share at 44% for SK hynix, 35% for Samsung and 21% for Micron. A year earlier the gap between the top two was 33 points.",
@@ -552,31 +577,11 @@ const NEWS = [
     summary:"Reports say Tesla's Terafab project and TSMC are recruiting experienced engineers from Samsung's Taylor, Texas fab, which is in 2nm trial production. One reported offer raised pay from $120K to $200K plus stock.",
     why:"Experienced fab engineers are the scarcest input in the US buildout, and pay is rising to match.",
     src:"East Asia Brief", url:"https://eastasiabrief.com/semiconductors/tesla-tsmc-recruit-samsung-engineers-taylor-chip-fab-2219" },
-  { id:"n-micron-hbm-road", cat:"innovation", region:"Americas", date:"2026-10-21",
-    title:"Micron plans a new HBM generation every year, reaching HBM6 in 2030",
-    summary:"At a webinar, Micron's CTO laid out HBM4 in 2026, HBM4E in 2027, HBM5 in 2028, HBM5E in 2029 and HBM6 in 2030. Micron said it will stay with its 6F² DRAM cell and develop 3D DRAM rather than follow CXMT's 4F² approach.",
-    why:"A yearly HBM cadence means memory fabs, packaging lines and AI chip roadmaps all have to move in lockstep.",
-    src:"Tech Times", url:"https://www.techtimes.com/articles/329350/20261022/micron-maps-annual-hbm-advances-2030-rejects-chinese-density-workaround.htm" },
   { id:"n-tsmc-q3", cat:"industry", region:"Asia", date:"2026-10-15",
     title:"TSMC beats guidance: Q3 revenue US$46.7B, Q4 guided to US$52.3–54.3B",
     summary:"Revenue rose 41.2% year over year and 16.2% over the quarter. Gross margin was 66.4%, down 1.3 points as the 2nm ramp dilutes margins. HPC, mostly AI accelerators, was 68% of revenue.",
     why:"The clearest signal that AI chip demand is still accelerating. Watch N2 ramp costs eating into margin.",
-    src:"TSMC press release", url:"https://pr.tsmc.com/english/news/3346" },
-  { id:"n-asml-q3", cat:"industry", region:"Europe", date:"2026-10-14",
-    title:"ASML posts record €11.7B quarter and raises 2026 outlook to €44–45B",
-    summary:"Customers told ASML they expect chip supply shortages to last at least through 2028. One High-NA EUV system was in the quarter's EUV sales, and ASML is weighing capacity beyond its 2027–28 expansion.",
-    why:"Lithography orders lead fab capacity by 1–2 years, so this is a forward look at 2027–28 output.",
-    src:"MarketBeat call summary", url:"https://www.marketbeat.com/instant-alerts/transcript-what-asml-asml-said-on-its-q3-earnings-call-2026-10-14/" },
-  { id:"n-ibm-siemens", cat:"labs", region:"Americas", date:"2026-10-14",
-    title:"IBM Research and Siemens team up to make nanostack transistors manufacturable",
-    summary:"IBM showed its nanostack transistor architecture was viable earlier in 2026. The new work pairs it with Siemens EDA, process simulation and lithography optimisation to build the design and manufacturing tools it needs.",
-    why:"New transistor architectures stall without EDA support. This is the step that turns a lab device into a design kit.",
-    src:"IBM Newsroom", url:"https://newsroom.ibm.com/2026-10-14-ibm-and-siemens-collaborate-on-research-to-advance-nanostack-architecture" },
-  { id:"n-imec-nvidia", cat:"labs", region:"Europe", date:"2026-10-12",
-    title:"imec and NVIDIA put GPUs and AI to work on lithography",
-    summary:"The joint work covers AI de-noising of CD-SEM images and GPU-accelerated OPC. Their preprint reports a 57× speed-up from cuLitho, plus a 35% wider process window and 19% better edge placement error in silicon tests at imec.",
-    why:"Computational lithography is one of the biggest compute jobs in a fab. Faster OPC means faster mask tape-outs.",
-    src:"imec", url:"https://www.imec-int.com/en/articles/advancing-lithography-through-ai-and-accelerated-computing" }
+    src:"TSMC press release", url:"https://pr.tsmc.com/english/news/3346" }
 ];
 
 const CATS = [["all","All"],["industry","Industry"],["labs","R&D labs"],["innovation","Innovation"],["policy","Policy"],["markets","Markets"]];
@@ -600,27 +605,26 @@ const KPIS = [
   { label:"TSMC Nov'26 revenue", value:"NT$561.9B", delta:"+63.5% YoY; record for November", dir:"up", src:"TSMC", url:"https://pr.tsmc.com/english/news/3361" },
   { label:"TSMC Q4'26 guidance", value:"$52.3–54.3B", delta:"On track after Oct–Nov sales", dir:"up", src:"Focus Taiwan", url:"https://focustaiwan.tw/business/202612100011" },
   { label:"Broadcom AI chip revenue (FQ4)", value:"$22.3B", delta:"+245% YoY; FQ1 guide $26.0B", dir:"up", src:"Broadcom", url:"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" },
-  { label:"Broadcom FQ4 revenue", value:"$35.4B", delta:"+97% YoY", dir:"up", src:"Broadcom", url:"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" },
+  { label:"SEMI 2028 equipment forecast", value:"$279B", delta:"Record; up $49.5B from July outlook", dir:"up", src:"SEMI", url:"https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports" },
   { label:"SK hynix HBM share, Q3", value:"44%", delta:"Samsung 35%; gap down from 33 pts", dir:"down", src:"DigiTimes (Counterpoint)", url:"https://digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html" }
 ];
 const TSMC_REV = [["Q3'25",33.1,false],["Q2'26",40.2,false],["Q3'26",46.7,true],["Q4'26e",53.3,"guide"]];
 
 const WATCH = [
-  ["NVDA","Nvidia","Fabless","AI accelerators; the biggest buyer of CoWoS packaging and HBM"],
+  ["NVDA","Nvidia","Fabless","AI stock selloff this week; the biggest buyer of CoWoS packaging and HBM"],
   ["TSM","TSMC","Foundry","Fifth Arizona fab broke ground; November revenue +63.5%"],
   ["ASML","ASML","Equipment","Most exposed to the proposed US MATCH Act on China tool sales"],
   ["AMAT","Applied Materials","Equipment","Deposition, etch, CMP; GAA and backside power tools"],
   ["LRCX","Lam Research","Equipment","Record $8.22B quarter; supply limits capped Dec guide at $8.6B"],
-  ["KLAC","KLA","Equipment","Inspection and metrology; process control"],
+  ["KLAC","KLA","Equipment","Inspection and metrology; SEMI sees record tool spending in 2028"],
   ["INTC","Intel","IDM / Foundry","18A in Arizona, 14A in Oregon; Ohio likely 14A later"],
   ["AVGO","Broadcom","Fabless","AI chip revenue $22.3B (+245%); FY27 AI outlook $125B"],
   ["AMD","AMD","Fabless","AI GPUs and CPUs on TSMC nodes"],
-  ["MU","Micron","Memory","Reports fiscal Q1 on 17 Dec; Bernstein memory peak call"],
+  ["MU","Micron","Memory","Reports fiscal Q1 on 17 Dec after bank downgrades and a memory selloff"],
   ["GFS","GlobalFoundries","Foundry","CHIPS award amended toward photonics and packaging"],
   ["SOXX","iShares Semiconductor ETF","Index ETF","Broad basket tracking the sector"]
 ];
 const EVENTS = [
-  { title:"IEEE IEDM 2026", date:"12–16 Dec 2026", body:"Under way in San Francisco: TSMC A14, CFETs, stacked DRAM and 2D channel papers.", url:"https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf" },
   { title:"Micron fiscal Q1 2027 results", date:"17 Dec 2026", body:"Call at 2:30 p.m. Mountain time. The week's clearest test of HBM demand, memory pricing and margins.", url:"https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026" },
   { title:"TSMC December revenue", date:"Around 10 Jan 2027", body:"TSMC posts monthly sales around the 10th; December closes Q4 against the US$52.3–54.3B guide.", url:"https://pr.tsmc.com/english/news/3361" },
   { title:"TSMC Q4 2026 results", date:"Mid-January 2027 (date not yet confirmed)", body:"Last year TSMC reported Q4 on 15 Jan. Watch 2027 capex and the A14 and Arizona timelines.", url:"https://pr.tsmc.com/english/news/3281" }
@@ -928,10 +932,10 @@ function renderChips(el, list, current, attr){
 function renderToday(){
   $("#briefDate").textContent = "Daily briefing · " + fmtDate(FEED_DATE);
   $("#briefList").innerHTML = [
-    "TSMC broke ground on its fifth Arizona fab, and its November revenue rose 63.5% to NT$561.9B.",
-    "Broadcom's AI chip revenue rose 245% to $22.3B, and it lifted its fiscal 2027 AI outlook to $125B.",
-    "Samsung cut SK hynix's HBM lead to nine points, while a memory peak call from Bernstein hit chip stocks.",
-    "IEDM runs to 16 Dec with TSMC A14 and CFET papers; Micron reports fiscal Q1 on 17 Dec."
+    "An AI selloff dragged Samsung and SK hynix lower in Seoul as SK hynix's share buyback ended.",
+    "At IEDM, Samsung showed a 16-tier stacked DRAM and SK hynix a capacitor-less 4F² DRAM cell.",
+    "SEMI lifted its 2028 chip equipment forecast to a record $279B, up from $229.5B in July.",
+    "Micron reports fiscal Q1 on 17 Dec, the first big memory earnings test after the selloff."
   ].map(t=>`<li>${esc(t)}</li>`).join("");
   $("#feedStamp").textContent = `${NEWS.length} stories · compiled ${fmtDate(FEED_DATE)}`;
   renderChips($("#catChips"), CATS, state.cat, "cat");
