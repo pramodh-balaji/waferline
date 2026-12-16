@@ -1,85 +1,92 @@
 {
- "updated": "2026-12-16T13:26:14Z",
+ "updated": "2026-12-16T21:05:19Z",
  "sections": {
   "semi": [
    {
-    "t": "Abbott says TSMC picked Texas for a $22.6 billion chip plant near College Station",
-    "url": "https://startupfortune.com/abbott-says-tsmc-picked-texas-for-a-226-billion-chip-plant-near-college-station/",
-    "src": "Startup Fortune",
-    "d": "Abbott says TSMC chose Brazos County for a $22.6 billion Texas chip plant with $261 million in grants, but the JETI tax break still awaits his sign-off.",
-    "time": "2026-12-16T04:18:00Z"
+    "t": "ON Semiconductor climbs 7% amid broad gains in technology shares",
+    "url": "https://seekingalpha.com/news/4683543-on-semiconductor-climbs-7-percent-amid-broad-gains-in-technology-shares",
+    "src": "Seeking Alpha",
+    "d": "ON Semiconductor rises 7.3% to $65.04 as XLK gains just over 3% and QQQ rises just over 2% in a broad tech advance today.",
+    "time": "2026-12-16T12:48:00Z"
    },
    {
-    "t": "Japanese Fabs Turn to Pre-owned Semiconductor Equipment and Parts as Lead Times Stretch Up to Two Years",
-    "url": "https://finance.yahoo.com/technology/articles/japanese-fabs-turn-pre-owned-130000824.html",
+    "t": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/unsung-semiconductor-stock-keeps-rallying-203702548.html",
     "src": "Yahoo Finance",
-    "d": "As lead times for new semiconductor equipment and critical parts grow longer, Japanese chipmakers are turning to pre-owned equipment and parts, according to SurplusGLOBAL, which shared industry…",
-    "time": "2026-12-16T04:00:00Z"
+    "d": "Lattice Semiconductor makes FPGAs, which are semiconductor chips vital to physical AI. If you haven't heard of them, you're not alone.",
+    "time": "2026-12-16T12:37:00Z"
    },
    {
-    "t": "TSMC Texas Fab: Abbott Awards $261 Million Grants; Estimated $354 Million Tax Break Awaits Sign-Off",
-    "url": "https://www.techtimes.com/articles/332641/20261216/tsmc-texas-fab-abbott-awards-261-million-grants-estimated-354-million-tax-break-awaits-sign-off.htm",
-    "src": "Tech Times",
-    "d": "TSMC Texas fab plans in Brazos County drew $261 million in announced state cash grants on Dec. 15, but an estimated $354 million school property tax break still needs Gov.",
-    "time": "2026-12-16T03:53:00Z"
+    "t": "Lattice Semiconductor revenue more than doubles as FPGA demand climbs",
+    "url": "https://cryptobriefing.com/lattice-semiconductor-revenue-fpga-demand/",
+    "src": "Crypto Briefing",
+    "d": "Lattice Semiconductor posted record Q3 revenue of $291.0 million, up 118%, as demand for its FPGAs in AI data centers and physical AI climbs.",
+    "time": "2026-12-16T12:29:00Z"
    },
    {
-    "t": "TSMC’s $22.6 Billion Texas Expansion: Is the Valuation Dip a Buying Opportunity?",
-    "url": "https://nai500.com/blog/2026/12/tsmcs-22-6-billion-texas-expansion-is-the-valuation-dip-a-buying-opportunity/",
-    "src": "NAI500",
-    "d": "Texas Governor Greg Abbott announced Tuesday that Taiwan Semiconductor Manufacturing Company (TSM) has selected Brazos County, Texas, for a new semiconductor manufacturing campus backed by ...",
-    "time": "2026-12-16T03:16:00Z"
+    "t": "Lattice Semiconductor advances 10% to set new 52-week high",
+    "url": "https://seekingalpha.com/news/4683515-lattice-semiconductor-advances-10-to-set-new-52-week-high",
+    "src": "Seeking Alpha",
+    "d": "Lattice Semiconductor shares rise 10% above their 52-week high of $163.19 as technology stocks advance, with XLK up 3% and QQQ over 2%.",
+    "time": "2026-12-16T11:57:00Z"
    },
    {
-    "t": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stronger-buy-ai-selloff-081652185.html",
+    "t": "Texas offers TSMC $261M in grants for $23B Aggieland chip plant",
+    "url": "https://therealdeal.com/texas/2026/12/16/texas-offers-tsmc-261-million-for-23-billion-chip-plant-2/",
+    "src": "The Real Deal",
+    "d": "The Taiwanese chipmaker plans to build on more than 3,000 acres near College Station, with construction expected to begin in 2027.",
+    "time": "2026-12-16T09:40:00Z"
+   },
+   {
+    "t": "TSMC plans $22.6B Texas chip plant, bringing more than 2,000 jobs",
+    "url": "https://www.msn.com/en-us/money/technology/tsmc-plans-22-6b-texas-chip-plant-bringing-more-than-2-000-jobs/ar-AA2jHN65",
+    "src": "USA TODAY on MSN",
+    "d": "The world's largest contract chipmaker will bring about 2,100 jobs to the College Station area, backed by more than $260 million in state grants.",
+    "time": "2026-12-16T09:26:30Z"
+   },
+   {
+    "t": "TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk’s Terafab.",
+    "url": "https://www.msn.com/en-us/news/other/tsmc-commits-to-226b-texas-chip-project-what-it-means-for-musk-s-terafab/ar-AA2jHJZk",
+    "src": "Barron's on MSN",
+    "d": "Taiwan Semiconductor Manufacting will invest $22.6 billion in a chip-making campus in Texas but it leaves its participation in Terafab under question.",
+    "time": "2026-12-16T07:50:00Z"
+   },
+   {
+    "t": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/netherlands-plans-lobby-trump-against-153643252.html",
     "src": "Yahoo Finance",
-    "d": "TSMC has emerged as an attractive bet amid the selloff in AI-linked stocks, Goldman Sachs indicated. The firm raised its target on TSMC to NT$3,500 from $3,300 and the target of the U.S.-listed…",
-    "time": "2026-12-16T00:16:00Z"
+    "d": "Key TakeawaysDutch Prime Minister Rob Jetten plans to press President Donald Trump at the G20 on the MATCH Act.",
+    "time": "2026-12-16T07:36:00Z"
    },
    {
-    "t": "2026 in Review: India’s semiconductor sector moves to commercial production, components get investments",
-    "url": "https://electronics.economictimes.indiatimes.com/news/semiconductors/2026-in-review-indias-semiconductor-sector-moves-to-commercial-production-components-get-investments/136780764",
-    "src": "electronics.economictimes.indiatimes.com",
-    "d": "Companies investing in component facility build outs include Samsung Display Noida, Tata Electronics, Hindalco Industries, Motherson Electronic Components, Dixon Electroconnect, TDK India, Amphenol…",
-    "time": "2026-12-15T22:43:00Z"
+    "t": "Samsung raises Texas investment to $133 billion, plans three more chip fabs, CNBC reports",
+    "url": "https://cryptobriefing.com/samsung-texas-investment-133-billion-chip-fabs/",
+    "src": "Crypto Briefing",
+    "d": "Samsung has raised its Texas investment to $133 billion and plans three more chip fabs at its Taylor campus near Austin, CNBC reported.",
+    "time": "2026-12-16T07:31:00Z"
    },
    {
-    "t": "TSMC picks Texas for new US$22.6bil chip campus, says governor",
-    "url": "https://www.msn.com/en-my/news/other/tsmc-picks-texas-for-new-us-226bil-chip-campus-says-governor/ar-AA2jE7OW",
-    "src": "Free Malaysia Today on MSN",
-    "d": "The new campus in Brazos County is expected to create 2,099 jobs in its first phase, according to Texas governor Greg Abbott.",
-    "time": "2026-12-15T22:33:05Z"
-   },
-   {
-    "t": "(Yonhap Interview) Israeli chipmaker Valens eyes S. Korean ties in autonomous driving, physical AI",
-    "url": "https://en.yna.co.kr/view/AEN20261215010200320",
-    "src": "Yonhap News Agency",
-    "d": "SEOUL, Dec. 16 (Yonhap) -- Israeli fabless chipmaker Valens Semiconductor Ltd. seeks to leverage South Korea's manufacturing prowess to expand its business in autonomous driving and physical ...",
-    "time": "2026-12-15T22:00:00Z"
-   },
-   {
-    "t": "Trump, Xi strike a surprise deal for chips",
-    "url": "https://www.msn.com/en-in/news/other/trump-xi-strike-a-surprise-deal-for-chips/ar-AA2jE9pm",
-    "src": "The Economic Times on MSN",
-    "d": "Donald Trump and Xi Jinping agreed to cooperate on semiconductor chips after meeting during the G20 Summit.",
-    "time": "2026-12-15T21:33:00Z"
-   },
-   {
-    "t": "TSMC to build $22 billion AI chip factory in Texas",
-    "url": "https://www.cnbctv18.com/world/tsmc-to-build-22-billion-ai-chip-factory-in-texas-20055255.htm",
-    "src": "CNBCTV18",
-    "d": "Taiwan Semiconductor Manufacturing Corporation will invest over 22 billion dollars to build a new chip factory in Texas, boosting domestic supply chains.",
-    "time": "2026-12-15T18:56:00Z"
+    "t": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "src": "CNBC",
+    "d": "Samsung is boosting its Texas buildout investment to up to $133 billion and will build three more chip fabrication plants, the company announced on Wednesday.",
+    "time": "2026-12-16T07:15:00Z"
    }
   ],
   "labs": [
    {
-    "t": "IIT Madras graduate Bharat Jalan, whose US lab set a semiconductor research world record, receives top university honour",
-    "url": "https://www.msn.com/en-in/money/general/iit-madras-graduate-bharat-jalan-whose-us-lab-set-a-semiconductor-research-world-record-receives-top-university-honour/ar-AA2jBmPc",
-    "src": "Hindustan Times on MSN",
-    "d": "IIT Madras alumnus Bharat Jalan received a prestigious honour from the University of Minnesota for his academic and research achievements.",
-    "time": "2026-12-15T05:00:39Z"
+    "t": "Incredible Technology: Nvidia’s AI Chips Are Made By “The Most Complex Machine Ever Created By Humans” – Repeatedly Creates 395,000°F Supernova Events, 40 Billionths ...",
+    "url": "https://www.thegatewaypundit.com/2026/12/nvidias-ai-chips-are-made-most-complex-machine/",
+    "src": "The Gateway Pundit",
+    "d": "There has been a lot of talk about Nvidia, their CEO, and the national security of these AI chips. In fact, it appears Elon Musk is developing advanced technology to try and make his own chips in ...",
+    "time": "2026-12-16T00:45:00Z"
+   },
+   {
+    "t": "Vietnam: New Semiconductor Lab Strengthens Advanced Chip Packaging Capabilities",
+    "url": "https://opengovasia.com/vietnam-new-semiconductor-lab-strengthens-advanced-chip-packaging-capabilities/",
+    "src": "OpenGov Asia",
+    "d": "Vietnam has inaugurated a US$69 million advanced semiconductor laboratory in Da Nang to advance chip packaging research, pilot production and specialist workforce development.",
+    "time": "2026-12-15T16:00:00Z"
    },
    {
     "t": "Samsung, imec and ASML demonstrate 18nm metal patterning using High NA EUV lithography",
@@ -89,62 +96,48 @@
     "time": "2026-12-15T00:00:00Z"
    },
    {
-    "t": "Semiconductor crystal breakthrough could unlock new generation of chips",
-    "url": "https://www.innovationnewsnetwork.com/semiconductor-crystal-breakthrough-could-unlock-new-generation-of-chips/76828/",
-    "src": "Innovation News Network",
-    "d": "Researchers at the Royal Melbourne Institute of Technology have published a new method to align semiconductor crystals ...",
-    "time": "2026-12-14T06:53:00Z"
+    "t": "India Technology Yearender 2026: 10 Biggest Breakthroughs in ISRO, AI, Nuclear Energy and Space Science",
+    "url": "https://www.dynamitenews.com/technology/india-technology-yearender-2026-isro-ai-quantum-nuclear-breakthroughs",
+    "src": "Dynamite News",
+    "d": "Explore India's biggest breakthroughs in space exploration, AI, semiconductor manufacturing, nuclear energy, quantum computing, hydrogen trains and biotechnology as the country accelerates its ...",
+    "time": "2026-12-14T02:44:00Z"
    },
    {
-    "t": "Samsung, Imec and ASML demonstrate high-NA EUV routing at 18nm pitch",
-    "url": "https://bits-chips.com/article/samsung-imec-and-asml-demonstrate-high-na-euv-routing-at-18nm-pitch/",
-    "src": "bits-chips.com",
-    "d": "Samsung, Imec and ASML have demonstrated an advantage of using high-NA EUV single exposures when patterning the densest metal layers of chips.",
+    "t": "High-NA EUV enables single-exposure 18nm-pitch interconnect patterning",
+    "url": "https://siliconsemiconductor.net/article/126132/High-NA_EUV_enables_single-exposure_18nm-pitch_interconnect_patterning",
+    "src": "Silicon Semiconductor",
+    "d": "At the 2026 International Electron Devices Meeting (2026 IEDM), imec, a center for advanced semiconductor research and innovation, together with semiconductor manufacturer Samsung Electronics and ...",
     "time": "2026-12-13T16:00:00Z"
    },
    {
-    "t": "The 150-Ton Machine Behind The Global Chip Race – Analysis",
-    "url": "https://www.eurasiareview.com/11122026-the-150-ton-machine-behind-the-global-chip-race-analysis/",
-    "src": "Eurasia Review",
-    "d": "As nations compete to manufacture the world’s most advanced semiconductors, an overlooked source of technological power lies in the instruments that make ...",
-    "time": "2026-12-10T18:41:00Z"
-   },
-   {
-    "t": "China's new X-ray technique can see inside chips without damaging them",
-    "url": "https://www.business-standard.com/world-news/china-01nm-xray-system-advanced-chip-inspection-126121000439_1.html",
-    "src": "Business Standard",
-    "d": "The technology can measure structures buried beneath metal layers without damaging samples. It could help improve advanced chip manufacturing and support semiconductor reverse engineering ...",
-    "time": "2026-12-09T23:40:00Z"
+    "t": "Australian researchers report bismuth semiconductor materials breakthrough",
+    "url": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough/",
+    "src": "pv magazine International",
+    "d": "Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal ...",
+    "time": "2026-12-10T06:00:00Z"
    }
   ],
   "jobs": [
    {
-    "t": "AI and Semiconductor Innovation: How Singapore Is Strengthening Its Position as a Deep-Tech Hub",
-    "url": "https://businessnewsthisweek.com/technology/ai-and-semiconductor-innovation-how-singapore-is-strengthening-its-position-as-a-deep-tech-hub/",
-    "src": "Business News This Week",
-    "d": "Uncover how semiconductor innovation drives advancements in AI, electric vehicles, and smart manufacturing for a better future.",
-    "time": "2026-12-16T01:17:00Z"
+    "t": "Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era",
+    "url": "https://finance.yahoo.com/technology/articles/lam-research-teams-arizona-state-140000229.html",
+    "src": "Yahoo Finance",
+    "d": "Lam Research Corp. (Nasdaq: LRCX) today announced that it is collaborating with Arizona State University (ASU) to support new curricula and immersive learning experiences to help prepare aspiring ...",
+    "time": "2026-12-15T06:01:00Z"
    },
    {
-    "t": "Intel Reveals Plans for US$20 Billion Chip Fab in Ohio",
-    "url": "https://www.techpowerup.com/291179/intel-reveals-plans-for-ususd-20-billion-chip-fab-in-ohio?cp=1",
-    "src": "TechPowerUp",
-    "d": "Rather unusually, Intel announced its latest chip fab plans not via a press release, but via an exclusive article in TIME magazine. It seems like an unusual strategy, as these kinds of things are ...",
-    "time": "2026-12-14T06:48:00Z"
+    "t": "Tesla, TSMC Hiring Draws Engineers From Samsung’s Planned Texas Chip Ramp",
+    "url": "https://www.msn.com/en-us/news/other/tesla-tsmc-hiring-draws-engineers-from-samsung-s-planned-texas-chip-ramp/ar-AA2jlG22",
+    "src": "Aerospace and Mechanical Insider on MSN",
+    "d": "Samsung’s advanced chip factory in Taylor, Texas, faces a distinctly human constraint: experienced engineers are reportedly leaving as the company prepares for planned 2-nanometer mass production…",
+    "time": "2026-12-11T03:57:10Z"
    },
    {
-    "t": "Texas Chip War: TSMC and TeraFab Poach Samsung Engineers with $200K Offers",
-    "url": "https://hi-tech.ua/en/texas-chip-war-tsmc-and-terafab-poach-samsung-engineers-with-200k-offers/",
-    "src": "hi-Tech.ua",
-    "d": "TSMC and Elon Musk's TeraFab are offering record salary bumps and stock options to lure engineers away from Samsung's Taylor plant in Texas.",
-    "time": "2026-12-14T06:12:00Z"
-   },
-   {
-    "t": "Semiconductors to rockets: A guide to India's emerging deeptech career opportunities",
-    "url": "https://www.msn.com/en-in/money/general/semiconductors-to-rockets-a-guide-to-india-s-emerging-deeptech-career-opportunities/ar-AA2joDF9",
-    "src": "India Today on MSN",
-    "d": "Three IITs are backing India's deeptech startup ecosystem through a combined funding commitment of around Rs 1,450 crore. From semiconductors and aerospace to AI and robotics, here's what deeptech ...",
-    "time": "2026-12-12T01:31:27Z"
+    "t": "Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce",
+    "url": "https://engineering.berkeley.edu/news/2026/12/lam-berkeley-engineering-support-semiconductor-innovation-and-future-workforce/",
+    "src": "Berkeley Engineering",
+    "d": "Through this new framework, Lam intends to contribute more than $25 million over five years, and sponsor additional projects, through a combination of gifts and in-kind donations that fund joint ...",
+    "time": "2026-12-10T13:15:00Z"
    },
    {
     "t": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
@@ -154,69 +147,75 @@
     "time": "2026-12-02T16:00:00Z"
    },
    {
-    "t": "India’s Semiconductor Jobs Boom Faces a Critical Talent Gap",
-    "url": "https://urbanacres.in/indias-semiconductor-jobs-boom-faces-a-critical-talent-gap/",
-    "src": "Urban Acres",
-    "d": "Semiconductor jobs in India could exceed one lakh in three years, but senior talent shortages threaten the sector’s manufacturing expansion.",
-    "time": "2026-11-15T10:35:00Z"
+    "t": "Why Semiconductor QA Engineers Should Use Makers Job",
+    "url": "https://note.com/a20261127/n/nb6fe9d2bf594?hl=en",
+    "src": "note",
+    "time": "2026-11-27T06:05:00Z"
+   },
+   {
+    "t": "Taiwan Semiconductor is hiring in Phoenix. How many jobs? What pay? How do you get one?",
+    "url": "https://finance.yahoo.com/news/taiwan-semiconductor-hiring-phoenix-many-130110919.html",
+    "src": "Yahoo Finance",
+    "d": "The last few months have been rough for some semiconductor companies around the Valley, with Intel in Chandler, Microchip Technology in Tempe and On Semiconductor of Scottsdale all announcing layoffs.",
+    "time": "2025-03-17T06:01:00Z"
    }
   ],
   "world": [
    {
-    "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-    "time": "2026-12-16T10:02:36Z"
-   },
-   {
-    "t": "G20 exposes rifts between Trump and allies on Russia",
-    "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-    "time": "2026-12-16T01:44:27Z"
+    "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+    "time": "2026-12-16T20:46:34Z"
    },
    {
     "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-    "time": "2026-12-16T13:16:43Z"
+    "d": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+    "time": "2026-12-16T14:22:58Z"
    },
    {
-    "t": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "t": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-    "time": "2026-12-15T21:32:38Z"
+    "d": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+    "time": "2026-12-16T16:54:50Z"
    },
    {
-    "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-    "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+    "t": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+    "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-    "time": "2026-12-15T18:02:43Z"
+    "d": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+    "time": "2026-12-16T14:21:56Z"
    },
    {
-    "t": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-    "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+    "t": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+    "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-    "time": "2026-12-15T19:32:53Z"
+    "d": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+    "time": "2026-12-16T19:26:16Z"
    },
    {
-    "t": "AfD premier plans office to organise 'remigration' from eastern German state",
-    "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "t": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+    "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-    "time": "2026-12-15T17:02:38Z"
+    "d": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+    "time": "2026-12-16T17:45:34Z"
    },
    {
-    "t": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-    "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "t": "Florida couple charged after pet raccoon kills baby at nursery",
+    "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-    "time": "2026-12-15T18:22:58Z"
+    "d": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+    "time": "2026-12-16T17:46:06Z"
+   },
+   {
+    "t": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+    "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+    "time": "2026-12-16T13:27:46Z"
    }
   ],
   "arxiv": [
@@ -279,12 +278,28 @@
   ],
   "podcasts": [
    {
+    "t": "The REAL Risk Behind the AI Boom: Debt #semiconductors #chipstockinvestor",
+    "vid": "G7JrmrzBDeU",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=G7JrmrzBDeU",
+    "time": "2026-12-16T15:15:09+00:00",
+    "views": 142
+   },
+   {
+    "t": "OpenAI Turned ONE Day of Ad Sales Into $3B Annualized #chipstockinvestor #openai",
+    "vid": "DfLilu1C8jQ",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=DfLilu1C8jQ",
+    "time": "2026-12-16T15:00:21+00:00",
+    "views": 152
+   },
+   {
     "t": "Is Samsara the Next Big Physical AI Stock? (IOT)",
     "vid": "KLeH3G9lFRQ",
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=KLeH3G9lFRQ",
     "time": "2026-12-15T15:00:16+00:00",
-    "views": 3259
+    "views": 3438
    },
    {
     "t": "Axon Stock: Cheapest in Years, Time to Nibble? #trading #semiconductors #chipstockinvestor",
@@ -292,7 +307,7 @@
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=_2aCVgzcdPY",
     "time": "2026-12-14T16:00:10+00:00",
-    "views": 607
+    "views": 651
    },
    {
     "t": "Why Airlines Don’t Make Airplanes",
@@ -300,7 +315,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
     "time": "2026-12-13T23:00:10+00:00",
-    "views": 102084
+    "views": 105034
    },
    {
     "t": "10 Years Later, Ambarella's Revenue Barely Moved  #trading #semiconductors #chipstockinvestor",
@@ -308,7 +323,7 @@
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=RHHEzohTnnA",
     "time": "2026-12-13T16:00:13+00:00",
-    "views": 478
+    "views": 489
    },
    {
     "t": "You're Never Fully Diversified in Stocks  #investing",
@@ -316,23 +331,7 @@
     "src": "Chip Stock Investor",
     "url": "https://www.youtube.com/watch?v=UlgDC65h2Jg",
     "time": "2026-12-13T15:00:32+00:00",
-    "views": 667
-   },
-   {
-    "t": "Why This Software Stock Could Thrive in the AI Era (VEEV)",
-    "vid": "Dl2Z_VSmN2g",
-    "src": "Chip Stock Investor",
-    "url": "https://www.youtube.com/watch?v=Dl2Z_VSmN2g",
-    "time": "2026-12-12T15:00:08+00:00",
-    "views": 5142
-   },
-   {
-    "t": "The Market Thinks Marvell Will Miss Its $35 Target  #chipstockinvestor #semiconductors",
-    "vid": "-MTxLFQd6oM",
-    "src": "Chip Stock Investor",
-    "url": "https://www.youtube.com/watch?v=-MTxLFQd6oM",
-    "time": "2026-12-12T15:00:03+00:00",
-    "views": 1424
+    "views": 673
    },
    {
     "t": "Jensen Rehired, Encryption Scary! // The Tech Poutine 11th December 2026",
@@ -340,7 +339,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=-n7rNvzMmz0",
     "time": "2026-12-12T06:31:50+00:00",
-    "views": 8023
+    "views": 8082
    },
    {
     "t": "The Brain of an AI",
@@ -348,7 +347,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=vDwLVl_A_Sk",
     "time": "2026-12-11T13:21:12+00:00",
-    "views": 544358
+    "views": 551635
    },
    {
     "t": "The Soviet UNIX Connected a Dying Country",
@@ -356,7 +355,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
     "time": "2026-12-10T23:00:06+00:00",
-    "views": 182393
+    "views": 184439
    },
    {
     "t": "Everyone wants fast tokens. Few will pay the premium.",
@@ -364,7 +363,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=icjpiZtrRKk",
     "time": "2026-12-09T18:55:07+00:00",
-    "views": 295
+    "views": 302
    },
    {
     "t": "Is Amazon coming for NVIDIA?🚨",
@@ -372,7 +371,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=9PNerL87fCU",
     "time": "2026-12-08T19:43:33+00:00",
-    "views": 451
+    "views": 455
    },
    {
     "t": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
@@ -380,7 +379,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=D3dB9OAHXSE",
     "time": "2026-12-08T18:35:21+00:00",
-    "views": 8827
+    "views": 8870
    },
    {
     "t": "Sodium Ion Batteries are Here. Now What?",
@@ -388,7 +387,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
     "time": "2026-12-06T23:00:08+00:00",
-    "views": 813746
+    "views": 823751
    },
    {
     "t": "China Just Built America's Worst Fear",
@@ -396,7 +395,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=ib1xhxNvo_k",
     "time": "2026-12-06T17:00:12+00:00",
-    "views": 353795
+    "views": 355496
    },
    {
     "t": "NVIDIA is putting a data center in space. No joke.",
@@ -404,7 +403,7 @@
     "src": "SemiAnalysis",
     "url": "https://www.youtube.com/watch?v=YYrDjobqNV0",
     "time": "2026-12-05T20:43:06+00:00",
-    "views": 1321
+    "views": 1323
    },
    {
     "t": "Austria Revolutionized Steelmaking with Pure Oxygen",
@@ -412,7 +411,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
     "time": "2026-12-03T23:00:31+00:00",
-    "views": 262118
+    "views": 264662
    },
    {
     "t": "Jensen called chip smuggling into China fake news. Our model says 1.5 GW got through.",
@@ -436,7 +435,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
     "time": "2026-11-29T23:00:24+00:00",
-    "views": 955637
+    "views": 958280
    },
    {
     "t": "Elon Musk Just Broke Every Data Center Rule",
@@ -444,7 +443,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=5UYzv09kq2E",
     "time": "2026-11-25T18:01:17+00:00",
-    "views": 469526
+    "views": 469847
    },
    {
     "t": "Why the Soviet GitHub Failed",
@@ -452,7 +451,7 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=CIFWlxQrl88",
     "time": "2026-11-22T23:00:22+00:00",
-    "views": 426132
+    "views": 426454
    },
    {
     "t": "What exactly IS Binary?",
@@ -460,7 +459,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=ETHe--0iTic",
     "time": "2026-11-19T19:20:19+00:00",
-    "views": 36731
+    "views": 36817
    },
    {
     "t": "AMD's Biggest Week of The Year... // The Tech Poutine 16th November2026",
@@ -468,7 +467,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=PFVzkVsmwOY",
     "time": "2026-11-16T17:08:37+00:00",
-    "views": 17969
+    "views": 17973
    },
    {
     "t": "The Top 10 Candidates to Run NVIDIA",
@@ -476,7 +475,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=Z8IXQA6voHQ",
     "time": "2026-11-15T16:38:27+00:00",
-    "views": 16015
+    "views": 16020
    },
    {
     "t": "Everyone's Asking About The Bubble // The Tech Poutine 12th November 2026",
@@ -484,7 +483,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=Hcbpty6yUY4",
     "time": "2026-11-12T17:37:33+00:00",
-    "views": 15340
+    "views": 15341
    },
    {
     "t": "Japan Just Reinvented Chipmaking",
@@ -492,7 +491,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=XnWlPhnHrK4",
     "time": "2026-11-10T17:00:39+00:00",
-    "views": 647861
+    "views": 648145
    },
    {
     "t": "The 3-Nanometer Air Gap Inside Every Hard Drive",
@@ -500,7 +499,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=ZZTC_dXcC2o",
     "time": "2026-11-07T18:39:55+00:00",
-    "views": 364153
+    "views": 364373
    },
    {
     "t": "Episode 50!!  Where is all my memory? // 4th November 2026",
@@ -516,7 +515,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=Sta9rF6sqAo",
     "time": "2026-10-30T19:25:36+00:00",
-    "views": 200199
+    "views": 200225
    },
    {
     "t": "Conference Season! // The Tech Poutine 29th October 2026",
@@ -524,7 +523,7 @@
     "src": "TechTechPotato",
     "url": "https://www.youtube.com/watch?v=OHtNaTeiQPQ",
     "time": "2026-10-29T16:30:30+00:00",
-    "views": 7828
+    "views": 7829
    },
    {
     "t": "The Flattest Surface in the World",
@@ -532,7 +531,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=VUPxowV0fsk",
     "time": "2026-10-16T20:56:05+00:00",
-    "views": 789872
+    "views": 789979
    },
    {
     "t": "China Just Built What America Feared Most",
@@ -540,7 +539,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=kWY3xuZnBEk",
     "time": "2026-10-14T16:56:01+00:00",
-    "views": 687366
+    "views": 687411
    },
    {
     "t": "Printing 92 GPU Chips in Just 18 Seconds! 🤯",
@@ -548,7 +547,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=V8m9UTl9aqw",
     "time": "2026-10-05T17:14:33+00:00",
-    "views": 356015
+    "views": 356186
    },
    {
     "t": "The Impossible Technology Every Chipmaker Is Chasing",
@@ -556,7 +555,7 @@
     "src": "Anastasi In Tech",
     "url": "https://www.youtube.com/watch?v=rELx3ktdcx4",
     "time": "2026-09-30T16:41:51+00:00",
-    "views": 258698
+    "views": 258715
    },
    {
     "t": "How Does Tap to Pay Work? The Hidden Circuit in Your Credit Card",
@@ -564,7 +563,7 @@
     "src": "Branch Education",
     "url": "https://www.youtube.com/watch?v=N_6k_jd5pnA",
     "time": "2026-09-21T12:30:53+00:00",
-    "views": 795704
+    "views": 796067
    }
   ],
   "audio": [
@@ -582,7 +581,7 @@
     "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL6585052248.mp3",
     "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL6585052248.mp3",
     "dur": "3807",
-    "time": "2026-12-14T03:21:00Z"
+    "time": "2026-12-14T11:21:00Z"
    },
    {
     "t": "Podcast EP383: How Quadric is Enabling the Next Wave of AI Deployment with Veer Kheterpal",
@@ -598,7 +597,15 @@
     "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL4268529565.mp3",
     "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL4268529565.mp3",
     "dur": "4007",
-    "time": "2026-12-09T17:39:00Z"
+    "time": "2026-12-10T01:39:00Z"
+   },
+   {
+    "t": "Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
+    "src": "ChinaTalk",
+    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5479024768.mp3",
+    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5479024768.mp3",
+    "dur": "4204",
+    "time": "2026-12-07T19:39:00Z"
    },
    {
     "t": "AWS re:Invent, AI diffusion, and more AI compute and adoption trends.",
@@ -615,14 +622,6 @@
     "url": "https://semiwiki.com/podcast/video-ep13-will-cowley-explains-how-mach42-automates-analog-design-optimization/",
     "dur": "6:33",
     "time": "2026-12-07T14:00:11Z"
-   },
-   {
-    "t": "Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
-    "src": "ChinaTalk",
-    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5479024768.mp3",
-    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5479024768.mp3",
-    "dur": "4204",
-    "time": "2026-12-07T11:39:00Z"
    },
    {
     "t": "Podcast EP382: Charlie Janac Explains What Arteris Has Learned After Completing 1,000 Customer Design Starts",
@@ -4501,7 +4500,7 @@
     "t": "EDA Tools & Design Automation Engineer ",
     "org": "Tenstorrent",
     "loc": "Santa Clara, California, United States",
-    "posted": "2026-12-04",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5246897007"
@@ -4608,20 +4607,20 @@
    {
     "t": "Infrastructure Automation Engineer, Metal",
     "org": "Tenstorrent",
-    "loc": "Bengaluru, Karnataka, India",
-    "posted": "2026-12-16",
-    "region": "India",
-    "india": true,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5320547007"
-   },
-   {
-    "t": "Infrastructure Automation Engineer, Metal",
-    "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
     "posted": "2026-12-04",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5105201007"
+   },
+   {
+    "t": "Infrastructure Automation Engineer, Metal",
+    "org": "Tenstorrent",
+    "loc": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "india": true,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5320547007"
    },
    {
     "t": "Infrastructure Operations Engineer / SRE",
@@ -4681,7 +4680,7 @@
     "t": "Mixed Signal IC Layout Engineer",
     "org": "Tenstorrent",
     "loc": "Santa Clara, California, United States",
-    "posted": "2026-12-15",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5227711007"
@@ -4690,7 +4689,7 @@
     "t": "Physical Design CPU Methodology Engineer",
     "org": "Tenstorrent",
     "loc": "Santa Clara, California, United States",
-    "posted": "2026-12-04",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5210079007"
@@ -4717,25 +4716,25 @@
     "t": "Physical Design Engineer - STA",
     "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-    "posted": "2026-12-11",
-    "region": "US",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4780846007"
-   },
-   {
-    "t": "Physical Design Engineer - STA",
-    "org": "Tenstorrent",
-    "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
     "posted": "2026-12-04",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307365007"
    },
    {
+    "t": "Physical Design Engineer - STA",
+    "org": "Tenstorrent",
+    "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
+    "posted": "2026-12-11",
+    "region": "US",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4780846007"
+   },
+   {
     "t": "Physical Design Engineer, STA",
     "org": "Tenstorrent",
     "loc": "Santa Clara, California, United States",
-    "posted": "2026-12-04",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5317076007"
@@ -4753,7 +4752,7 @@
     "t": "Power Engineer — SoC Physical Design",
     "org": "Tenstorrent",
     "loc": "Santa Clara, California, United States",
-    "posted": "2026-12-04",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5316935007"
@@ -4883,6 +4882,15 @@
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4155609007"
+   },
+   {
+    "t": "Sr. Engineer, Mechanical ",
+    "org": "Tenstorrent",
+    "loc": "新北市, New Taipei City, Taiwan",
+    "posted": "2026-12-16",
+    "region": "Other",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5326577007"
    },
    {
     "t": "Sr. Engineer, Mechanical Design",
@@ -5137,6 +5145,15 @@
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5293964007"
    },
    {
+    "t": "Staff Infrastructure Engineer, IT - Contractor",
+    "org": "Tenstorrent",
+    "loc": "Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States",
+    "posted": "2026-12-16",
+    "region": "US",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5329018007"
+   },
+   {
     "t": "System Hardware Technician ",
     "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Toronto, Ontario, Canada",
@@ -5211,6 +5228,15 @@
    {
     "t": "AI Research Engineer",
     "org": "Graphcore",
+    "loc": "London, UK",
+    "posted": "2026-12-11",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8632581002"
+   },
+   {
+    "t": "AI Research Engineer",
+    "org": "Graphcore",
     "loc": "Bristol, UK",
     "posted": "2026-12-11",
     "region": "Europe",
@@ -5225,15 +5251,6 @@
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8632583002"
-   },
-   {
-    "t": "AI Research Engineer",
-    "org": "Graphcore",
-    "loc": "London, UK",
-    "posted": "2026-12-11",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8632581002"
    },
    {
     "t": "AI Technology PhD Research Internship",
@@ -5355,20 +5372,20 @@
    {
     "t": "Infrastructure and MLOps Engineer",
     "org": "Graphcore",
-    "loc": "Cambridge, UK",
-    "posted": "2026-12-16",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002"
-   },
-   {
-    "t": "Infrastructure and MLOps Engineer",
-    "org": "Graphcore",
     "loc": "Bristol, UK",
     "posted": "2026-12-16",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002"
+   },
+   {
+    "t": "Infrastructure and MLOps Engineer",
+    "org": "Graphcore",
+    "loc": "Cambridge, UK",
+    "posted": "2026-12-16",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002"
    },
    {
     "t": "Infrastructure and MLOps Engineer",
@@ -5589,15 +5606,6 @@
    {
     "t": "Senior Linux Distribution & Validation Engineer ",
     "org": "Graphcore",
-    "loc": "London, UK",
-    "posted": "2026-12-15",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8704662002"
-   },
-   {
-    "t": "Senior Linux Distribution & Validation Engineer ",
-    "org": "Graphcore",
     "loc": "Bristol, UK",
     "posted": "2026-12-15",
     "region": "Europe",
@@ -5605,13 +5613,13 @@
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8704660002"
    },
    {
-    "t": "Senior Machine Learning Engineer (Large Systems)",
+    "t": "Senior Linux Distribution & Validation Engineer ",
     "org": "Graphcore",
-    "loc": "Cambridge, UK",
-    "posted": "2026-12-11",
+    "loc": "London, UK",
+    "posted": "2026-12-15",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881595002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8704662002"
    },
    {
     "t": "Senior Machine Learning Engineer (Large Systems)",
@@ -5639,6 +5647,15 @@
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002"
+   },
+   {
+    "t": "Senior Machine Learning Engineer (Large Systems)",
+    "org": "Graphcore",
+    "loc": "Cambridge, UK",
+    "posted": "2026-12-11",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881595002"
    },
    {
     "t": "Senior Manufacturing Product Engineer",
@@ -5679,20 +5696,20 @@
    {
     "t": "Senior Silicon Verification Engineer",
     "org": "Graphcore",
-    "loc": "Bristol, UK; Cambridge, UK; London, UK",
-    "posted": "2026-12-11",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8965086002"
-   },
-   {
-    "t": "Senior Silicon Verification Engineer",
-    "org": "Graphcore",
     "loc": "Bengaluru, India",
     "posted": "2026-12-11",
     "region": "India",
     "india": true,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8759472002"
+   },
+   {
+    "t": "Senior Silicon Verification Engineer",
+    "org": "Graphcore",
+    "loc": "Bristol, UK; Cambridge, UK; London, UK",
+    "posted": "2026-12-11",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8965086002"
    },
    {
     "t": "Senior SLT Test Engineer",
@@ -5715,20 +5732,20 @@
    {
     "t": "Senior Software Engineer in Build Engineering ",
     "org": "Graphcore",
-    "loc": "Bristol, UK",
-    "posted": "2026-12-11",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8755483002"
-   },
-   {
-    "t": "Senior Software Engineer in Build Engineering ",
-    "org": "Graphcore",
     "loc": "Cambridge, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002"
+   },
+   {
+    "t": "Senior Software Engineer in Build Engineering ",
+    "org": "Graphcore",
+    "loc": "Bristol, UK",
+    "posted": "2026-12-11",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8755483002"
    },
    {
     "t": "Senior Software Engineer in Build Engineering ",
@@ -5742,11 +5759,11 @@
    {
     "t": "Senior Software Engineer (ML QA)",
     "org": "Graphcore",
-    "loc": "London, UK",
+    "loc": "Cambridge, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902107002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902108002"
    },
    {
     "t": "Senior Software Engineer (ML QA)",
@@ -5760,11 +5777,11 @@
    {
     "t": "Senior Software Engineer (ML QA)",
     "org": "Graphcore",
-    "loc": "Cambridge, UK",
+    "loc": "London, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902108002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902107002"
    },
    {
     "t": "Senior Systems Engineer",
@@ -5905,19 +5922,10 @@
     "t": "Staff Hardware Engineer",
     "org": "Graphcore",
     "loc": "Austin, Texas, United States",
-    "posted": "2026-12-14",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8927207002"
-   },
-   {
-    "t": "Staff Hardware Engineer",
-    "org": "Graphcore",
-    "loc": "Bristol, UK",
-    "posted": "2026-12-11",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8783662002"
    },
    {
     "t": "Staff Hardware System Test Engineer",
@@ -5949,20 +5957,20 @@
    {
     "t": "Staff Manufacturing Test Engineer",
     "org": "Graphcore",
-    "loc": "Austin, Texas, United States",
-    "posted": "2026-12-15",
-    "region": "US",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8586161002"
-   },
-   {
-    "t": "Staff Manufacturing Test Engineer",
-    "org": "Graphcore",
     "loc": "Taipei, Taipei City, Taiwan",
     "posted": "2026-12-15",
     "region": "Other",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8911685002"
+   },
+   {
+    "t": "Staff Manufacturing Test Engineer",
+    "org": "Graphcore",
+    "loc": "Austin, Texas, United States",
+    "posted": "2026-12-15",
+    "region": "US",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8586161002"
    },
    {
     "t": "Staff Mechanical Engineer",
@@ -6048,6 +6056,15 @@
    {
     "t": "Staff Software Engineer (ML QA)",
     "org": "Graphcore",
+    "loc": "London, UK",
+    "posted": "2026-12-11",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902111002"
+   },
+   {
+    "t": "Staff Software Engineer (ML QA)",
+    "org": "Graphcore",
     "loc": "Bristol, UK",
     "posted": "2026-12-11",
     "region": "Europe",
@@ -6064,19 +6081,10 @@
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002"
    },
    {
-    "t": "Staff Software Engineer (ML QA)",
-    "org": "Graphcore",
-    "loc": "London, UK",
-    "posted": "2026-12-11",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902111002"
-   },
-   {
     "t": "Staff System Tests & Diagnostics Engineer",
     "org": "Graphcore",
     "loc": "Austin, Texas, United States",
-    "posted": "2026-12-14",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8972631002"
@@ -6115,7 +6123,7 @@
     "posted": "2026-11-19",
     "region": "US",
     "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008"
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008"
    },
    {
     "t": "Analog Engineering Intern - Summer 2027",
@@ -6133,16 +6141,7 @@
     "posted": "2026-11-19",
     "region": "US",
     "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008"
-   },
-   {
-    "t": "Analog IC Design Engineer, High-Speed",
-    "org": "Lightmatter",
-    "loc": "Toronto, ON",
-    "posted": "2026-08-25",
-    "region": "Other",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/4418733008?gh_jid=4418733008"
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008"
    },
    {
     "t": "Analog IC Design Engineer, High-Speed",
@@ -6152,6 +6151,15 @@
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/4418732008?gh_jid=4418732008"
+   },
+   {
+    "t": "Analog IC Design Engineer, High-Speed",
+    "org": "Lightmatter",
+    "loc": "Toronto, ON",
+    "posted": "2026-08-25",
+    "region": "Other",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/4418733008?gh_jid=4418733008"
    },
    {
     "t": "Design Verification, Intern Summer 2027",
@@ -6444,6 +6452,15 @@
    {
     "t": "Sr. Staff Physical Design Timing Engineer (STA)",
     "org": "Lightmatter",
+    "loc": "Mountain View, CA",
+    "posted": "2026-08-25",
+    "region": "US",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971294008?gh_jid=4971294008"
+   },
+   {
+    "t": "Sr. Staff Physical Design Timing Engineer (STA)",
+    "org": "Lightmatter",
     "loc": "Toronto, ON",
     "posted": "2026-08-25",
     "region": "Other",
@@ -6458,15 +6475,6 @@
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5099034008?gh_jid=5099034008"
-   },
-   {
-    "t": "Sr. Staff Physical Design Timing Engineer (STA)",
-    "org": "Lightmatter",
-    "loc": "Mountain View, CA",
-    "posted": "2026-08-25",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971294008?gh_jid=4971294008"
    },
    {
     "t": "Sr. Staff Thermo-Mechanical Engineer",
@@ -6561,6 +6569,15 @@
    {
     "t": "Staff/ Sr. Staff Product Engineer",
     "org": "Lightmatter",
+    "loc": "Mountain View, CA",
+    "posted": "2026-11-23",
+    "region": "US",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5490101008?gh_jid=5490101008"
+   },
+   {
+    "t": "Staff/ Sr. Staff Product Engineer",
+    "org": "Lightmatter",
     "loc": "Boston, MA",
     "posted": "2026-11-23",
     "region": "US",
@@ -6575,15 +6592,6 @@
     "region": "Other",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5491548008?gh_jid=5491548008"
-   },
-   {
-    "t": "Staff/ Sr. Staff Product Engineer",
-    "org": "Lightmatter",
-    "loc": "Mountain View, CA",
-    "posted": "2026-11-23",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5490101008?gh_jid=5490101008"
    },
    {
     "t": "System Mechanical Design Engineer",
@@ -6683,15 +6691,6 @@
     "region": "US",
     "india": false,
     "url": "https://www.psiquantum.com/apply?gh_jid=7775554003"
-   },
-   {
-    "t": "Intern, Optical Packaging and Characterization Engineer",
-    "org": "PsiQuantum",
-    "loc": "Milpitas, California",
-    "posted": "2026-12-07",
-    "region": "US",
-    "india": false,
-    "url": "https://www.psiquantum.com/apply?gh_jid=7761881003"
    },
    {
     "t": "Manager, Cryogenic Process & Distribution Engineering",
@@ -7003,7 +7002,7 @@
     "t": "Senior Optical Process Engineer ",
     "org": "PsiQuantum",
     "loc": "Milpitas, California",
-    "posted": "2026-12-07",
+    "posted": "2026-12-16",
     "region": "US",
     "india": false,
     "url": "https://www.psiquantum.com/apply?gh_jid=7568801003"
@@ -7888,31 +7887,31 @@
     "t": "Hollow Core: Breakthrough Optical Fiber",
     "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
     "time": "2026-11-29T23:00:24+00:00",
-    "src": "YouTube · Asianometry · 955,637 views"
+    "src": "YouTube · Asianometry · 958,280 views"
    },
    {
     "t": "Sodium Ion Batteries are Here. Now What?",
     "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
     "time": "2026-12-06T23:00:08+00:00",
-    "src": "YouTube · Asianometry · 813,746 views"
+    "src": "YouTube · Asianometry · 823,751 views"
    },
    {
     "t": "The Brain of an AI",
     "url": "https://www.youtube.com/watch?v=vDwLVl_A_Sk",
     "time": "2026-12-11T13:21:12+00:00",
-    "src": "YouTube · Branch Education · 544,358 views"
+    "src": "YouTube · Branch Education · 551,635 views"
    },
    {
     "t": "Elon Musk Just Broke Every Data Center Rule",
     "url": "https://www.youtube.com/watch?v=5UYzv09kq2E",
     "time": "2026-11-25T18:01:17+00:00",
-    "src": "YouTube · Anastasi In Tech · 469,526 views"
+    "src": "YouTube · Anastasi In Tech · 469,847 views"
    },
    {
     "t": "Why the Soviet GitHub Failed",
     "url": "https://www.youtube.com/watch?v=CIFWlxQrl88",
     "time": "2026-11-22T23:00:22+00:00",
-    "src": "YouTube · Asianometry · 426,132 views"
+    "src": "YouTube · Asianometry · 426,454 views"
    }
   ]
  },
@@ -7920,11 +7919,10 @@
   {
    "sym": "^SOX",
    "label": "SOX",
-   "price": 8840.19,
-   "pct": -0.52,
-   "month": -8.0,
+   "price": 9369.93,
+   "pct": 5.99,
+   "month": -2.8,
    "spark": [
-    9610.65,
     9642.88,
     9652.8,
     9419.72,
@@ -7944,18 +7942,18 @@
     8794.95,
     9167.84,
     8886.08,
-    8840.19
+    8840.19,
+    9369.93
    ],
    "cur": "USD"
   },
   {
    "sym": "NVDA",
    "label": "NVDA",
-   "price": 119.22,
-   "pct": -3.56,
-   "month": -23.6,
+   "price": 123.28,
+   "pct": 3.41,
+   "month": -20.7,
    "spark": [
-    156.14,
     155.46,
     150.96,
     145.98,
@@ -7975,18 +7973,18 @@
     125.57,
     127.53,
     123.62,
-    119.22
+    119.22,
+    123.28
    ],
    "cur": "USD"
   },
   {
    "sym": "TSM",
    "label": "TSMC",
-   "price": 317.41,
-   "pct": -1.79,
-   "month": -15.0,
+   "price": 333.1,
+   "pct": 4.94,
+   "month": -7.4,
    "spark": [
-    373.45,
     359.69,
     362.62,
     352.09,
@@ -8006,7 +8004,8 @@
     324.26,
     330.97,
     323.2,
-    317.41
+    317.41,
+    333.1
    ],
    "cur": "USD"
   },
@@ -8014,7 +8013,7 @@
    "sym": "^NSEI",
    "label": "NIFTY",
    "price": 25666.7,
-   "pct": -0.9,
+   "pct": -1.02,
    "month": 1.5,
    "spark": [
     25291.1,
@@ -8037,19 +8036,17 @@
     25719.45,
     25921.8,
     25931.5,
-    25900.6,
-    25666.7
+    25900.6
    ],
    "cur": "INR"
   },
   {
    "sym": "^GSPC",
    "label": "S&P 500",
-   "price": 6893.46,
-   "pct": -1.3,
-   "month": -7.1,
+   "price": 6974.08,
+   "pct": 1.17,
+   "month": -5.0,
    "spark": [
-    7416.59,
     7340.53,
     7323.63,
     7175.83,
@@ -8069,18 +8066,18 @@
     7046.57,
     7066.17,
     6984.58,
-    6893.46
+    6893.46,
+    6974.08
    ],
    "cur": "USD"
   },
   {
    "sym": "ASML",
    "label": "ASML",
-   "price": 1271.99,
-   "pct": 0.03,
-   "month": -9.6,
+   "price": 1329.46,
+   "pct": 4.52,
+   "month": -3.9,
    "spark": [
-    1406.79,
     1383.11,
     1395.27,
     1356.2,
@@ -8100,18 +8097,18 @@
     1247.01,
     1313.11,
     1271.57,
-    1271.99
+    1271.99,
+    1329.46
    ],
    "cur": "USD"
   },
   {
    "sym": "MU",
    "label": "MU",
-   "price": 743.26,
-   "pct": 0.49,
-   "month": 3.4,
+   "price": 801.79,
+   "pct": 7.87,
+   "month": 12.5,
    "spark": [
-    719.02,
     712.42,
     705.27,
     690.44,
@@ -8131,18 +8128,18 @@
     709.77,
     756.75,
     739.65,
-    743.26
+    743.26,
+    801.79
    ],
    "cur": "USD"
   },
   {
    "sym": "AMD",
    "label": "AMD",
-   "price": 415.79,
-   "pct": 1.78,
-   "month": -17.5,
+   "price": 454.45,
+   "pct": 9.3,
+   "month": -9.7,
    "spark": [
-    504.28,
     503.41,
     530.14,
     489.19,
@@ -8162,18 +8159,18 @@
     407.45,
     420.28,
     408.5,
-    415.79
+    415.79,
+    454.45
    ],
    "cur": "USD"
   },
   {
    "sym": "INTC",
    "label": "INTC",
-   "price": 51.32,
-   "pct": -1.04,
-   "month": -7.5,
+   "price": 53.65,
+   "pct": 4.54,
+   "month": -2.8,
    "spark": [
-    55.47,
     55.17,
     54.67,
     55.72,
@@ -8193,7 +8190,8 @@
     53.28,
     54.65,
     51.86,
-    51.32
+    51.32,
+    53.65
    ],
    "cur": "USD"
   }
