@@ -1,20 +1,41 @@
 {
- "updated": "2026-12-22T23:08:58Z",
+ "updated": "2026-12-23T06:02:48Z",
  "sections": {
   "semi": [
    {
-    "t": "ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/asml-enxtam-asml-stock-may-211124118.html",
-    "src": "Yahoo Finance",
-    "d": "ASML Holding has ridden a powerful upswing in recent years, and with the stock closing at €1,254, the real question is whether that price still lines up with the cash the business can generate over…",
-    "time": "2026-12-22T13:11:00Z"
+    "t": "ASML Puts a Price Tag on Washington's China Bill — and It Runs Into the Billions",
+    "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-puts-a-price-tag-on-washington-s-china-bill-and-it-runs-into-the-billions/70696348",
+    "src": "Ad Hoc News",
+    "d": "MATCH Act debate moves beyond new ASML sales to servicing 350+ scanners in China; UBS sees USD 2.9-4.8 billion of revenue potentially in scope.",
+    "time": "2026-12-22T21:42:00Z"
    },
    {
-    "t": "SA analyst: Semiconductor selloff sparks broad market rotation",
-    "url": "https://seekingalpha.com/news/4685940-sa-analyst-semiconductor-selloff-sparks-broad-market-rotation",
-    "src": "Seeking Alpha",
-    "d": "Wall Street retreated on Tuesday as renewed selling in technology stocks, particularly semiconductors, weighed heavily on the major indexes.",
-    "time": "2026-12-22T13:04:00Z"
+    "t": "China semiconductor body urges retaliatory measures against US chip curbs, warns of supply chain shock",
+    "url": "https://www.tribuneindia.com/news/business/china-semiconductor-body-urges-retaliatory-measures-against-us-chip-curbs-warns-of-supply-chain-shock/",
+    "src": "The Tribune",
+    "d": "Chinas semiconductor industry association has urged Beijing to consider targeted sanctions against foreign companies and institutions supporting US chip export restrictions and reassess tariffs on ...",
+    "time": "2026-12-22T21:08:00Z"
+   },
+   {
+    "t": "ASML warns MATCH Act could weaken China servicing, keeps 30% DUV chip tool capacity plan",
+    "url": "https://www.msn.com/en-us/technology/general/asml-warns-match-act-could-weaken-china-servicing-keeps-30-duv-chip-tool-capacity-plan/ar-AA2kak1r",
+    "src": "Tech Times on MSN",
+    "d": "ASML MATCH Act statement says the vote changes nothing yet and keeps a 30% DUV chip tool capacity increase for 2027, but warns the law could weaken servicing of machines already installed in China.",
+    "time": "2026-12-22T17:46:48Z"
+   },
+   {
+    "t": "ASML vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/22/asml-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/",
+    "src": "The Motley Fool",
+    "d": "ASML's net margin reached 34.1% in the 12 months ended Sept. 30, 2026, while Marvell's top 10 customers represent 82% of its total net revenue.",
+    "time": "2026-12-22T16:01:00Z"
+   },
+   {
+    "t": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
+    "url": "https://finance.yahoo.com/technology/articles/asml-just-issued-major-warning-052002383.html",
+    "src": "Yahoo Finance",
+    "d": "Congress just took another step to tighten chip export controls as the House voted 331-0 to pass the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act on Monday.",
+    "time": "2026-12-22T14:00:00Z"
    },
    {
     "t": "Why ASML Holding Stock Slumped Today",
@@ -38,55 +59,48 @@
     "time": "2026-12-22T08:54:00Z"
    },
    {
+    "t": "Congress Just Put $4.8 Billion of ASML’s Annual Revenue at Risk. The Long-Term Damage Could Be Even Worse.",
+    "url": "https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/",
+    "src": "24/7 Wall St.",
+    "d": "Billion of Annual Revenue Now in Play As much as $4.8 billion of ASML (NASDAQ:ASML | ASML Price Prediction) annual revenue could be exposed to the MATCH Act, the chip export package that cleared ...",
+    "time": "2026-12-22T08:50:00Z"
+   },
+   {
     "t": "Semiconductor Stocks Come Under Pressure After Export-Controls Bill Passes -- Update",
     "url": "https://www.marketwatch.com/story/semiconductor-stocks-come-under-pressure-after-export-controls-bill-passes-update-27964f76",
     "src": "MarketWatch",
     "d": "Semiconductor stocks fell after Congress approved legislation tightening restrictions on China's access to advanced artificial-intelligence chips and the equipment used to manufacture them, renewing…",
     "time": "2026-12-22T08:44:00Z"
-   },
-   {
-    "t": "The House passed AI export control bills. Chipmaker stocks are falling.",
-    "url": "https://www.msn.com/en-us/money/top-stocks/the-house-passed-ai-export-control-bills-chipmaker-stocks-are-falling/ar-AA2k8naN",
-    "src": "International Business Times on MSN",
-    "d": "Nvidia and Micron shares fell after the House unanimously approved legislation limiting China's access to advanced AI chips and strengthening oversight of semiconductor exports.",
-    "time": "2026-12-22T08:24:22Z"
-   },
-   {
-    "t": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027",
-    "url": "https://www.msn.com/en-us/news/other/3-unstoppable-semiconductor-stocks-to-buy-hand-over-fist-for-2027/ar-AA2k5ULJ",
-    "src": "The Motley Fool on MSN",
-    "d": "These companies could lead the industry higher once again in 2027.",
-    "time": "2026-12-22T07:29:00Z"
-   },
-   {
-    "t": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
-    "url": "https://247wallst.com/investing/2026/12/22/on-semiconductor-could-be-positioned-for-a-bigger-recovery-than-investors-expect/",
-    "src": "24/7 Wall St.",
-    "d": "After a brutal 2025 trough, ON Semiconductor is betting its silicon carbide chips can power AI data centers.",
-    "time": "2026-12-22T06:04:00Z"
-   },
-   {
-    "t": "ASML and EU condemn new US bans on chipmaking equipment for China",
-    "url": "https://www.msn.com/en-us/news/other/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china/ar-AA2k8jMH",
-    "src": "Tom's Hardware on MSN",
-    "d": "ASML and EU criticize U.S. MATCH Act, warn that it could accelerate development of Chinese immersion DUV lithography and harm economic security.",
-    "time": "2026-12-22T05:20:00Z"
    }
   ],
   "labs": [
    {
-    "t": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-    "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-    "src": "Semiconductor Engineering",
-    "d": "Rigorous ILT optimizes mask patterns across the process window, accounting for effects such as defocus and dose variation. It can give better wafer results than conventional optical proximity ...",
-    "time": "2026-12-22T00:08:00Z"
+    "t": "US chip curbs undercut trade truce, daring China to hit back",
+    "url": "https://www.moneycontrol.com/world/us-chip-curbs-undercut-trade-truce-daring-china-to-hit-back-article-14109748.html",
+    "src": "Moneycontrol",
+    "d": "Washington would refrain from imposing new technology restrictions on China, in exchange for Beijing keeping critical minerals flowing to the US.",
+    "time": "2026-12-22T17:30:00Z"
    },
    {
-    "t": "Lithography Metrology Equipment - Global Strategic Business Report 2026-2032: Capitalize on a $2.8 Billion Market with ASML, KLA, Applied Materials, and Hitachi High-Tech",
-    "url": "https://markets.businessinsider.com/news-release/2026/12/21/3425517/28124/en/lithography-metrology-equipment-global-strategic-business-report-2026-2032-capitalize-on-a-2-8-billion-market-with-asml-kla-applied-materials-and-hitachi-high-tech-red42k",
-    "src": "Markets Insider",
-    "d": "The report analyzes the lithography metrology equipment market by end use, covering foundries, memory manufacturers and integrated device manufacturers.",
-    "time": "2026-12-21T09:23:00Z"
+    "t": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
+    "url": "https://www.koreaherald.com/article/10978615",
+    "src": "The Korea Herald",
+    "d": "A US push to tighten restrictions on China’s access to chipmaking equipment could buy Samsung Electronics and SK hynix valuable time as Chinese rivals close in ...",
+    "time": "2026-12-22T16:51:00Z"
+   },
+   {
+    "t": "China's chip industry demands 'strong retaliation' against US export control law, eyes rare earth card",
+    "url": "https://biz.heraldcorp.com/article/10978517",
+    "src": "Herald Business",
+    "d": "After the US Congress passed the Export Control Modernization Act targeting China's semiconductor and AI industries, China's chip sector called on the ...",
+    "time": "2026-12-22T15:50:00Z"
+   },
+   {
+    "t": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+    "url": "https://www.asiaone.com/world/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies",
+    "src": "AsiaOne",
+    "d": "Tighter US chip export curbs threaten to widen the fallout from Washington's tech war with Beijing beyond artificial intelligence (AI) chip designers to equipment suppliers and US allies that still…",
+    "time": "2026-12-22T12:42:00Z"
    },
    {
     "t": "Lithography Metrology Equipment Market Forecast to Grow from $1.7 Billion (2026) to $2.45 Billion by 2030, Profiling ASML, KLA, Hitachi High-Tech & 18 Other Key Players",
@@ -101,20 +115,6 @@
     "src": "New Electronics",
     "d": "Samsung Electronics, imec and ASML have demonstrated the single-exposure patterning of curvilinear metal layouts at an 18nm pitch using High Numerical Aperture (High NA) extreme ultraviolet (EUV) ...",
     "time": "2026-12-15T00:00:00Z"
-   },
-   {
-    "t": "Australian researchers report bismuth semiconductor materials breakthrough",
-    "url": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough/",
-    "src": "pv magazine International",
-    "d": "Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal ...",
-    "time": "2026-12-10T06:00:00Z"
-   },
-   {
-    "t": "Great Sky Partners with imec to Develop Next-Generation Superconducting AI Chips",
-    "url": "https://finance.yahoo.com/technology/ai/articles/great-sky-partners-imec-develop-100000799.html",
-    "src": "Yahoo Finance",
-    "d": "Great Sky, a deep-tech AI hardware startup building computing systems inspired by the architecture of the brain, today announced a partnership with imec, a global center for advanced semiconductor ...",
-    "time": "2026-12-01T02:00:00Z"
    }
   ],
   "jobs": [
@@ -133,6 +133,13 @@
     "time": "2026-12-13T14:10:00Z"
    },
    {
+    "t": "Planning a career in the semiconductor industry? These online courses will prove helpful",
+    "url": "https://www.msn.com/en-in/news/other/planning-a-career-in-the-semiconductor-industry-these-online-courses-will-prove-helpful/ar-AA2jfbHP",
+    "src": "Newspoint on MSN",
+    "d": "The semiconductor and chip design industry is experiencing rapid growth. It is considered a promising career path for the future.",
+    "time": "2026-12-09T20:30:19Z"
+   },
+   {
     "t": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
     "url": "https://www.designnews.com/semiconductors-chips/shrinking-the-growing-technical-workforce-gap-key-to-semi-action",
     "src": "Design News",
@@ -147,27 +154,48 @@
     "time": "2026-10-06T04:14:00Z"
    },
    {
-    "t": "Tata Electronics announces semiconductor hiring drive in Assam on Feb 21-22 at AEC Guwahati",
-    "url": "https://www.msn.com/en-in/autos/news/tata-electronics-announces-semiconductor-hiring-drive-in-assam-on-feb-21-22-at-aec-guwahati/ar-AA1WvkUy",
-    "src": "MSN",
-    "d": "Tata Electronics is set to bring major semiconductor career opportunities to Assam, with a dedicated walk-in recruitment drive scheduled at Assam Engineering College, Guwahati, on Feb.",
-    "time": "2026-02-17T02:09:00Z"
-   },
-   {
-    "t": "Taiwan Semiconductor is hiring in Phoenix. How many jobs? What pay? How do you get one?",
-    "url": "https://finance.yahoo.com/news/taiwan-semiconductor-hiring-phoenix-many-130110919.html",
-    "src": "Yahoo Finance",
-    "d": "The last few months have been rough for some semiconductor companies around the Valley, with Intel in Chandler, Microchip Technology in Tempe and On Semiconductor of Scottsdale all announcing layoffs.",
-    "time": "2025-03-17T06:01:00Z"
+    "t": "Solve Talent Acquisition Like An Engineer: Why Hiring Should Run Like A Chip Fab",
+    "url": "https://www.forbes.com/councils/forbestechcouncil/2026/09/25/solve-talent-acquisition-like-an-engineer-why-hiring-should-run-like-a-chip-fab/",
+    "src": "Forbes",
+    "d": "This voice experience is generated by AI. Learn more. This voice experience is generated by AI. Learn more. As head of operations and strategy, people operations is part of my responsibilities.",
+    "time": "2026-09-25T03:15:00Z"
    }
   ],
   "world": [
    {
-    "t": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "t": "Trump confirms deal to sell historic property near White House to his library foundation",
     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
     "d": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "time": "2026-12-22T21:08:21Z"
+    "time": "2026-12-23T01:08:35Z"
+   },
+   {
+    "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    "time": "2026-12-23T02:16:02Z"
+   },
+   {
+    "t": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+    "time": "2026-12-23T03:54:52Z"
+   },
+   {
+    "t": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+    "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+    "time": "2026-12-23T00:36:26Z"
+   },
+   {
+    "t": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+    "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+    "time": "2026-12-23T01:18:57Z"
    },
    {
     "t": "SpaceX makes historic double catch of Starship rocket",
@@ -177,46 +205,18 @@
     "time": "2026-12-22T20:13:34Z"
    },
    {
-    "t": "What we know about Ukraine's new ballistic missile",
-    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "t": "Inside Trump's $25m deal to buy American Red Cross building",
+    "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "time": "2026-12-22T20:04:03Z"
+    "d": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation.",
+    "time": "2026-12-22T23:17:10Z"
    },
    {
-    "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "t": "Somalia's national airline is back, but for how long can it stay airborne?",
+    "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-    "time": "2026-12-22T21:32:03Z"
-   },
-   {
-    "t": "Six members of Maradona's medical team guilty of contributing to his death",
-    "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "time": "2026-12-22T17:58:06Z"
-   },
-   {
-    "t": "China and EU criticise US move to restrict AI chip exports",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "time": "2026-12-22T14:38:28Z"
-   },
-   {
-    "t": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-    "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-    "time": "2026-12-22T12:57:35Z"
-   },
-   {
-    "t": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-    "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "time": "2026-12-22T22:17:03Z"
+    "d": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+    "time": "2026-12-23T00:23:56Z"
    }
   ],
   "arxiv": [
@@ -4464,20 +4464,20 @@
    {
     "t": "DFT Engineer",
     "org": "Tenstorrent",
-    "loc": "Santa Clara, California, United States",
-    "posted": "2026-12-17",
-    "region": "US",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5175862007"
-   },
-   {
-    "t": "DFT Engineer",
-    "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
     "posted": "2026-12-04",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5270525007"
+   },
+   {
+    "t": "DFT Engineer",
+    "org": "Tenstorrent",
+    "loc": "Santa Clara, California, United States",
+    "posted": "2026-12-17",
+    "region": "US",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5175862007"
    },
    {
     "t": "DFT Engineer, Automotive Robotics",
@@ -4626,20 +4626,20 @@
    {
     "t": "Infrastructure Operations Engineer / SRE",
     "org": "Tenstorrent",
-    "loc": "Belgrade, Serbia",
-    "posted": "2026-12-04",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291240007"
-   },
-   {
-    "t": "Infrastructure Operations Engineer / SRE",
-    "org": "Tenstorrent",
     "loc": "Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland",
     "posted": "2026-12-04",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007"
+   },
+   {
+    "t": "Infrastructure Operations Engineer / SRE",
+    "org": "Tenstorrent",
+    "loc": "Belgrade, Serbia",
+    "posted": "2026-12-04",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291240007"
    },
    {
     "t": "Lab Technician, AI Systems ",
@@ -7162,6 +7162,15 @@
     "url": "https://www.psiquantum.com/open-roles?gh_jid=7775551003"
    },
    {
+    "t": "Senior Software Architect - ADAS Compute Platform",
+    "org": "Bosch Semiconductors",
+    "loc": "Plymouth, US",
+    "posted": "2026-12-22",
+    "region": "US",
+    "india": false,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168633770"
+   },
+   {
     "t": "Technology Development Engineer – SiC Power Semiconductors (w/m/div.)",
     "org": "Bosch Semiconductors",
     "loc": "Reutlingen, DE",
@@ -7840,8 +7849,8 @@
   "buzz": [
    {
     "t": "ASML Statement on Match Act",
-    "score": 180,
-    "src": "Hacker News · 180 points",
+    "score": 185,
+    "src": "Hacker News · 185 points",
     "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
     "time": "2026-12-22T07:36:41Z"
    },
@@ -7910,7 +7919,7 @@
    "sym": "^SOX",
    "label": "SOX",
    "price": 9662.64,
-   "pct": -4.57,
+   "pct": -5.22,
    "month": 0.8,
    "spark": [
     9588.05,
@@ -7932,8 +7941,7 @@
     9369.93,
     10180.03,
     10194.41,
-    10125.62,
-    9662.63
+    10125.62
    ],
    "cur": "USD"
   },
@@ -7941,7 +7949,7 @@
    "sym": "NVDA",
    "label": "NVDA",
    "price": 134.93,
-   "pct": -4.6,
+   "pct": -4.45,
    "month": -18.2,
    "spark": [
     165.05,
@@ -7963,8 +7971,7 @@
     123.28,
     137.77,
     141.22,
-    141.44,
-    134.93
+    141.44
    ],
    "cur": "USD"
   },
@@ -7972,7 +7979,7 @@
    "sym": "TSM",
    "label": "TSMC",
    "price": 347.09,
-   "pct": -3.06,
+   "pct": -2.24,
    "month": -4.5,
    "spark": [
     363.6,
@@ -7994,17 +8001,16 @@
     333.4,
     357.07,
     355.06,
-    358.04,
-    347.09
+    358.04
    ],
    "cur": "USD"
   },
   {
    "sym": "^NSEI",
    "label": "NIFTY",
-   "price": 25465.2,
-   "pct": -1.02,
-   "month": 0.5,
+   "price": 25358.4,
+   "pct": -0.8,
+   "month": 0.0,
    "spark": [
     25349.65,
     25819.25,
@@ -8025,7 +8031,8 @@
     25666.7,
     25660.25,
     25728.55,
-    25562.55
+    25562.55,
+    25358.4
    ],
    "cur": "INR"
   },
@@ -8033,7 +8040,7 @@
    "sym": "^GSPC",
    "label": "S&P 500",
    "price": 7318.07,
-   "pct": -0.42,
+   "pct": 0.23,
    "month": 1.1,
    "spark": [
     7237.17,
@@ -8055,8 +8062,7 @@
     6974.08,
     7196.6,
     7301.33,
-    7349.16,
-    7318.07
+    7349.16
    ],
    "cur": "USD"
   },
@@ -8064,7 +8070,7 @@
    "sym": "ASML",
    "label": "ASML",
    "price": 1350.0,
-   "pct": -4.16,
+   "pct": -5.89,
    "month": -2.4,
    "spark": [
     1383.78,
@@ -8086,8 +8092,7 @@
     1329.46,
     1396.2,
     1434.43,
-    1408.56,
-    1350.0
+    1408.56
    ],
    "cur": "USD"
   },
@@ -8095,7 +8100,7 @@
    "sym": "MU",
    "label": "MU",
    "price": 773.91,
-   "pct": -3.26,
+   "pct": -4.02,
    "month": 9.4,
    "spark": [
     707.7,
@@ -8117,8 +8122,7 @@
     801.79,
     859.81,
     806.37,
-    800.0,
-    773.91
+    800.0
    ],
    "cur": "USD"
   },
@@ -8126,7 +8130,7 @@
    "sym": "AMD",
    "label": "AMD",
    "price": 475.64,
-   "pct": -5.8,
+   "pct": -7.25,
    "month": 4.9,
    "spark": [
     453.46,
@@ -8148,8 +8152,7 @@
     454.45,
     507.18,
     512.84,
-    504.94,
-    475.64
+    504.94
    ],
    "cur": "USD"
   },
@@ -8157,7 +8160,7 @@
    "sym": "INTC",
    "label": "INTC",
    "price": 56.87,
-   "pct": -3.94,
+   "pct": -3.28,
    "month": -4.7,
    "spark": [
     59.66,
@@ -8179,8 +8182,7 @@
     53.65,
     58.59,
     58.8,
-    59.2,
-    56.87
+    59.2
    ],
    "cur": "USD"
   }
