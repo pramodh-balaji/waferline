@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-26T05:55:05Z",
+ "updated": "2026-12-26T13:06:37Z",
  "sections": {
   "semi": [
+   {
+    "t": "Is trending stock ON Semiconductor Corporation (ON) a buy now?",
+    "url": "https://www.msn.com/en-us/money/general/is-trending-stock-on-semiconductor-corporation-on-a-buy-now/ar-AA2kkcMz",
+    "src": "Zacks Investment Research on MSN",
+    "d": "ON Semiconductor Corp. (ON) has recently been on Zacks.com's list of the most searched stocks. Therefore, you might want to consider some of the key factors that could influence the stock's ...",
+    "time": "2026-12-25T05:00:04Z"
+   },
    {
     "t": "Why a $28 billion chip factory loses money every hour it sits idle",
     "url": "https://www.martincid.com/business/semiconductor-manufacturing-economics-chip-factory-cost/",
@@ -17,25 +24,18 @@
     "time": "2026-12-24T16:00:00Z"
    },
    {
+    "t": "Taiwan Semiconductor Manufacturing (TSMC) just posted another monster month of sales. Here's what it says about 2027.",
+    "url": "https://www.msn.com/en-us/technology/tech-companies/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/ar-AA2khPMW",
+    "src": "The Motley Fool on MSN",
+    "d": "TSMC gets paid no matter which AI company wins, and the stock is on sale.",
+    "time": "2026-12-24T10:45:02Z"
+   },
+   {
     "t": "Giga Texas Chip Plant Wins $40M Grant for $8B Expansion",
     "url": "https://finance.yahoo.com/real-estate/articles/giga-texas-chip-plant-wins-175821439.html",
     "src": "Yahoo Finance",
     "d": "A $40 million state grant will back Tesla's $8 billion chip plant in Austin, a 2 million-square-foot addition to its Gigafactory.",
     "time": "2026-12-24T09:58:00Z"
-   },
-   {
-    "t": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
-    "url": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
-    "src": "The Motley Fool",
-    "d": "Companies such as Nvidia ( NVDA +0.91%) and Advanced Micro Devices ( AMD -0.53%) rely on Taiwan Semiconductor to manufacture their AI accelerators. But so does Broadcom ( AVGO +0.07%), which helps ...",
-    "time": "2026-12-24T09:45:00Z"
-   },
-   {
-    "t": "Micron to expand into Mohawk Valley with $25 billion semiconductor packaging facility",
-    "url": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/17/micron-expanding-into-mohawk-valley-with--25b-semiconductor-packaging-plant",
-    "src": "Spectrum News",
-    "d": "A $25.5 billion Micron semiconductor packaging facility is planned for the Marcy Nanocenter campus in Oneida County, state leaders announced Thursday.",
-    "time": "2026-12-24T05:46:00Z"
    },
    {
     "t": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
@@ -45,18 +45,18 @@
     "time": "2026-12-24T02:09:00Z"
    },
    {
-    "t": "Cathie Wood Just Bought $9 Million of Taiwan Semiconductor Across 2 ARK Funds",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-9-085410764.html",
-    "src": "Yahoo Finance",
-    "d": "Key TakeawaysCathie Wood’s ARK Invest bought 25,733 shares of Taiwan Semiconductor across two ETFs on Wednesday, about $9 million at the day’s close.",
-    "time": "2026-12-24T00:54:00Z"
-   },
-   {
     "t": "SK Hynix stock is down 60% from its peak, but the chipmaker is doubling down on AI with a $10 billion bet",
     "url": "https://www.msn.com/en-us/technology/tech-companies/sk-hynix-stock-is-down-60-from-its-peak-but-the-chipmaker-is-doubling-down-on-ai-with-a-10-billion-bet/ar-AA2kf4Ly",
     "src": "Benzinga on MSN",
     "d": "SK Hynix Inc. (NASDAQ:SKHY) plans to commit KRW 13.4 trillion ($10 billion) to an artificial intelligence and semiconductor fund in 2027, betting that demand for the chips powering the AI boom will…",
     "time": "2026-12-23T20:28:58Z"
+   },
+   {
+    "t": "Lattice Semiconductor Is “Guiding to 60% Growth” With Backlog Into 2028, per Josh Brown. Time to Buy?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
+    "src": "Yahoo Finance",
+    "d": "Key TakeawaysLattice Semiconductor expects revenue to grow at least 60% in 2027 and says its backlog runs into 2028. Analysts have already priced that in.",
+    "time": "2026-12-23T18:52:00Z"
    },
    {
     "t": "ASML reportedly lobbying Congress to soften MATCH Act enforcement after chip bill passes",
@@ -82,11 +82,18 @@
     "time": "2026-12-24T20:30:00Z"
    },
    {
-    "t": "Lithography Metrology Equipment - Global Strategic Business Report 2026-2032: Capitalize on a $2.8 Billion Market with ASML, KLA, Applied Materials, and Hitachi High-Tech",
-    "url": "https://markets.businessinsider.com/news-release/2026/12/21/3425517/28124/en/lithography-metrology-equipment-global-strategic-business-report-2026-2032-capitalize-on-a-2-8-billion-market-with-asml-kla-applied-materials-and-hitachi-high-tech-red42k",
-    "src": "Markets Insider",
-    "d": "The report analyzes the lithography metrology equipment market by end use, covering foundries, memory manufacturers and integrated device manufacturers.",
-    "time": "2026-12-21T09:23:00Z"
+    "t": "Hybrid neural operator accelerates lithography modeling for compact advanced semiconductor chips",
+    "url": "https://www.aip.org/scilights/hybrid-neural-operator-accelerates-lithography-modeling-for-compact-advanced-semiconductor-chips",
+    "src": "American Institute of Physics",
+    "d": "Novel computational techniques speed up diffraction simulations needed to design and optimize masks for printing circuits.",
+    "time": "2026-12-23T21:00:00Z"
+   },
+   {
+    "t": "How High-NA EUV Could Simplify Chip Wiring",
+    "url": "https://www.securities.io/high-na-euv-chip-wiring/",
+    "src": "Securities.io",
+    "d": "The Next Step for Lithography Manufacturing computer chips and other semiconductor components relies on a process called lithography, literally meaning “writing on stone.” Light is projected onto a…",
+    "time": "2026-12-23T05:37:00Z"
    },
    {
     "t": "Lithography Metrology Equipment Market Forecast to Grow from $1.7 Billion (2026) to $2.45 Billion by 2030, Profiling ASML, KLA, Hitachi High-Tech & 18 Other Key Players",
@@ -103,78 +110,78 @@
     "time": "2026-12-15T16:00:00Z"
    },
    {
-    "t": "What a big scientific breakthrough may mean for the future of solar panels",
-    "url": "https://www.msn.com/en-us/money/general/what-a-big-scientific-breakthrough-may-mean-for-the-future-of-solar-panels/ar-AA2jvibd",
-    "src": "TechRadar on MSN",
-    "d": "'A new principle for designing semiconductors that could help us harvest solar energy more efficiently': this could revolutionize solar panels — eventually ...",
-    "time": "2026-12-13T23:00:00Z"
-   },
-   {
-    "t": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/01/asml-vs-taiwan-semiconductor-which-chip-stock-is-a-better-buy-for-2027/",
-    "src": "The Motley Fool",
-    "d": "ASML's lithography monopoly and TSMC's foundry scale pull in opposite directions, and the right pick depends on which kind of chokepoint you want to own.",
-    "time": "2026-12-01T10:19:00Z"
+    "t": "Great Sky Partners with imec to Develop Next-Generation Superconducting AI Chips",
+    "url": "https://www.morningstar.com/news/business-wire/20261201608900/great-sky-partners-with-imec-to-develop-next-generation-superconducting-ai-chips",
+    "src": "Morningstar%2c Inc.",
+    "d": "Great Sky, a deep-tech AI hardware startup building computing systems inspired by the architecture of the brain, today announced a partnership with imec, a global center for advanced semiconductor ...",
+    "time": "2026-11-30T18:00:00Z"
    }
   ],
   "jobs": [
    {
-    "t": "TSMC Breaks Ground On 5th Phoenix Fab, Eyes 18,000 Workers",
-    "url": "https://hoodline.com/2026/12/tsmc-breaks-ground-on-5th-phoenix-fab-eyes-18-000-workers/",
-    "src": "Hoodline",
-    "d": "TSMC broke ground this month on its fifth advanced semiconductor fabrication plant in Arizona, deepening a bet on the Phoenix region that the company says could eventually employ about 18,000 people…",
-    "time": "2026-12-20T05:51:00Z"
+    "t": "Global chip giants rush to hire Indian engineers as demand surges",
+    "url": "https://www.msn.com/en-in/news/other/global-chip-giants-rush-to-hire-indian-engineers-as-demand-surges/ar-AA2klVow",
+    "src": "NDTV on MSN",
+    "d": "Semiconductor hiring is picking up pace at IIT BHU, with more companies offering jobs to engineering graduates.",
+    "time": "2026-12-25T23:21:34Z"
    },
    {
-    "t": "TSMC Plans $22.6 Billion 2nm Fab in Texas, Its Third US Site",
-    "url": "https://shiftdelete.net/en/tsmc-2nm-fab-texas-brazos-county-22-6-billion",
-    "src": "ShiftDelete.Net",
-    "d": "TSMC will build a 2nm chip fab in Brazos County, Texas, with capital spending of about $22.6 billion. The plant becomes its third US manufacturing site.",
-    "time": "2026-12-17T08:55:00Z"
+    "t": "IITs, NITs emerge as chip talent hubs as semiconductor hiring gains pace",
+    "url": "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html",
+    "src": "Business Standard",
+    "d": "Global chipmakers including Intel, Nvidia and Qualcomm are expanding recruitment at IITs and NITs for semiconductor design, hardware and embedded systems roles.",
+    "time": "2026-12-25T22:25:00Z"
    },
    {
-    "t": "TSMC announces $22.6B investment in new 2-nanometer chip facility in Texas",
-    "url": "https://ilkha.com/english/science-technology/tsmc-announces-$226b-investment-in-new-2-nanometer-chip-facility-in-texas-582848",
-    "src": "İLKHA",
-    "d": "Taiwan Semiconductor Manufacturing Company (TSMC) has announced plans to invest approximately $22.6 billion in a new advanced semiconductor manufacturing facility in Brazos County, Texas, as the ...",
-    "time": "2026-12-17T01:26:00Z"
+    "t": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
+    "url": "https://www.designnews.com/semiconductors-chips/shrinking-the-growing-technical-workforce-gap-key-to-semi-action",
+    "src": "Design News",
+    "d": "We seem to be in an era of shortages in the US, from critical materials and electrical power to advanced manufacturing capacity and skilled labor.",
+    "time": "2026-12-02T16:00:00Z"
    },
    {
-    "t": "Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era",
-    "url": "https://finance.yahoo.com/technology/articles/lam-research-teams-arizona-state-140000229.html",
+    "t": "Semiconductor boom may add 1 lakh jobs; senior engineers earn 6x IT salar",
+    "url": "https://www.msn.com/en-in/news/other/semiconductor-boom-may-add-1-lakh-jobs-senior-engineers-earn-6x-it-salar/ar-AA2huzI4",
+    "src": "MSN",
+    "d": "India is betting big on the semiconductor industry to drive an important phase of its manufacturing leap and the focus is expected to create over one lakh jobs in the coming years.",
+    "time": "2026-11-15T08:58:00Z"
+   },
+   {
+    "t": "Taiwan Semiconductor is hiring in Phoenix. How many jobs? What pay? How do you get one?",
+    "url": "https://finance.yahoo.com/news/taiwan-semiconductor-hiring-phoenix-many-130110919.html",
     "src": "Yahoo Finance",
-    "d": "Lam Research Corp. (Nasdaq: LRCX) today announced that it is collaborating with Arizona State University (ASU) to support new curricula and immersive learning experiences to help prepare aspiring ...",
-    "time": "2026-12-15T06:01:00Z"
+    "d": "The last few months have been rough for some semiconductor companies around the Valley, with Intel in Chandler, Microchip Technology in Tempe and On Semiconductor of Scottsdale all announcing layoffs.",
+    "time": "2025-03-17T06:01:00Z"
    },
    {
-    "t": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
-    "url": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/",
-    "src": "24/7 Wall St.",
-    "d": "Tesla needs Samsung to build its next-generation AI chips, yet it is quietly courting the very engineers who make that possible.",
-    "time": "2026-12-13T14:10:00Z"
-   },
-   {
-    "t": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
-    "url": "https://www.msn.com/en-us/news/other/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations/ar-AA2jp6sO",
-    "src": "tom's Hardware on MSN",
-    "d": "Samsung workers are being tempted with generous offers from Terafab and TSMC as competition for Texas talent heats up.",
-    "time": "2026-12-12T03:05:00Z"
+    "t": "200 semiconductor engineers working for Samsung applied for jobs with rival SK hynix",
+    "url": "https://www.tweaktown.com/news/101237/200-semiconductor-engineers-working-for-samsung-applied-jobs-with-rival-sk-hynix/index.html",
+    "src": "TweakTown",
+    "d": "As an Amazon Associate, we earn from qualifying purchases. TweakTown may also earn commissions from Newegg and other affiliate partners at no extra cost to you.",
+    "time": "2024-10-22T19:11:00Z"
    }
   ],
   "world": [
    {
-    "t": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+    "t": "Russia resumes strikes across Ukraine after ceasefire ends",
     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-    "time": "2026-12-26T04:59:12Z"
+    "d": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+    "time": "2026-12-26T13:05:14Z"
    },
    {
-    "t": "China warns of global economic chaos over US chip law",
-    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "time": "2026-12-25T14:01:20Z"
+    "d": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+    "time": "2026-12-26T08:34:20Z"
+   },
+   {
+    "t": "Japan's defence minister admits failures over soldier's death",
+    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    "time": "2026-12-26T05:10:00Z"
    },
    {
     "t": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -184,18 +191,18 @@
     "time": "2026-12-25T21:15:05Z"
    },
    {
-    "t": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+    "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    "time": "2026-12-25T16:09:00Z"
+    "d": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "time": "2026-12-25T00:22:28Z"
    },
    {
-    "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-    "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+    "t": "Bruce Willis' wife calls for US dementia registry",
+    "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-    "time": "2026-12-25T19:26:38Z"
+    "d": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "time": "2026-12-25T21:01:04Z"
    },
    {
     "t": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -205,18 +212,11 @@
     "time": "2026-12-25T17:42:42Z"
    },
    {
-    "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "t": "Al Jazeera network banned from operating in Pakistan",
+    "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-    "time": "2026-12-25T00:22:28Z"
-   },
-   {
-    "t": "At least 14 elderly killed in retirement home fire in southern Brazil",
-    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "time": "2026-12-26T05:23:39Z"
+    "d": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "time": "2026-12-26T07:05:51Z"
    }
   ],
   "arxiv": [
@@ -279,12 +279,124 @@
   ],
   "podcasts": [
    {
+    "t": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
+    "vid": "rfLgMnNM0JY",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
+    "time": "2026-12-26T12:00:01+00:00",
+    "views": 69
+   },
+   {
+    "t": "This went about as well as expected",
+    "vid": "zsYdrr2iXfM",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=zsYdrr2iXfM",
+    "time": "2026-12-25T18:19:28+00:00",
+    "views": 8195
+   },
+   {
+    "t": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
+    "vid": "ak0hRffAS_0",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
+    "time": "2026-12-24T20:31:47+00:00",
+    "views": 7447
+   },
+   {
+    "t": "How do Video Game Consoles Work?",
+    "vid": "6Vz6FdzikMQ",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=6Vz6FdzikMQ",
+    "time": "2026-12-24T18:55:00+00:00",
+    "views": 339378
+   },
+   {
+    "t": "Our #1 Stock Call for 2027  #semiconductors #chipstockinvestor",
+    "vid": "-FHGXPOvdlE",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=-FHGXPOvdlE",
+    "time": "2026-12-24T15:00:09+00:00",
+    "views": 1501
+   },
+   {
+    "t": "Why AI Datacenters Are Building Their Own Power Plants",
+    "vid": "SapBQ1FdTl4",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=SapBQ1FdTl4",
+    "time": "2026-12-24T02:28:34+00:00",
+    "views": 14204
+   },
+   {
+    "t": "Can Anthropic Beat Samsara at Physical AI? #ANT #IOT #investing",
+    "vid": "TT5LXqE6kv8",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=TT5LXqE6kv8",
+    "time": "2026-12-23T15:00:24+00:00",
+    "views": 362
+   },
+   {
+    "t": "Chip Teardown: How Labs Slice Phone Chips to the Nanometer",
+    "vid": "ghxtBiHJBMQ",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=ghxtBiHJBMQ",
+    "time": "2026-12-22T22:30:47+00:00",
+    "views": 30708
+   },
+   {
+    "t": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+    "vid": "4l7gFlo_YNw",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
+    "time": "2026-12-22T20:23:41+00:00",
+    "views": 259929
+   },
+   {
+    "t": "Nvidia and Broadcom: The AI Advantage Investors Are Overlooking",
+    "vid": "V7zTFM-lAZo",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=V7zTFM-lAZo",
+    "time": "2026-12-22T15:00:29+00:00",
+    "views": 7680
+   },
+   {
+    "t": "They Just Solved The Memory Crisis",
+    "vid": "T7OjWS3R-fQ",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=T7OjWS3R-fQ",
+    "time": "2026-12-21T16:18:06+00:00",
+    "views": 577792
+   },
+   {
+    "t": "Why AI Won't Kill This Software Stock #VEEVA #investing",
+    "vid": "FFaMZT8vD2A",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=FFaMZT8vD2A",
+    "time": "2026-12-21T15:00:00+00:00",
+    "views": 719
+   },
+   {
+    "t": "How to Build AI Memory (HBM)",
+    "vid": "vHFFtRy5NPg",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=vHFFtRy5NPg",
+    "time": "2026-12-21T02:37:24+00:00",
+    "views": 3102
+   },
+   {
     "t": "Onsens versus Geothermal Energy in Japan",
     "vid": "DOG2lmRNMdA",
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
     "time": "2026-12-20T23:00:39+00:00",
-    "views": 179730
+    "views": 181693
+   },
+   {
+    "t": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
+    "vid": "F8OqPI9JRdY",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=F8OqPI9JRdY",
+    "time": "2026-12-18T15:00:30+00:00",
+    "views": 9822
    },
    {
     "t": "The Missing Piece Between SRAM and HBM",
@@ -292,7 +404,15 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
     "time": "2026-12-17T23:00:21+00:00",
-    "views": 194039
+    "views": 194693
+   },
+   {
+    "t": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
+    "vid": "JAOZt4629Xs",
+    "src": "Chip Stock Investor",
+    "url": "https://www.youtube.com/watch?v=JAOZt4629Xs",
+    "time": "2026-12-17T15:15:13+00:00",
+    "views": 3607
    },
    {
     "t": "Why Airlines Don’t Make Airplanes",
@@ -300,7 +420,23 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
     "time": "2026-12-13T23:00:10+00:00",
-    "views": 131823
+    "views": 132339
+   },
+   {
+    "t": "Jensen Rehired, Encryption Scary! // The Tech Poutine 11th December 2026",
+    "vid": "-n7rNvzMmz0",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=-n7rNvzMmz0",
+    "time": "2026-12-12T06:31:50+00:00",
+    "views": 8538
+   },
+   {
+    "t": "The Brain of an AI",
+    "vid": "vDwLVl_A_Sk",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=vDwLVl_A_Sk",
+    "time": "2026-12-11T13:21:12+00:00",
+    "views": 653884
    },
    {
     "t": "The Soviet UNIX Connected a Dying Country",
@@ -308,7 +444,15 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
     "time": "2026-12-10T23:00:06+00:00",
-    "views": 210430
+    "views": 211033
+   },
+   {
+    "t": "Everyone wants fast tokens. Few will pay the premium.",
+    "vid": "icjpiZtrRKk",
+    "src": "SemiAnalysis",
+    "url": "https://www.youtube.com/watch?v=icjpiZtrRKk",
+    "time": "2026-12-09T18:55:07+00:00",
+    "views": 404
    },
    {
     "t": "Sodium Ion Batteries are Here. Now What?",
@@ -316,7 +460,15 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
     "time": "2026-12-06T23:00:08+00:00",
-    "views": 929145
+    "views": 932331
+   },
+   {
+    "t": "China Just Built America's Worst Fear",
+    "vid": "ib1xhxNvo_k",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=ib1xhxNvo_k",
+    "time": "2026-12-06T17:00:12+00:00",
+    "views": 383714
    },
    {
     "t": "Austria Revolutionized Steelmaking with Pure Oxygen",
@@ -324,7 +476,95 @@
     "src": "Asianometry",
     "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
     "time": "2026-12-03T23:00:31+00:00",
-    "views": 310313
+    "views": 311805
+   },
+   {
+    "t": "Elon Musk Just Broke Every Data Center Rule",
+    "vid": "5UYzv09kq2E",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=5UYzv09kq2E",
+    "time": "2026-11-25T18:01:17+00:00",
+    "views": 475720
+   },
+   {
+    "t": "What exactly IS Binary?",
+    "vid": "ETHe--0iTic",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=ETHe--0iTic",
+    "time": "2026-11-19T19:20:19+00:00",
+    "views": 38383
+   },
+   {
+    "t": "AMD's Biggest Week of The Year... // The Tech Poutine 16th November2026",
+    "vid": "PFVzkVsmwOY",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=PFVzkVsmwOY",
+    "time": "2026-11-16T17:08:37+00:00",
+    "views": 18167
+   },
+   {
+    "t": "The Top 10 Candidates to Run NVIDIA",
+    "vid": "Z8IXQA6voHQ",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=Z8IXQA6voHQ",
+    "time": "2026-11-15T16:38:27+00:00",
+    "views": 16079
+   },
+   {
+    "t": "Everyone's Asking About The Bubble // The Tech Poutine 12th November 2026",
+    "vid": "Hcbpty6yUY4",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=Hcbpty6yUY4",
+    "time": "2026-11-12T17:37:33+00:00",
+    "views": 15359
+   },
+   {
+    "t": "Japan Just Reinvented Chipmaking",
+    "vid": "XnWlPhnHrK4",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=XnWlPhnHrK4",
+    "time": "2026-11-10T17:00:39+00:00",
+    "views": 654646
+   },
+   {
+    "t": "The 3-Nanometer Air Gap Inside Every Hard Drive",
+    "vid": "ZZTC_dXcC2o",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=ZZTC_dXcC2o",
+    "time": "2026-11-07T18:39:55+00:00",
+    "views": 370462
+   },
+   {
+    "t": "Episode 50!!  Where is all my memory? // 4th November 2026",
+    "vid": "SdpLpfAgj0k",
+    "src": "TechTechPotato",
+    "url": "https://www.youtube.com/watch?v=SdpLpfAgj0k",
+    "time": "2026-11-05T06:34:21+00:00",
+    "views": 10139
+   },
+   {
+    "t": "This New Chip Factory Makes NO Chips",
+    "vid": "Sta9rF6sqAo",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=Sta9rF6sqAo",
+    "time": "2026-10-30T19:25:36+00:00",
+    "views": 201247
+   },
+   {
+    "t": "The Flattest Surface in the World",
+    "vid": "VUPxowV0fsk",
+    "src": "Branch Education",
+    "url": "https://www.youtube.com/watch?v=VUPxowV0fsk",
+    "time": "2026-10-16T20:56:05+00:00",
+    "views": 792298
+   },
+   {
+    "t": "China Just Built What America Feared Most",
+    "vid": "kWY3xuZnBEk",
+    "src": "Anastasi In Tech",
+    "url": "https://www.youtube.com/watch?v=kWY3xuZnBEk",
+    "time": "2026-10-14T16:56:01+00:00",
+    "views": 688803
    }
   ],
   "audio": [
@@ -7077,31 +7317,31 @@
     "t": "Sodium Ion Batteries are Here. Now What?",
     "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
     "time": "2026-12-06T23:00:08+00:00",
-    "src": "YouTube · Asianometry · 929,145 views"
+    "src": "YouTube · Asianometry · 932,331 views"
    },
    {
-    "t": "Austria Revolutionized Steelmaking with Pure Oxygen",
-    "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
-    "time": "2026-12-03T23:00:31+00:00",
-    "src": "YouTube · Asianometry · 310,313 views"
+    "t": "The Brain of an AI",
+    "url": "https://www.youtube.com/watch?v=vDwLVl_A_Sk",
+    "time": "2026-12-11T13:21:12+00:00",
+    "src": "YouTube · Branch Education · 653,884 views"
    },
    {
-    "t": "The Soviet UNIX Connected a Dying Country",
-    "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
-    "time": "2026-12-10T23:00:06+00:00",
-    "src": "YouTube · Asianometry · 210,430 views"
+    "t": "They Just Solved The Memory Crisis",
+    "url": "https://www.youtube.com/watch?v=T7OjWS3R-fQ",
+    "time": "2026-12-21T16:18:06+00:00",
+    "src": "YouTube · Anastasi In Tech · 577,792 views"
    },
    {
-    "t": "The Missing Piece Between SRAM and HBM",
-    "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
-    "time": "2026-12-17T23:00:21+00:00",
-    "src": "YouTube · Asianometry · 194,039 views"
+    "t": "China Just Built America's Worst Fear",
+    "url": "https://www.youtube.com/watch?v=ib1xhxNvo_k",
+    "time": "2026-12-06T17:00:12+00:00",
+    "src": "YouTube · Anastasi In Tech · 383,714 views"
    },
    {
-    "t": "Onsens versus Geothermal Energy in Japan",
-    "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
-    "time": "2026-12-20T23:00:39+00:00",
-    "src": "YouTube · Asianometry · 179,730 views"
+    "t": "How do Video Game Consoles Work?",
+    "url": "https://www.youtube.com/watch?v=6Vz6FdzikMQ",
+    "time": "2026-12-24T18:55:00+00:00",
+    "src": "YouTube · Branch Education · 339,378 views"
    }
   ]
  },
