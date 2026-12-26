@@ -328,7 +328,7 @@ html, body { overflow-x: hidden; }
   <section class="view" id="v-today" data-view="today">
     <div class="brief">
       <span class="eyebrow" id="briefDate">Daily briefing</span>
-      <h1>Micron sells out 2027 HBM as Congress sends Trump a sweeping chip export bill</h1>
+      <h1>China threatens to retaliate as Trump prepares to sign the chip export bill</h1>
       <ul id="briefList"></ul>
     </div>
     <div class="section-head">
@@ -479,9 +479,24 @@ html, body { overflow-x: hidden; }
 
 <script>
 /* ---------- DATA (compiled 24 Oct 2026 from linked sources) ---------- */
-const FEED_DATE = "2026-12-25";
+const FEED_DATE = "2026-12-26";
 
 const NEWS = [
+  { id:"n-cn-retaliate", cat:"policy", region:"Asia", date:"2026-12-25",
+    title:"China promises countermeasures if Trump signs the chip export bill",
+    summary:"China's commerce ministry said on 25 Dec the law would cause severe disruption and chaos in supply chains, and promised decisive countermeasures. Reuters has reported that Beijing is weighing rare earth export limits. Trump had not signed as of Christmas evening.",
+    why:"Fabs and toolmakers depend on Chinese rare earths, so retaliation could reach well beyond chip sales.",
+    src:"Axios via Yahoo News", url:"https://www.yahoo.com/news/politics/articles/china-warns-chaos-trump-signs-215218945.html" },
+  { id:"n-samsung-hbm27", cat:"industry", region:"Asia", date:"2026-12-25",
+    title:"Samsung aims to retake the HBM lead in 2027",
+    summary:"Counterpoint forecasts Samsung at 40% of 2027 HBM shipments, ahead of SK hynix at 37% and Micron at 23%. This year it puts SK hynix first at 46% and Samsung at 31%. Samsung plans HBM4E mass production in the first half of 2027 and reportedly wants its foundry back in profit.",
+    why:"A change at the top would reshape who supplies AI accelerators, but this is a forecast, not a result.",
+    src:"The Korea Times", url:"https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027" },
+  { id:"n-skh-fund10b", cat:"markets", region:"Asia", date:"2026-12-24",
+    title:"SK hynix commits $10B to an outside AI and chip fund",
+    summary:"SK hynix said in a filing it will pay about 13.4 trillion won into an external AI and semiconductor fund, in quarterly cash payments through 2027. The size and timing may change.",
+    why:"Memory profits are now large enough to fund bets across the wider AI supply chain.",
+    src:"Seoul Economic Daily", url:"https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund" },
   { id:"n-ecma-pass", cat:"policy", region:"Americas", date:"2026-12-24",
     title:"Congress sends Trump a sweeping chip export bill; he says he will sign",
     summary:"The Export Controls Modernization Act passed the Senate unanimously and the House 331-0. It tightens AI chip exports to China and folds in the MATCH Act, which presses allies to match US chip-tool curbs. Trump said on 24 Dec he will sign it; his deadline to act is reported as 1 Jan.",
@@ -517,11 +532,21 @@ const NEWS = [
     summary:"It will be Micron's first US advanced packaging plant for high-bandwidth memory, with full operations in 2031. A pilot line in leased Wolfspeed cleanroom space is planned by 2028. New York expects about 18,000 jobs, including 3,000 at Micron.",
     why:"HBM packaging is the bottleneck in AI memory, and almost all of it is done in Asia today.",
     src:"Empire State Development", url:"https://esd.ny.gov/esd-media-center/press-releases/micron-doubles-down-new-york-governor-hochul-announces-micron" },
+  { id:"n-kaist-sns", cat:"labs", region:"Asia", date:"2026-12-16",
+    title:"KAIST-led team turns oxide defects into 4-bit memory cells",
+    summary:"Tiny gaps in an aluminium oxide layer guide the growth of tin monosulfide pillars under 10 nm wide at 250°C. The memristors hold at least 16 conductance states and worked across a 100-device array.",
+    why:"Growth at 250°C could let memory be built directly on top of finished circuits.",
+    src:"Phys.org / KAIST", url:"https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html" },
   { id:"n-samsung-tx133", cat:"industry", region:"Americas", date:"2026-12-16",
     title:"Samsung raises its Texas chip plan to as much as $133B",
     summary:"Samsung plans three more fabs in Taylor, worth about $75B, on top of more than $37B committed before. The first Taylor fab is running, with mass production expected in 2027. The figure is a ceiling, and no opening dates were given for the new fabs.",
     why:"Taylor could become a five-fab campus for 2nm logic and HBM base dies, a big new pull for US fab talent.",
     src:"KXAN", url:"https://www.kxan.com/news/local/taylor/samsung-expands-texas-semiconductor-investment-to-133-billion-plans-3-new-taylor-chip-plants/" },
+  { id:"n-tsmc-texas", cat:"industry", region:"Americas", date:"2026-12-15",
+    title:"TSMC picks Brazos County, Texas for a $22.6B chip campus",
+    summary:"The Texas governor's office says the first phase will create 2,099 jobs. The state is offering a $230M semiconductor fund grant and a $31.5M enterprise fund grant.",
+    why:"Texas becomes TSMC's next US manufacturing base after Arizona, close to Samsung's Taylor site.",
+    src:"Office of the Texas Governor", url:"https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county" },
   { id:"n-bis-bspd", cat:"policy", region:"Global", date:"2026-12-15",
     title:"US requires worldwide licences for backside power design tools",
     summary:"A new Commerce rule adds ECCNs 3D007 and 3E005, covering EDA software and process recipes for chips with backside power delivery. Reports say it took effect around 15 Dec with exceptions for close allies, and expect about 100 extra licence requests a year.",
@@ -532,26 +557,11 @@ const NEWS = [
     summary:"One paper studies how to extend the life of hafnium-zirconium oxide ferroelectric memory for edge AI. The other builds CMOS within a 400°C budget for stacking transistor layers, with record-low trap density in narrow nMOS devices.",
     why:"Low-temperature CMOS is what lets fabs stack logic layers without damaging the ones below.",
     src:"EEJournal", url:"https://www.eejournal.com/industry_news/cea-leti-researchers-present-advances-in-ferroelectric-memory-reliability-and-400c-cmos-process-at-ieee-iedm-2026/" },
-  { id:"n-kr-selloff", cat:"markets", region:"Asia", date:"2026-12-15",
-    title:"AI selloff drags Samsung and SK hynix lower in Seoul",
-    summary:"Samsung and SK hynix led a broad Kospi drop on 15 Dec as worries about AI spending and funding hit tech shares. Reports also point to the end of SK hynix's 20 trillion won share buyback, which had been absorbing selling. Outlets differ on the size of the moves.",
-    why:"Memory stocks are now trading on fears of an AI spending pause, even while HBM supply stays tight.",
-    src:"Invezz", url:"https://invezz.com/news/2026/12/15/samsung-sk-hynix-stocks-fall-ai-stock-selloff/" },
   { id:"n-dram-iedm", cat:"innovation", region:"Asia", date:"2026-12-15",
     title:"Samsung stacks DRAM 16 tiers high; SK hynix drops the capacitor",
     summary:"At IEDM on 15 Dec, Samsung showed a fabricated 16-tier vertically stacked DRAM structure that keeps capacitors. SK hynix showed a 4F² vertical-gate DRAM with no capacitor that held data for 170 seconds at 85°C. Neither company gave a product timeline.",
     why:"Planar DRAM is running out of room to shrink, and the two leaders are betting on different ways forward.",
     src:"Electronic Times", url:"https://en.etnews.com/20261215200007" },
-  { id:"n-hbm-counterpoint", cat:"markets", region:"Asia", date:"2026-12-14",
-    title:"Samsung cuts SK hynix's HBM lead to nine points",
-    summary:"Counterpoint data puts Q3 HBM revenue share at 44% for SK hynix, 35% for Samsung and 21% for Micron. A year earlier the gap between the top two was 33 points.",
-    why:"HBM share decides who supplies memory for the next AI accelerators, and the race is now much closer.",
-    src:"DigiTimes (Counterpoint)", url:"https://digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html" },
-  { id:"n-iedm-2026", cat:"labs", region:"Global", date:"2026-12-12",
-    title:"IEDM 2026 opens with TSMC A14 and a germanium CFET transistor from Intel",
-    summary:"The device conference runs 12–16 Dec in San Francisco. The program lists TSMC's A14 platform, aimed at volume production in 2028, and an Intel germanium nanoribbon pFET for hybrid-channel CFETs.",
-    why:"IEDM papers show which transistor ideas foundries are actually preparing to build.",
-    src:"IEEE IEDM program", url:"https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf" },
   { id:"n-imec-iedm", cat:"labs", region:"Europe", date:"2026-12-12",
     title:"imec brings CFET threshold tuning and High-NA ruthenium lines to IEDM",
     summary:"imec's program entries include a dipole-first scheme that gives seven threshold voltages for CFETs without work-function metal. A preview says a team from imec, Samsung, Lam and ASML will show 18 nm-pitch ruthenium wiring printed in a single High-NA EUV exposure.",
@@ -571,17 +581,7 @@ const NEWS = [
     title:"CUMI and Infineon plan India's first 200 mm SiC substrate plant",
     summary:"Murugappa Group's CUMI will build and run the plant, with Infineon as technology partner and a key customer. The project is about $141M and depends on support under India's ISM 2.0 scheme, which CUMI has applied for.",
     why:"Silicon carbide wafers feed EV and power chips, and India makes none of them today.",
-    src:"The Tribune", url:"https://www.tribuneindia.com/news/business/cumi-partners-with-infineon-to-manufacture-silicon-carbide-substrate-wafers-for-compound-semiconductors-in-india/amp" },
-  { id:"n-semi-279b", cat:"industry", region:"Global", date:"2026-12-09",
-    title:"SEMI lifts its 2028 chip equipment forecast to a record $279B",
-    summary:"SEMI now expects equipment sales of $182B in 2026, $240B in 2027 and $279B in 2028. The 2028 figure is up from $229.5B in July. SEMI says AI is driving spending on wafer fab, test and packaging tools.",
-    why:"Tool orders lead fab output by one to two years, so this points to more capacity and hiring through 2028.",
-    src:"SEMI", url:"https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports" },
-  { id:"n-ymtc-export", cat:"policy", region:"Asia", date:"2026-12-07",
-    title:"China weighs export curbs on YMTC's NAND bonding technology",
-    summary:"A draft revision of China's export catalogue would cover 3D NAND design technology. Because patent licensing counts as a technology export, it could affect reported Xtacking licence deals with Samsung and SK hynix. The list is still a draft.",
-    why:"Wafer bonding is key to 400-layer-class NAND, so access to YMTC's patents could shape Korean roadmaps.",
-    src:"TrendForce", url:"https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals" }
+    src:"The Tribune", url:"https://www.tribuneindia.com/news/business/cumi-partners-with-infineon-to-manufacture-silicon-carbide-substrate-wafers-for-compound-semiconductors-in-india/amp" }
 ];
 
 const CATS = [["all","All"],["industry","Industry"],["labs","R&D labs"],["innovation","Innovation"],["policy","Policy"],["markets","Markets"]];
@@ -590,7 +590,7 @@ const RADAR = [
   { id:"r-gaa", name:"Gate-all-around nanosheets", stage:3, note:"In volume: TSMC N2, Intel 18A RibbonFET, Samsung SF2.", detail:"Nanosheet transistors wrap the gate around stacked silicon ribbons, giving better electrostatic control than FinFETs at the same footprint. Every leading foundry now ships them; the next step is the forksheet and then CFET." },
   { id:"r-bspd", name:"Backside power delivery", stage:3, note:"Intel PowerVia ships in 18A; TSMC A16 Super Power Rail follows. US now requires worldwide licences for BSPD design tools.", detail:"Power wires move under the transistors, through the thinned wafer, so the front-side metal stack carries only signals. This cuts voltage droop and frees routing space. It needs wafer bonding and extreme thinning." },
   { id:"r-hna", name:"High-NA EUV (0.55 NA)", stage:1, note:"ASML shipping systems; Intel targets 14A; imec team shows 18 nm-pitch Ru lines in one exposure (IEDM 2026).", detail:"Raising numerical aperture from 0.33 to 0.55 prints about 8 nm features in one exposure instead of double patterning. Anamorphic optics halve the exposure field, so large dies need stitching." },
-  { id:"r-hbm4", name:"HBM4 memory stacks", stage:2, note:"Ramping; HBM4E shown by SK hynix, Micron targets it for 2027.", detail:"HBM4 doubles the interface to 2048 bits. Its base die moves to logic processes (TSMC, Samsung 4nm), which is why foundry capacity now matters for memory." },
+  { id:"r-hbm4", name:"HBM4 memory stacks", stage:2, note:"Ramping; Samsung plans HBM4E mass production in H1 2027, and Micron targets 2027.", detail:"HBM4 doubles the interface to 2048 bits. Its base die moves to logic processes (TSMC, Samsung 4nm), which is why foundry capacity now matters for memory." },
   { id:"r-hybrid", name:"Hybrid bonding (Cu–Cu)", stage:2, note:"In production for 3D cache and image sensors; spreading to HBM and logic stacks.", detail:"Copper pads bond directly with oxide-to-oxide fusion, no solder bumps, reaching pitches below 10 µm. It needs CMP flatness at the nanometre level and particle-free bonding." },
   { id:"r-cpo", name:"Co-packaged optics", stage:2, note:"First AI switch products shipping.", detail:"Optical engines sit in the same package as the switch chip, replacing power-hungry pluggable transceivers. Silicon photonics fabs (GlobalFoundries, TSMC COUPE) are scaling up." },
   { id:"r-glass", name:"Glass core substrates", stage:1, note:"Pilot lines at Intel and substrate makers.", detail:"Glass replaces organic package cores for flatter, more stable substrates with finer through-glass vias, which suits very large AI packages." },
@@ -611,8 +611,8 @@ const KPIS = [
 const TSMC_REV = [["Q3'25",33.1,false],["Q2'26",40.2,false],["Q3'26",46.7,true],["Q4'26e",53.3,"guide"]];
 
 const WATCH = [
-  ["NVDA","Nvidia","Fabless","Export bill passed by Congress would tighten AI chip sales to China"],
-  ["TSM","TSMC","Foundry","Q4 results reported for 14 Jan; November revenue +63.5%"],
+  ["NVDA","Nvidia","Fabless","China threatens retaliation if Trump signs the AI chip export bill"],
+  ["TSM","TSMC","Foundry","$22.6B Texas campus announced; Q4 results reported for 14 Jan"],
   ["ASML","ASML","Equipment","MATCH Act in the export bill would press allies to match US tool curbs"],
   ["AMAT","Applied Materials","Equipment","Chip-tool stocks weighed by the export bill and China servicing curbs"],
   ["LRCX","Lam Research","Equipment","Record $8.22B quarter; supply limits capped Dec guide at $8.6B"],
@@ -625,15 +625,15 @@ const WATCH = [
   ["SOXX","iShares Semiconductor ETF","Index ETF","Broad basket tracking the sector"]
 ];
 const EVENTS = [
-  { title:"Trump deadline on the chip export bill", date:"1 Jan 2027 (reported)", body:"Trump said on 24 Dec he will sign the Export Controls Modernization Act. Samsung and SK hynix China fab licences also expire on 31 Dec.", url:"https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009" },
+  { title:"Trump deadline on the chip export bill", date:"1 Jan 2027 (reported)", body:"Trump said on 24 Dec he will sign the Export Controls Modernization Act, and China has promised countermeasures. Samsung and SK hynix China fab licences also expire on 31 Dec.", url:"https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009" },
   { title:"TSMC December revenue", date:"Around 10 Jan 2027", body:"TSMC posts monthly sales around the 10th; December closes Q4 against the US$52.3–54.3B guide.", url:"https://pr.tsmc.com/english/news/3361" },
   { title:"TSMC Q4 2026 results", date:"14 Jan 2027 (reported; confirm on TSMC IR)", body:"Watch 2027 capex, N2 margins and the A14 and Arizona timelines.", url:"https://www.tipranks.com/news/company-announcements/tsmc-to-hold-fourth-quarter-2026-earnings-conference-jan-14-2027" },
   { title:"ASML Q4 and full-year 2026 results", date:"27 Jan 2027", body:"First results after the export bill. Watch China sales and 2027 orders for EUV and High-NA.", url:"https://investor.asml.com/events/event-details/q4-and-full-year-2026-financial-results" }
 ];
 
 const JOBS = [
+  { id:"j-macom-rtp", org:"MACOM", loc:"Durham, North Carolina, USA", region:"Americas", title:"RTP wafer fab engineering roles", roles:["Process Integration","Yield","Process"], body:"A December roundup lists a senior integration engineer for yield and defect reduction, a senior CVD process engineer and a process technician. The two senior roles ask for 5+ years of experience. Search MACOM careers for live postings.", url:"https://www.macom.com/careers" },
   { id:"j-tsmc-az", org:"TSMC Arizona", loc:"Phoenix, Arizona, USA", region:"Americas", title:"Arizona engineering roles", roles:["Process Integration","Yield Excellence","Process Engineer"], body:"TSMC broke ground on a fifth Phoenix fab on 4 Dec 2026. One projection puts the full campus at over 18,000 on-site staff; search TSMC careers for Arizona openings.", url:"https://careers.tsmc.com/" },
-  { id:"j-esmc", org:"ESMC (TSMC, Bosch, Infineon, NXP)", loc:"Dresden, Germany", region:"Europe", title:"Process Engineer (m/f/d)", roles:["Process Engineer"], body:"Building Europe's TSMC-run fab. Posted May 2026 with an October 2026 start, so check it is still open; similar roles are posted regularly.", url:"https://careers.tsmc.com/en_US/careers/JobDetail/Process-Engineer-m-f-d/16035" },
   { id:"j-samsung-taylor", org:"Samsung Semiconductor", loc:"Taylor & Austin, Texas, USA", region:"Americas", title:"Taylor fab ramp and three new fabs", roles:["Equipment","Device","Quality","Process"], body:"Samsung raised its Texas plan to up to $133B with three more Taylor fabs. Reported openings for the 2nm ramp include etch, metal and ion implant equipment engineers, device engineers and quality roles. Check Samsung's careers pages for live postings.", url:"https://sammyguru.com/samsung-taylor-fab-gets-new-engineering-staff-as-2nm-production-nears/" },
   { id:"j-tata", org:"Tata Electronics", loc:"Dholera, Gujarat & Jagiroad, Assam, India", region:"India", title:"Fab and OSAT ramp-up", roles:["Process","Equipment","Facilities","OSAT"], body:"India's first commercial fab (with PSMC) and the Assam assembly and test unit are expected to create over 20,000 jobs.", url:"https://www.tataelectronics.com/" },
   { id:"j-micron", org:"Micron", loc:"Sanand (India), Boise, Clay & Marcy NY, Hiroshima, Taichung", region:"Global", title:"Memory fab, HBM packaging and ATMP roles", roles:["Process","Equipment","Test","Packaging"], body:"Micron plans a $25B HBM packaging site in Marcy, New York, with 3,000 direct jobs and a pilot line by 2028, plus a SUNY Poly packaging training centre. HBM and DRAM expansion continues in Japan, Taiwan, Idaho and the Sanand plant.", url:"https://careers.micron.com/" },
@@ -657,6 +657,7 @@ const ROLES = [
 ];
 
 const PAPERS = [
+  { id:"p-sns-pillars", topic:"Memory", venue:"Nature Nanotechnology", date:"2026-12-14", title:"Low-temperature growth of sub-10 nm SnS nanopillars for multilevel memory", take:"Gaps in an oxide layer act as templates for SnS pillars grown at 250°C. The memristors show at least 16 conductance states, enough for 4 bits per cell.", url:"https://www.nature.com/articles/s41565-026-02347-2" },
   { id:"p-edge-ald", topic:"2D devices", venue:"Nature Electronics", date:"2026-12-15", title:"Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition", take:"Grows contacts on the edges of 2D channels by ALD, a fit for stacked and gate-all-around devices. Tested on 100 MoS₂ and 100 WSe₂ transistors, plus complementary inverters.", url:"https://www.nature.com/articles/s41928-026-01736-8" },
   { id:"p-hb-io", topic:"Packaging", venue:"arXiv (UCLA + imec)", date:"2026-12-16", title:"Yield-Aware I/O Planning for Hybrid-Bonded Chiplets", take:"Adds ESD, die-edge defect and stress models to hybrid-bonding yield and shows failures depend on pad location. Smarter pin assignment raised yield by up to 19.9 points versus random bumps.", url:"https://arxiv.org/abs/2612.27558" },
   { id:"p-gapstates", topic:"2D devices", venue:"Nature Electronics", date:"2026-12-01", title:"Semiconductor-induced gap states for hole doping in two-dimensional p-type semiconductors", take:"A Bi₂Se₃/WSe₂ heterostructure creates gap states that heavily hole-dope WSe₂. The method also works for WS₂ and MoTe₂ p-type transistors and a large WSe₂ transistor array.", url:"https://www.nature.com/articles/s41928-026-01739-5" },
@@ -667,8 +668,7 @@ const PAPERS = [
   { id:"p-mos2-sub5", topic:"2D devices", venue:"Nature Communications", date:"2026-09", title:"Wafer-scale 2D MoS₂ transistors with sub-5 nm channel length and subthreshold performance beyond the silicon limit", take:"A wafer-scale process for monolayer MoS₂ transistors with channels shorter than 5 nm. Authors include teams from CMU, UF and MIT.", url:"https://www.nature.com/articles/s41467-026-77186-9" },
   { id:"p-alga2o3", topic:"Materials", venue:"Nature", date:"2026-10-07", title:"A 7-eV bandgap semiconductor based on silicon-doped α-(AlxGa1−x)2O3", take:"Silicon doping makes a material with an insulator-like 7 eV bandgap conduct. The team built a Schottky diode and a field-effect transistor (the AlphaFET) on it.", url:"https://www.nature.com/articles/s41586-026-11085-3" },
   { id:"p-wse2-oxy", topic:"2D devices", venue:"Nature Communications", date:"2026-10", title:"Low contact resistance and high current density in ballistic p-type transistors based on oxygen-doped WSe2 monolayers", take:"Oxygen p-doping cuts contact resistance in monolayer WSe₂ pFETs, the side of 2D CMOS that has lagged. Contacts, not mobility, are now the main limit.", url:"https://www.nature.com/articles/s41467-026-78157-w" },
-  { id:"p-weak-dis", topic:"2D devices", venue:"Nature Communications", date:"2026-10-14", title:"High-performance p-type two-dimensional transistors enabled by weak disorder engineering", take:"Creates sulfur vacancies then passivates them with oxygen to improve hole doping in MoS₂ and WS₂, targeting the weak p-type side of 2D CMOS.", url:"https://www.nature.com/articles/s41467-026-78628-0" },
-  { id:"p-bspd2d", topic:"Interconnect", venue:"Nature Nanotechnology (review)", date:"2026", title:"Two-dimensional materials for advanced back-end-of-line and wafer backside technologies", take:"Reviews 2D materials as liners, barriers and interconnects, including in backside power delivery networks.", url:"https://www.nature.com/articles/s41565-026-02274-2" }
+  { id:"p-weak-dis", topic:"2D devices", venue:"Nature Communications", date:"2026-10-14", title:"High-performance p-type two-dimensional transistors enabled by weak disorder engineering", take:"Creates sulfur vacancies then passivates them with oxygen to improve hole doping in MoS₂ and WS₂, targeting the weak p-type side of 2D CMOS.", url:"https://www.nature.com/articles/s41467-026-78628-0" }
 ];
 const VENUES = [
   { name:"IEEE IEDM", what:"Devices and process, December. Where CFET and backside power debut.", url:"https://www.ieee-iedm.org/" },
@@ -933,10 +933,10 @@ function renderChips(el, list, current, attr){
 function renderToday(){
   $("#briefDate").textContent = "Daily briefing · " + fmtDate(FEED_DATE);
   $("#briefList").innerHTML = [
-    "Micron posted a record $63.6B quarter, said its 2027 HBM is sold out and guided to $68.0B.",
-    "Congress passed a sweeping chip export bill unanimously; Trump says he will sign it.",
-    "Samsung raised its Texas plan to up to $133B and Micron plans a $25B HBM packaging site in New York.",
-    "Chip stocks fell 4.4% in a week the S&P 500 rose, as Korean China-fab licences expire on 31 Dec."
+    "China promised countermeasures if the US chip export bill becomes law; Trump says he will sign it.",
+    "Samsung is targeting the HBM lead in 2027, and Counterpoint forecasts it at 40% of shipments.",
+    "SK hynix will put $10B into an outside AI and chip fund, paid quarterly through 2027.",
+    "Chip stocks fell 4.4% in the week to 24 Dec, while the S&P 500 rose about 1.8%."
   ].map(t=>`<li>${esc(t)}</li>`).join("");
   $("#feedStamp").textContent = `${NEWS.length} stories · compiled ${fmtDate(FEED_DATE)}`;
   renderChips($("#catChips"), CATS, state.cat, "cat");
