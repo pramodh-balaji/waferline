@@ -1,48 +1,27 @@
 {
- "updated": "2026-12-26T21:51:36Z",
+ "updated": "2026-12-27T05:47:36Z",
  "sections": {
   "semi": [
    {
-    "t": "Taiwan Semiconductor (TSMC) makes chips for Nvidia, AMD, Apple, and Broadcom. Here's why that's a superpower.",
-    "url": "https://www.msn.com/en-us/money/general/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/ar-AA2ko5Uj",
+    "t": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+    "url": "https://www.msn.com/en-us/news/other/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-heres-why-thats-a-superpower/ar-AA2ko5Uj",
     "src": "The Motley Fool on MSN",
     "d": "Taiwan Semiconductor might be the best AI stock you can buy.",
     "time": "2026-12-26T13:15:02Z"
    },
    {
-    "t": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
-    "url": "https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/",
-    "src": "The Motley Fool",
-    "d": "That's going to cost a lot of money. The New York Times reported SpaceX is on track to buy about $250 billion of Nvidia chips next year, according to a person familiar with the companies'…",
-    "time": "2026-12-26T03:45:00Z"
+    "t": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
+    "url": "https://www.msn.com/en-us/news/other/should-you-forget-nvidia-and-buy-this-other-ai-semiconductor-stock-instead/ar-AA2kmIq3",
+    "src": "The Motley Fool on MSN",
+    "d": "Nvidia still sells the chips everyone wants, but Marvell gets paid however the AI chip race shakes out, and I think that makes it the more interesting buy right now.",
+    "time": "2026-12-26T03:02:01Z"
    },
    {
-    "t": "China warns Trump's chip law could disrupt global semiconductor supply chains",
-    "url": "https://www.tbsnews.net/videos/china-warns-trumps-chip-law-could-disrupt-global-semiconductor-supply-chains-1643576",
-    "src": "The Business Standard",
-    "d": "The United States is tightening semiconductor export controls, triggering a strong warning from China and raising concerns about a potential US-China trade war. New legislation passed by the US ...",
-    "time": "2026-12-26T00:30:00Z"
-   },
-   {
-    "t": "Is trending stock ON Semiconductor Corporation (ON) a buy now?",
-    "url": "https://www.msn.com/en-us/money/top-stocks/is-trending-stock-on-semiconductor-corporation-on-a-buy-now/ar-AA2kkcMz",
-    "src": "Zacks Investment Research on MSN",
-    "d": "ON Semiconductor Corp. (ON) has recently been on Zacks.com's list of the most searched stocks. Therefore, you might want to consider some of the key factors that could influence the stock's ...",
-    "time": "2026-12-25T05:00:04Z"
-   },
-   {
-    "t": "Why a $28 billion chip factory loses money every hour it sits idle",
-    "url": "https://www.martincid.com/business/semiconductor-manufacturing-economics-chip-factory-cost/",
-    "src": "Martin Cid Magazine",
-    "d": "Semiconductor manufacturing runs on machines that cost up to $400 million each and age within years. The need to keep them busy helps explain chip shortages, gl ...",
-    "time": "2026-12-25T01:16:00Z"
-   },
-   {
-    "t": "Spies, Front Companies and Smugglers: China’s Hunt for Taiwan’s Chips",
-    "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-    "src": "The New York Times",
-    "d": "Hsinchu, in northwestern Taiwan, is the heart of Taiwan’s high-tech sector and home to TSMC. It has also attracted dozens of front companies and clandestine operations linked to China.",
-    "time": "2026-12-24T21:00:00Z"
+    "t": "EU and Netherlands Push Back as Trump Says He Will Sign U.S. Chip Bill Targeting ASML's China Sales",
+    "url": "https://www.msn.com/en-us/news/other/eu-and-netherlands-push-back-as-trump-says-he-will-sign-us-chip-bill-targeting-asmls-china-sales/ar-AA2kihMj",
+    "src": "Latin Times on MSN",
+    "d": "The House approved a chip export package that could expand U.S. leverage over European controls, raising concerns in the Netherlands, at ASML and in China.",
+    "time": "2026-12-24T12:07:05Z"
    },
    {
     "t": "Giga Texas Chip Plant Wins $40M Grant for $8B Expansion",
@@ -59,6 +38,13 @@
     "time": "2026-12-24T09:45:00Z"
    },
    {
+    "t": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
+    "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-nasdaqgs-asml-congress-100948604.html",
+    "src": "Yahoo Finance",
+    "d": "ASML Holding (NasdaqGS:ASML) is in focus after US Congress approved strict AI chip export controls targeting China in December 2026.",
+    "time": "2026-12-24T02:09:00Z"
+   },
+   {
     "t": "Lattice Semiconductor Is “Guiding to 60% Growth” With Backlog Into 2028, per Josh Brown. Time to Buy?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
     "src": "Yahoo Finance",
@@ -66,28 +52,28 @@
     "time": "2026-12-23T18:52:00Z"
    },
    {
-    "t": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-    "url": "https://finance.yahoo.com/technology/ai/articles/asml-reportedly-lobbying-congress-soften-183951572.html",
-    "src": "Yahoo Finance",
-    "d": "A 150-day window would open for Washington, the Netherlands and Japan to align on enforcement, once President Donald Trump approves the package.",
-    "time": "2026-12-23T10:39:00Z"
+    "t": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+    "src": "CNBC",
+    "d": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+    "time": "2026-12-23T08:24:00Z"
+   },
+   {
+    "t": "ASML Bears Have Cramer’s Ear, Yet I’m Still Buying the Pullback",
+    "url": "https://247wallst.com/investing/2026/12/23/asml-bears-have-cramers-ear-yet-im-still-buying-the-pullback/",
+    "src": "24/7 Wall St.",
+    "d": "Analysts slashed targets, Congress voted 331-0, and Jim Cramer says ASML took the worst of it. One investor sees the selloff as a rare chance to add, and explains why two obvious rivals never make…",
+    "time": "2026-12-23T07:56:00Z"
+   },
+   {
+    "t": "Taiwan Semiconductor is Down 25% Over 3 Months: Here’s Why This Wall Street Team Predicts 190% Gains From Here",
+    "url": "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/",
+    "src": "24/7 Wall St.",
+    "d": "A record-setting foundry just lost a fifth of its value while its CEO says demand far outstrips supply.",
+    "time": "2026-12-23T04:45:00Z"
    }
   ],
   "labs": [
-   {
-    "t": "India’s semiconductor industry to focus on manufacturing, end-to-end chip development in 2027",
-    "url": "https://www.fortuneindia.com/technology/indias-semiconductor-industry-to-focus-on-manufacturing-end-to-end-chip-development-in-2027/177931",
-    "src": "Fortune India",
-    "d": "India’s semiconductor industry is expected to focus on strengthening domestic supply chains, advancing manufacturing capabilities, and moving towards end-to-end chip development in 2027, as…",
-    "time": "2026-12-24T20:30:00Z"
-   },
-   {
-    "t": "EFECS 2026: Europe’s semiconductor community looks to future in Helsinki",
-    "url": "https://www.dqindia.com/semiconductors/efecs-2026-europes-semiconductor-community-looks-to-future-in-helsinki-12940568",
-    "src": "DATAQUEST",
-    "d": "EFECS 2026 provided a platform for strategic discussions, technological insights, project showcases and networking across the European ECS ecosystem.",
-    "time": "2026-12-24T19:00:00Z"
-   },
    {
     "t": "Hybrid neural operator accelerates lithography modeling for compact advanced semiconductor chips",
     "url": "https://www.aip.org/scilights/hybrid-neural-operator-accelerates-lithography-modeling-for-compact-advanced-semiconductor-chips",
@@ -96,18 +82,18 @@
     "time": "2026-12-23T21:00:00Z"
    },
    {
-    "t": "How High-NA EUV Could Simplify Chip Wiring",
-    "url": "https://www.securities.io/high-na-euv-chip-wiring/",
-    "src": "Securities.io",
-    "d": "The Next Step for Lithography Manufacturing computer chips and other semiconductor components relies on a process called lithography, literally meaning “writing on stone.” Light is projected onto a…",
-    "time": "2026-12-23T05:37:00Z"
+    "t": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+    "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+    "src": "Semiconductor Engineering",
+    "d": "Rigorous ILT optimizes mask patterns across the process window, accounting for effects such as defocus and dose variation. It can give better wafer results than conventional optical proximity ...",
+    "time": "2026-12-22T00:08:00Z"
    },
    {
-    "t": "Lithography Metrology Equipment Market Forecast to Grow from $1.7 Billion (2026) to $2.45 Billion by 2030, Profiling ASML, KLA, Hitachi High-Tech & 18 Other Key Players",
-    "url": "https://markets.businessinsider.com/news-release/2026/12/21/3425285/28124/en/lithography-metrology-equipment-market-forecast-to-grow-from-1-7-billion-2026-to-2-45-billion-by-2030-profiling-asml-kla-hitachi-high-tech-18-other-key-players-wnpvl5",
-    "src": "Markets Insider",
-    "d": "Demand for 2-nanometer and smaller nodes, advanced packaging and High-NA EUV lithography is driving investment in overlay, critical-dimension and defect metrology, with Asia-Pacific the largest…",
-    "time": "2026-12-21T06:47:00Z"
+    "t": "Great Sky Partners with imec to Develop Next-Generation Superconducting AI Chips",
+    "url": "https://www.morningstar.com/news/business-wire/20261201608900/great-sky-partners-with-imec-to-develop-next-generation-superconducting-ai-chips",
+    "src": "Morningstar%2c Inc.",
+    "d": "Great Sky, a deep-tech AI hardware startup building computing systems inspired by the architecture of the brain, today announced a partnership with imec, a global center for advanced semiconductor ...",
+    "time": "2026-11-30T18:00:00Z"
    },
    {
     "t": "Lam Research and imec prove dry resist ready for high-NA EUV ruthenium interconnects",
@@ -115,6 +101,20 @@
     "src": "MSN",
     "d": "Copper has wired semiconductor chips since the late 1990s, but its reign over the narrowest metal lines in advanced logic is ending — and a demonstration published this week by Lam Research and ...",
     "time": "2026-10-29T06:29:00Z"
+   },
+   {
+    "t": "Huawei Can’t Shrink Its Chips, So It’s Folding Them",
+    "url": "https://www.aei.org/commentary/huawei-cant-shrink-its-chips-so-its-folding-them/",
+    "src": "American Enterprise Institute",
+    "d": "Blocked from advanced lithography by US export controls, Huawei is stacking chip layers instead of shrinking transistors, a workaround that faces tests in heat, yield, and software. Huawei’s ...",
+    "time": "2026-08-26T05:59:00Z"
+   },
+   {
+    "t": "Semiconductor Research Corporation Launches SPARC, Accelerating Industry-Driven University Research for the Next Generation of Semiconductor Innovation",
+    "url": "https://finance.yahoo.com/technology/articles/semiconductor-research-corporation-launches-sparc-100000953.html",
+    "src": "Yahoo Finance",
+    "d": "New project-based research program launches; first public solicitation attracts nearly 500 concept papers from 121 universities.",
+    "time": "2026-08-18T03:00:00Z"
    }
   ],
   "jobs": [
@@ -133,25 +133,25 @@
     "time": "2026-12-25T22:25:00Z"
    },
    {
-    "t": "TSMC Plans $22.6 Billion 2nm Fab in Texas, Its Third US Site",
-    "url": "https://shiftdelete.net/en/tsmc-2nm-fab-texas-brazos-county-22-6-billion",
-    "src": "ShiftDelete.Net",
-    "d": "TSMC will build a 2nm chip fab in Brazos County, Texas, with capital spending of about $22.6 billion. The plant becomes its third US manufacturing site.",
-    "time": "2026-12-17T08:55:00Z"
+    "t": "TSMC Breaks Ground On 5th Phoenix Fab, Eyes 18,000 Workers",
+    "url": "https://hoodline.com/2026/12/tsmc-breaks-ground-on-5th-phoenix-fab-eyes-18-000-workers/",
+    "src": "Hoodline",
+    "d": "TSMC broke ground this month on its fifth advanced semiconductor fabrication plant in Arizona, deepening a bet on the Phoenix region that the company says could eventually employ about 18,000 people…",
+    "time": "2026-12-20T05:51:00Z"
    },
    {
-    "t": "India's Semiconductor revolution: Opportunities for engineers",
-    "url": "https://www.design-reuse.com/news/16679-india-s-semiconductor-revolution-opportunities-for-engineers/",
-    "src": "Design-Reuse",
-    "d": "India's engineering sector is abuzz with the promise of a thriving indigenous semiconductor industry. With substantial government backing and private investments, this burgeoning field is set to ...",
-    "time": "2026-12-14T16:00:00Z"
+    "t": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+    "url": "https://www.msn.com/en-us/news/other/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations/ar-AA2jp6sO",
+    "src": "tom's Hardware on MSN",
+    "d": "Samsung workers are being tempted with generous offers from Terafab and TSMC as competition for Texas talent heats up.",
+    "time": "2026-12-12T03:05:00Z"
    },
    {
-    "t": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
-    "url": "https://www.designnews.com/semiconductors-chips/shrinking-the-growing-technical-workforce-gap-key-to-semi-action",
-    "src": "Design News",
-    "d": "We seem to be in an era of shortages in the US, from critical materials and electrical power to advanced manufacturing capacity and skilled labor.",
-    "time": "2026-12-02T16:00:00Z"
+    "t": "TSMC’s $265 Billion US Chip Push: 21,000 Arizona Jobs and a Groundbreaking That Redraws the AI Supply Map",
+    "url": "https://www.bbntimes.com/technology/tsmc-s-265-billion-us-chip-push-21-000-arizona-jobs-and-a-groundbreaking-that-redraws-the-ai-supply-map",
+    "src": "BBN Times",
+    "d": "On December 4, 2026, President Donald Trump will travel to Phoenix to break ground on the fifth phase of Taiwan Semiconductor Manufacturing Company’s Arizona campus, a project the White House says ...",
+    "time": "2026-11-29T16:00:00Z"
    },
    {
     "t": "Lam Research, University at Albany Partner to Develop Future Semiconductor Engineers",
@@ -162,6 +162,20 @@
    }
   ],
   "world": [
+   {
+    "t": "Hezbollah's top military commander killed in Israeli air strike",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "time": "2026-12-27T05:17:18Z"
+   },
+   {
+    "t": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "time": "2026-12-27T00:40:13Z"
+   },
    {
     "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -177,13 +191,6 @@
     "time": "2026-12-26T16:48:08Z"
    },
    {
-    "t": "Hezbollah's top military commander targeted in air strike, Israel says",
-    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "time": "2026-12-26T21:38:10Z"
-   },
-   {
     "t": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
@@ -191,18 +198,18 @@
     "time": "2026-12-26T19:03:59Z"
    },
    {
-    "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "t": "Beirut suspends all flights as protests block roads again after Christmas pause",
     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-    "time": "2026-12-26T18:27:47Z"
+    "d": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+    "time": "2026-12-26T23:03:13Z"
    },
    {
-    "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "t": "People killed in crush at Cameroon stadium before Tiakola concert",
+    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "time": "2026-12-26T20:45:16Z"
+    "d": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+    "time": "2026-12-27T05:20:03Z"
    },
    {
     "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -210,13 +217,6 @@
     "src": "BBC News",
     "d": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
     "time": "2026-12-26T16:14:23Z"
-   },
-   {
-    "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-    "time": "2026-12-26T15:19:58Z"
    }
   ],
   "arxiv": [
@@ -7273,22 +7273,22 @@
   "buzz": [
    {
     "t": "I Stand with ASML",
-    "score": 259,
-    "src": "Hacker News · 259 points",
+    "score": 261,
+    "src": "Hacker News · 261 points",
     "url": "https://lithowar.com/stand-with-asml/",
     "time": "2026-12-23T23:10:10Z"
    },
    {
     "t": "ASML Statement on Match Act",
-    "score": 201,
-    "src": "Hacker News · 201 points",
+    "score": 202,
+    "src": "Hacker News · 202 points",
     "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
     "time": "2026-12-22T07:36:41Z"
    },
    {
     "t": "Thin NbP wires outperform copper in computer chips",
-    "score": 131,
-    "src": "Hacker News · 131 points",
+    "score": 133,
+    "src": "Hacker News · 133 points",
     "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
     "time": "2026-12-26T00:39:14Z"
    },
