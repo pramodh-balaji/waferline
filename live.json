@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-27T22:18:05Z",
+ "updated": "2026-12-28T06:38:11Z",
  "sections": {
   "semi": [
    {
-    "t": "Investors are weighing leadership turmoil, tighter China export controls, competition and the chipmaker's changing profit outlook.",
-    "url": "https://www.ibtimes.com.au/nvidia-stock-first-annual-decline-since-2022-1882011",
-    "src": "International Business Times AU",
-    "d": "Nvidia's shares are set for their first annual decline since 2022, despite sharply higher sales, as investors assess leadership turmoil, China export restrictions and intensifying competition.",
-    "time": "2026-12-27T01:34:00Z"
+    "t": "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-asml-enxtam-asml-231202160.html",
+    "src": "Yahoo Finance",
+    "d": "U.S. lawmakers recently passed legislation tightening oversight of advanced semiconductor exports to China, raising questions about future access for ASML Holding’s lithography tools and related ...",
+    "time": "2026-12-27T15:11:00Z"
+   },
+   {
+    "t": "TSMC reportedly tests CoPoS packaging suppliers, with production expected around 2028",
+    "url": "https://cryptobriefing.com/tsmc-tests-copos-panel-packaging-2028/",
+    "src": "Crypto Briefing",
+    "d": "TSMC has reportedly tested CoPoS panel-level packaging with multiple suppliers, with mass production expected around 2028 as Intel ramps EMIB.",
+    "time": "2026-12-26T16:32:00Z"
    },
    {
     "t": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
@@ -17,32 +24,11 @@
     "time": "2026-12-26T12:15:00Z"
    },
    {
-    "t": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
-    "url": "https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/",
-    "src": "The Motley Fool",
-    "d": "That's going to cost a lot of money. The New York Times reported SpaceX is on track to buy about $250 billion of Nvidia chips next year, according to a person familiar with the companies'…",
-    "time": "2026-12-26T03:45:00Z"
-   },
-   {
-    "t": "Is trending stock ON Semiconductor Corporation (ON) a buy now?",
-    "url": "https://www.msn.com/en-us/money/general/is-trending-stock-on-semiconductor-corporation-on-a-buy-now/ar-AA2kkcMz",
-    "src": "Zacks Investment Research on MSN",
-    "d": "ON Semiconductor Corp. (ON) has recently been on Zacks.com's list of the most searched stocks. Therefore, you might want to consider some of the key factors that could influence the stock's ...",
-    "time": "2026-12-25T05:00:04Z"
-   },
-   {
     "t": "Why a $28 billion chip factory loses money every hour it sits idle",
     "url": "https://www.martincid.com/business/semiconductor-manufacturing-economics-chip-factory-cost/",
     "src": "Martin Cid Magazine",
     "d": "Semiconductor manufacturing runs on machines that cost up to $400 million each and age within years. The need to keep them busy helps explain chip shortages, gl ...",
     "time": "2026-12-25T01:16:00Z"
-   },
-   {
-    "t": "Spies, Front Companies and Smugglers: China’s Hunt for Taiwan’s Chips",
-    "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-    "src": "The New York Times",
-    "d": "Hsinchu, in northwestern Taiwan, is the heart of Taiwan’s high-tech sector and home to TSMC. It has also attracted dozens of front companies and clandestine operations linked to China.",
-    "time": "2026-12-24T21:00:00Z"
    },
    {
     "t": "TSMC Expands U.S. Chipmaking With Fifth Arizona Fab and $22.6 Billion Texas Complex",
@@ -66,27 +52,41 @@
     "time": "2026-12-24T09:58:00Z"
    },
    {
-    "t": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
-    "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-nasdaqgs-asml-congress-100948604.html",
-    "src": "Yahoo Finance",
-    "d": "ASML Holding (NasdaqGS:ASML) is in focus after US Congress approved strict AI chip export controls targeting China in December 2026.",
-    "time": "2026-12-24T02:09:00Z"
+    "t": "SK Hynix stock is down 60% from its peak, but the chipmaker is doubling down on AI with a $10 billion bet",
+    "url": "https://www.msn.com/en-us/technology/tech-companies/sk-hynix-stock-is-down-60-from-its-peak-but-the-chipmaker-is-doubling-down-on-ai-with-a-10-billion-bet/ar-AA2kf4Ly",
+    "src": "Benzinga on MSN",
+    "d": "SK Hynix Inc. (NASDAQ:SKHY) plans to commit KRW 13.4 trillion ($10 billion) to an artificial intelligence and semiconductor fund in 2027, betting that demand for the chips powering the AI boom will…",
+    "time": "2026-12-23T20:28:58Z"
+   },
+   {
+    "t": "ASML reportedly lobbying Congress to soften MATCH Act enforcement after chip bill passes",
+    "url": "https://www.msn.com/en-in/news/other/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/ar-AA2ke5Fm",
+    "src": "Asianet Newsable on MSN",
+    "d": "A 150-day window would open for Washington, the Netherlands and Japan to align on enforcement, once President Donald Trump approves the package.",
+    "time": "2026-12-23T11:30:08Z"
+   },
+   {
+    "t": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+    "src": "CNBC",
+    "d": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+    "time": "2026-12-23T08:24:00Z"
    }
   ],
   "labs": [
+   {
+    "t": "What does Indian semiconductor industry need to do in 2027?",
+    "url": "https://www.dqindia.com/semiconductors/what-does-indian-semiconductor-industry-need-to-do-in-2027-12936642",
+    "src": "DATAQUEST",
+    "d": "As we enter 2027, we envision an opportunity for India to build on its design expertise, and take greater ownership of end-to-end product development ...",
+    "time": "2026-12-27T18:00:00Z"
+   },
    {
     "t": "India’s semiconductor industry to focus on manufacturing, end-to-end chip development in 2027",
     "url": "https://www.fortuneindia.com/technology/indias-semiconductor-industry-to-focus-on-manufacturing-end-to-end-chip-development-in-2027/177931",
     "src": "Fortune India",
     "d": "India’s semiconductor industry is expected to focus on strengthening domestic supply chains, advancing manufacturing capabilities, and moving towards end-to-end chip development in 2027, as…",
     "time": "2026-12-24T20:30:00Z"
-   },
-   {
-    "t": "EFECS 2026: Europe’s semiconductor community looks to future in Helsinki",
-    "url": "https://www.dqindia.com/semiconductors/efecs-2026-europes-semiconductor-community-looks-to-future-in-helsinki-12940568",
-    "src": "DATAQUEST",
-    "d": "EFECS 2026 provided a platform for strategic discussions, technological insights, project showcases and networking across the European ECS ecosystem.",
-    "time": "2026-12-24T19:00:00Z"
    },
    {
     "t": "Hybrid neural operator accelerates lithography modeling for compact advanced semiconductor chips",
@@ -103,18 +103,18 @@
     "time": "2026-12-23T05:37:00Z"
    },
    {
-    "t": "Huawei Can’t Shrink Its Chips, So It’s Folding Them",
-    "url": "https://www.aei.org/commentary/huawei-cant-shrink-its-chips-so-its-folding-them/",
-    "src": "American Enterprise Institute",
-    "d": "Blocked from advanced lithography by US export controls, Huawei is stacking chip layers instead of shrinking transistors, a workaround that faces tests in heat, yield, and software. Huawei’s ...",
-    "time": "2026-08-26T05:59:00Z"
+    "t": "Lithography Metrology Equipment Market Forecast to Grow from $1.7 Billion (2026) to $2.45 Billion by 2030, Profiling ASML, KLA, Hitachi High-Tech & 18 Other Key Players",
+    "url": "https://markets.businessinsider.com/news-release/2026/12/21/3425285/28124/en/lithography-metrology-equipment-market-forecast-to-grow-from-1-7-billion-2026-to-2-45-billion-by-2030-profiling-asml-kla-hitachi-high-tech-18-other-key-players-wnpvl5",
+    "src": "Markets Insider",
+    "d": "Demand for 2-nanometer and smaller nodes, advanced packaging and High-NA EUV lithography is driving investment in overlay, critical-dimension and defect metrology, with Asia-Pacific the largest…",
+    "time": "2026-12-21T06:47:00Z"
    },
    {
-    "t": "Semiconductor Research Corporation Launches SPARC, Accelerating Industry-Driven University Research for the Next Generation of Semiconductor Innovation",
-    "url": "https://finance.yahoo.com/technology/articles/semiconductor-research-corporation-launches-sparc-100000953.html",
-    "src": "Yahoo Finance",
-    "d": "New project-based research program launches; first public solicitation attracts nearly 500 concept papers from 121 universities.",
-    "time": "2026-08-18T03:00:00Z"
+    "t": "Lam Research and imec prove dry resist ready for high-NA EUV ruthenium interconnects",
+    "url": "https://www.msn.com/en-us/technology/hardware-and-devices/lam-research-and-imec-prove-dry-resist-ready-for-high-na-euv-ruthenium-interconnects/ar-AA2gkzn4",
+    "src": "MSN",
+    "d": "Copper has wired semiconductor chips since the late 1990s, but its reign over the narrowest metal lines in advanced logic is ending — and a demonstration published this week by Lam Research and ...",
+    "time": "2026-10-29T06:29:00Z"
    }
   ],
   "jobs": [
@@ -147,11 +147,11 @@
     "time": "2026-12-02T16:00:00Z"
    },
    {
-    "t": "Lam Research, University at Albany Partner to Develop Future Semiconductor Engineers",
-    "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611231006PR_NEWS_USPRX____SF04563-1",
-    "src": "Financial Times",
-    "d": "FREMONT, Calif. and ALBANY, N.Y., Nov. 23, 2026 /PRNewswire/ -- As the semiconductor industry races to meet growing demand for skilled engineering talent, Lam Research Corp. (Nasdaq: LRCX) and the ...",
-    "time": "2026-11-23T07:06:00Z"
+    "t": "Tesla is hiring for Elon Musk's Terafab chip moonshot. Here's how much it's paying.",
+    "url": "https://www.businessinsider.com/tesla-spacex-terafab-hiring-elon-musk-chip-salaries-texas-california-2026-3",
+    "src": "Insider",
+    "d": "Tesla is recruiting Terafab engineers in Palo Alto and Austin while SpaceX is also ramping up silicon hiring, according to job listings.",
+    "time": "2026-03-26T10:44:00Z"
    },
    {
     "t": "Taiwan Semiconductor is hiring in Phoenix. How many jobs? What pay? How do you get one?",
@@ -163,25 +163,46 @@
   ],
   "world": [
    {
-    "t": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "time": "2026-12-27T17:51:10Z"
+    "d": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "time": "2026-12-28T04:52:41Z"
+   },
+   {
+    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "time": "2026-12-28T03:37:58Z"
+   },
+   {
+    "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "time": "2026-12-27T23:05:52Z"
    },
    {
     "t": "Serbia's student-led movement declares victory in presidential election",
     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
     "d": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "time": "2026-12-27T21:08:48Z"
+    "time": "2026-12-28T03:10:33Z"
    },
    {
-    "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "t": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "time": "2026-12-27T08:33:11Z"
+    "d": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+    "time": "2026-12-28T01:13:42Z"
+   },
+   {
+    "t": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "time": "2026-12-27T17:51:10Z"
    },
    {
     "t": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -195,28 +216,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
     "d": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "time": "2026-12-27T18:18:37Z"
-   },
-   {
-    "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "time": "2026-12-27T21:55:31Z"
-   },
-   {
-    "t": "Historic Paris BHV department store closes after 170 years",
-    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-    "time": "2026-12-27T16:09:39Z"
-   },
-   {
-    "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "time": "2026-12-27T09:13:58Z"
+    "time": "2026-12-27T22:37:54Z"
    }
   ],
   "arxiv": [
@@ -6442,6 +6442,15 @@
     "url": "https://www.psiquantum.com/open-roles?gh_jid=7775551003"
    },
    {
+    "t": "IT Business Partner - Controlling (Global IT Cost & Portfolio Management)",
+    "org": "Bosch Semiconductors",
+    "loc": "Batu Kawan, MY",
+    "posted": "2026-12-28",
+    "region": "Other",
+    "india": false,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169069479"
+   },
+   {
     "t": "[EMN] Senior Hardware Electronic Engineer",
     "org": "Bosch Semiconductors",
     "loc": "Ho Chi Minh City, VN",
@@ -6928,15 +6937,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000151588219"
    },
    {
-    "t": "Commutation Cell Design & Integration Engineer（Inverter）逆变器功率模块应用和集成工程师_EM",
-    "org": "Bosch Semiconductors",
-    "loc": "Shanghai, CN",
-    "posted": "2026-09-09",
-    "region": "Other",
-    "india": false,
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148416749"
-   },
-   {
     "t": "TW_汽車電子封裝_Packaging Development Engineer (ASIC)",
     "org": "Bosch Semiconductors",
     "loc": "Taipei, TW",
@@ -6944,15 +6944,6 @@
     "region": "Other",
     "india": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145204142"
-   },
-   {
-    "t": "ASIC CAD support engineer_RBCN/ME",
-    "org": "Bosch Semiconductors",
-    "loc": "Shanghai, CN",
-    "posted": "2026-08-24",
-    "region": "Other",
-    "india": false,
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145193240"
    },
    {
     "t": "IPN Product Engineer",
@@ -7007,15 +6998,6 @@
     "region": "Other",
     "india": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126902199"
-   },
-   {
-    "t": "Power Electronics Designer(System)_ EM",
-    "org": "Bosch Semiconductors",
-    "loc": "Shanghai, CN",
-    "posted": "2026-04-29",
-    "region": "Other",
-    "india": false,
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123707299"
    },
    {
     "t": "Electronic Maintenance Technician Level open: I-IV (depending on exp)  C shift, Sunday- Tuesday, every other Saturday 6pm-6am",
@@ -7233,13 +7215,10 @@
   {
    "sym": "^NSEI",
    "label": "NIFTY",
-   "price": 25280.4,
-   "pct": -0.96,
-   "month": -2.1,
+   "price": 25293.1,
+   "pct": 0.05,
+   "month": -3.3,
    "spark": [
-    25819.25,
-    25884.5,
-    25607.2,
     26150.55,
     25893.25,
     25670.0,
@@ -7258,7 +7237,8 @@
     25562.55,
     25465.2,
     25526.0,
-    25280.4
+    25280.4,
+    25293.1
    ],
    "cur": "INR"
   },
