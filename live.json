@@ -1,41 +1,27 @@
 {
- "updated": "2026-12-28T22:29:46Z",
+ "updated": "2026-12-29T07:09:53Z",
  "sections": {
   "semi": [
    {
-    "t": "Sastra, Nirji Semicon Ink Pact On Semiconductor Value Chain",
-    "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/sastra-nirji-semicon-ink-pact-on-semiconductor-value-chain-2018270",
-    "src": "Deccan Chronicle",
-    "d": "The MoU was signed and exchanged by Aditya Joshi, co-founder and CEO of Nirji Semicon with Dr. S. Vaidhyasubramaniam, Vice-Chancellor of Sastra Deemed University.",
-    "time": "2026-12-28T14:29:00Z"
+    "t": "Pentagon removes Chinese chipmaker CXMT from military blacklist",
+    "url": "https://www.yahoo.com/news/politics/articles/pentagon-removes-chinese-chipmaker-cxmt-041825015.html",
+    "src": "Yahoo",
+    "d": "The US Department of Defense has removed Chinese memory chipmaker CXMT from its list of companies alleged to have links to the Chinese military, according to a Pentagon notice released on Monday.",
+    "time": "2026-12-28T20:18:00Z"
+   },
+   {
+    "t": "TSMC Wafer Revenue Share From 3-Nanometer Chips Reaches 33 Percent",
+    "url": "https://ceoworld.biz/2026/12/29/tsmc-wafer-revenue-share-from-3-nanometer-chips-reaches-33-percent/",
+    "src": "CEOWORLD magazine",
+    "d": "A widening gap between sales and shipment growth shows why chip designers should examine demand for the fabrication process they need before committing to ...",
+    "time": "2026-12-28T15:59:00Z"
    },
    {
     "t": "US removes Chinese chipmaker CXMT from Pentagon blacklist following court ruling",
-    "url": "https://www.msn.com/en-in/news/world/us-removes-chinese-chipmaker-cxmt-from-pentagon-blacklist-following-court-ruling/ar-AA2kvfJv",
+    "url": "https://www.msn.com/en-in/news/other/us-removes-chinese-chipmaker-cxmt-from-pentagon-blacklist-following-court-ruling/ar-AA2kvfJv",
     "src": "Hindustan Times on MSN",
     "d": "CXMT secured $8.6 billion through its July listing, the largest initial public offering in Asia this year.",
     "time": "2026-12-28T13:36:19Z"
-   },
-   {
-    "t": "The Global Chip Race in 2026: Who Leads the Semiconductor Battle?",
-    "url": "https://www.analyticsinsight.net/technology/the-global-chip-race-in-2026-who-leads-the-semiconductor-battle",
-    "src": "Analytics Insight",
-    "d": "Overview: TSMC dominates foundry manufacturing, maintaining its lead through advanced processes and growing artificial intelligence chip demand.South Korean com ...",
-    "time": "2026-12-28T13:31:00Z"
-   },
-   {
-    "t": "Trump Warns That AI Chip Export Bill Could Spark World War III",
-    "url": "https://gizmodo.com/trump-warns-that-ai-chip-export-bill-could-spark-world-war-iii-2000857227",
-    "src": "Gizmodo",
-    "d": "A text sent to lawmakers said that the Export Controls Modernization Act would make China's invasion of Taiwan “inevitable.\" ...",
-    "time": "2026-12-28T13:16:00Z"
-   },
-   {
-    "t": "US removes Chinese chipmaker CXMT from Pentagon list — Channel NewsAsia",
-    "url": "https://ua.news/en/dovkolo-svitu/ssha-vikliuchili-kitaiskogo-virobnika-chipiv-cxmt-zi-spisku-pentagonu-channel-newsasia",
-    "src": "UA.NEWS",
-    "d": "The US Defense Department removed Chinese memory chipmaker CXMT from its list of companies deemed to assist China’s military, while retaining the option to relist it.",
-    "time": "2026-12-28T12:55:00Z"
    },
    {
     "t": "Semiconductor stocks just had their wildest year since the dot-com bust",
@@ -45,24 +31,17 @@
     "time": "2026-12-28T12:45:55Z"
    },
    {
-    "t": "Magnachip Semiconductor: Declining Profitability Threatens Growth Funding",
-    "url": "https://seekingalpha.com/article/4980658-magnachip-semiconductor-declining-profitability-threatens-growth-funding",
-    "src": "Seeking Alpha",
-    "d": "Magnachip Semiconductor faces operating losses and cash burn that constrain growth funding. What should investors know about this tech company?",
-    "time": "2026-12-28T11:35:00Z"
-   },
-   {
-    "t": "Semiconductor stocks slide as Trump lets the chip bill stand, and a Cuba strike rattles the Nasdaq",
-    "url": "https://www.msn.com/en-us/news/other/semiconductor-stocks-slide-as-trump-lets-the-chip-bill-stand-and-a-cuba-strike-rattles-the-nasdaq/ar-AA2ktBmC",
-    "src": "Idaho Public Press on MSN",
-    "d": "The Nasdaq fell as semiconductor stocks repriced after President Trump declined to veto the chip export bill, with a strike in Cuba adding a second layer of pre ...",
-    "time": "2026-12-28T10:48:54Z"
+    "t": "ASML's China Risk Moves Downstream: MATCH Act Could Reach Installed Tools",
+    "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-s-china-risk-moves-downstream-match-act-could-reach-installed-tools/70707170",
+    "src": "Ad Hoc News",
+    "d": "US MATCH Act could require licenses for servicing ASML's immersion DUV tools in China; JPMorgan sees about 10% of revenue at risk if implemented.",
+    "time": "2026-12-28T11:21:00Z"
    },
    {
     "t": "Cathie Wood’s Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-flagship-ark-fund-175221184.html",
-    "src": "Yahoo Finance",
-    "d": "Cathie Wood's flagship fund spent the second half of December buying more of the company that makes the most advanced chips behind the artificial intelligence (AI) boom. The ARK Innovation ETF ...",
+    "url": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-boosted-its-taiwan-semiconductor-stake-29-in-two-weeks-the-stock-is-up-15-this-year/",
+    "src": "24/7 Wall St.",
+    "d": "Cathie Wood’s flagship fund spent the second half of December buying more of the company that makes the most advanced chips behind the artificial intelligence (AI) boom. The ARK Innovation ETF ...",
     "time": "2026-12-28T09:52:00Z"
    },
    {
@@ -71,15 +50,43 @@
     "src": "The Motley Fool on MSN",
     "d": "Cerebras Systems is my pick to be the top-performing semiconductor stock in 2027.",
     "time": "2026-12-28T08:45:02Z"
+   },
+   {
+    "t": "Trump's Words About Taiwan Once Cost TSMC Stock 8% In A Day. Should You Sell It Now?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/trumps-words-taiwan-once-cost-144006144.html",
+    "src": "Yahoo Finance",
+    "d": "President Trump wrote on Sunday that he will not sign a new limit on chip sales to China, but he will let it become law.",
+    "time": "2026-12-28T06:40:00Z"
+   },
+   {
+    "t": "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-asml-enxtam-asml-231202160.html",
+    "src": "Yahoo Finance",
+    "d": "U.S. lawmakers recently passed legislation tightening oversight of advanced semiconductor exports to China, raising questions about future access for ASML Holding’s lithography tools and related ...",
+    "time": "2026-12-27T15:11:00Z"
+   },
+   {
+    "t": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+    "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/",
+    "src": "The Motley Fool",
+    "d": "TSMC is a semiconductor foundry, meaning it makes chips that other companies design. Its largest customers are Nvidia and Apple, but its customers are a who's who of chipmakers, including Advanced ...",
+    "time": "2026-12-26T12:15:00Z"
    }
   ],
   "labs": [
    {
-    "t": "China Focus: Beyond lab: Chinese research institutes push tech breakthroughs toward mass production",
-    "url": "http://www.chinaview.cn/20261228/9660797ece0c47e996868b5ac016b799/c.html",
-    "src": "Xinhuanet",
-    "d": "BEIJING, Dec. 28 (Xinhua) -- A growing number of Chinese research institutes are taking their breakthroughs beyond the laboratory. In fields from semiconductors to biomanufacturing, they are ...",
-    "time": "2026-12-28T10:25:00Z"
+    "t": "The Global Chip Race in 2026: Who Leads the Semiconductor Battle?",
+    "url": "https://www.analyticsinsight.net/technology/the-global-chip-race-in-2026-who-leads-the-semiconductor-battle",
+    "src": "Analytics Insight",
+    "d": "Overview: TSMC dominates foundry manufacturing, maintaining its lead through advanced processes and growing artificial intelligence chip demand.South Korean com ...",
+    "time": "2026-12-28T13:31:00Z"
+   },
+   {
+    "t": "Beyond lab: Chinese research institutes push tech breakthroughs toward mass production",
+    "url": "https://www.globaltimes.cn/page/202612/1377084.shtml",
+    "src": "Global Times",
+    "d": "A growing number of Chinese research institutes are taking their breakthroughs beyond the laboratory. In fields from semiconductors to biomanufacturing, they are partnering with enterprises to tackle…",
+    "time": "2026-12-28T09:19:00Z"
    },
    {
     "t": "The US chip bill’s real danger for China? A little-known maintenance ban",
@@ -96,25 +103,18 @@
     "time": "2026-12-23T21:00:00Z"
    },
    {
+    "t": "Great Sky Partners with imec to Develop Next-Generation Superconducting AI Chips",
+    "url": "https://www.morningstar.com/news/business-wire/20261201608900/great-sky-partners-with-imec-to-develop-next-generation-superconducting-ai-chips",
+    "src": "Morningstar%2c Inc.",
+    "d": "Great Sky, a deep-tech AI hardware startup building computing systems inspired by the architecture of the brain, today announced a partnership with imec, a global center for advanced semiconductor ...",
+    "time": "2026-11-30T18:00:00Z"
+   },
+   {
     "t": "Lam Research and imec prove dry resist ready for high-NA EUV ruthenium interconnects",
     "url": "https://www.msn.com/en-us/technology/hardware-and-devices/lam-research-and-imec-prove-dry-resist-ready-for-high-na-euv-ruthenium-interconnects/ar-AA2gkzn4",
     "src": "MSN",
     "d": "Copper has wired semiconductor chips since the late 1990s, but its reign over the narrowest metal lines in advanced logic is ending — and a demonstration published this week by Lam Research and ...",
     "time": "2026-10-29T06:29:00Z"
-   },
-   {
-    "t": "Huawei Can’t Shrink Its Chips, So It’s Folding Them",
-    "url": "https://www.aei.org/commentary/huawei-cant-shrink-its-chips-so-its-folding-them/",
-    "src": "American Enterprise Institute",
-    "d": "Blocked from advanced lithography by US export controls, Huawei is stacking chip layers instead of shrinking transistors, a workaround that faces tests in heat, yield, and software. Huawei’s ...",
-    "time": "2026-08-26T05:59:00Z"
-   },
-   {
-    "t": "From Research To Production: Collaboration Is Key For Semiconductor Innovation",
-    "url": "https://semiengineering.com/from-research-to-production-collaboration-is-key-for-semiconductor-innovation/",
-    "src": "Semiconductor Engineering",
-    "d": "As semiconductor technologies become more complex, competitive advantage increasingly depends on access to realistic development environments, silicon learning, and high-quality data.",
-    "time": "2026-08-20T00:03:00Z"
    }
   ],
   "jobs": [
@@ -163,32 +163,39 @@
   ],
   "world": [
    {
-    "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "t": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "time": "2026-12-28T10:58:53Z"
+    "d": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+    "time": "2026-12-29T01:41:10Z"
    },
    {
-    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "t": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "time": "2026-12-28T08:29:23Z"
+    "d": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "time": "2026-12-29T00:02:30Z"
    },
    {
-    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "t": "Putin admits Russian cruise missile entered Finnish airspace",
+    "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-    "time": "2026-12-28T03:37:58Z"
+    "d": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+    "time": "2026-12-28T20:03:17Z"
    },
    {
-    "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-    "time": "2026-12-27T23:05:52Z"
+    "d": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+    "time": "2026-12-29T05:11:42Z"
+   },
+   {
+    "t": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+    "time": "2026-12-28T19:00:14Z"
    },
    {
     "t": "Serbia's student-led movement declares victory in presidential election",
@@ -210,16 +217,44 @@
     "src": "BBC News",
     "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "time": "2026-12-27T17:51:10Z"
-   },
-   {
-    "t": "Japan executes man who stabbed 19 people in a care home",
-    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-    "time": "2026-12-28T07:15:27Z"
    }
   ],
   "arxiv": [
+   {
+    "t": "Adhesion-Guided Coordination Growth and High-Resolution Patterning of Wafer-Scale Conductive Metal-Organic Framework Films",
+    "url": "https://arxiv.org/abs/2612.44480v1",
+    "src": "arXiv · Zhichao Pan et al.",
+    "time": "2026-12-28T08:31:54Z",
+    "d": "Conductive crystalline porous metal-organic frameworks (MOFs), with coupled electro-ionic transport, are promising materials for sensing and neuromorphic electronics."
+   },
+   {
+    "t": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities",
+    "url": "https://arxiv.org/abs/2612.44433v1",
+    "src": "arXiv · Jishnu Ghosh et al.",
+    "time": "2026-12-28T08:02:47Z",
+    "d": "Shear-driven ferroelastic phase transitions offer pathways to ultra-low-power, adaptive electronic functionalities, but require materials platforms that combine strong electromechanical coupling with polymorphism, CMOS…"
+   },
+   {
+    "t": "Experimentally Calibrated Agentic TCAD Simulation for Field-Plate Geometric Optimization in Vertical $β$-$\\mathrm{Ga}_{2}\\mathrm{O}_{3}$ Schottky Barrier Diodes",
+    "url": "https://arxiv.org/abs/2612.42509v1",
+    "src": "arXiv · Ke Zeng et al.",
+    "time": "2026-12-26T03:38:51Z",
+    "d": "Can autonomous AI agents replace expert-intensive workflows that rely on commercially licensed TCAD software to optimize semiconductor devices? To address this question, an AI agent was tasked with optimizing the…"
+   },
+   {
+    "t": "$β$-Ga$_2$O$_3$ Electronics for Radiation-Exposed Satellites",
+    "url": "https://arxiv.org/abs/2612.41859v1",
+    "src": "arXiv · Imteaz Rahaman et al.",
+    "time": "2026-12-25T07:04:08Z",
+    "d": "$β$-Ga$_2$O$_3$ is attracting interest in spacecraft electronics because its ultrawide bandgap, high projected critical field, melt-grown native substrates, and intrinsic solar-blind response promise compact…"
+   },
+   {
+    "t": "Eliminating the Nuclear Spin Bath in Si/SiGe Quantum Well Heterostructures",
+    "url": "https://arxiv.org/abs/2612.41634v1",
+    "src": "arXiv · Patrick Daoust et al.",
+    "time": "2026-12-25T01:16:50Z",
+    "d": "The hyperfine interaction with nuclear spins in the host heterostructure is a major source of decoherence for electron spin qubits in silicon (Si) quantum wells (QWs)."
+   },
    {
     "t": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
     "url": "https://arxiv.org/abs/2612.40218v1",
@@ -240,41 +275,6 @@
     "src": "arXiv · Jiayu Yang et al.",
     "time": "2026-12-23T04:49:25Z",
     "d": "Pure and indistinguishable single photons are essential for optical quantum communication, computing, and networking."
-   },
-   {
-    "t": "Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet",
-    "url": "https://arxiv.org/abs/2612.37412v1",
-    "src": "arXiv · Sudipto Das et al.",
-    "time": "2026-12-22T16:25:28Z",
-    "d": "Electron spin states confined in semiconductor quantum dots constitute a promising physical platform for the realization of a scalable, universal quantum computing architecture."
-   },
-   {
-    "t": "Development and Applications of a Cryogenic Noise Tunneling Microscope",
-    "url": "https://arxiv.org/abs/2612.36413v1",
-    "src": "arXiv · B. A. Polyak et al.",
-    "time": "2026-12-22T06:56:54Z",
-    "d": "A cryogenic noise tunneling microscope intended for local measurement of the shot noise of tunneling current with nanometer spatial resolution is presented."
-   },
-   {
-    "t": "Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing",
-    "url": "https://arxiv.org/abs/2612.36320v1",
-    "src": "arXiv · Shumeng Yan et al.",
-    "time": "2026-12-22T05:32:40Z",
-    "d": "We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching."
-   },
-   {
-    "t": "SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport simulation of complex three-dimensional systems",
-    "url": "https://arxiv.org/abs/2612.35181v1",
-    "src": "arXiv · Mincheol Shin",
-    "time": "2026-12-21T16:44:48Z",
-    "d": "In this work, we introduce the supercell mode-space (SuperMS) method as a novel approach for quantum transport simulations of nanoscale semiconductor devices using the non-equilibrium Green's function formalism."
-   },
-   {
-    "t": "Complementary photonic heat switches beyond the Foster bound",
-    "url": "https://arxiv.org/abs/2612.33485v1",
-    "src": "arXiv · F. Giazotto",
-    "time": "2026-12-20T17:01:04Z",
-    "d": "Photonic heat switches regulate the radiative energy exchanged between two electronic reservoirs through a superconducting circuit, and represent key building blocks for heat management in cryogenic quantum…"
    }
   ],
   "podcasts": [
@@ -4572,20 +4572,20 @@
    {
     "t": "Infrastructure Operations Engineer / SRE",
     "org": "Tenstorrent",
-    "loc": "Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland",
-    "posted": "2026-12-04",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007"
-   },
-   {
-    "t": "Infrastructure Operations Engineer / SRE",
-    "org": "Tenstorrent",
     "loc": "Belgrade, Serbia",
     "posted": "2026-12-04",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291240007"
+   },
+   {
+    "t": "Infrastructure Operations Engineer / SRE",
+    "org": "Tenstorrent",
+    "loc": "Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland",
+    "posted": "2026-12-04",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007"
    },
    {
     "t": "Lab Technician, AI Systems ",
@@ -4597,6 +4597,15 @@
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5293977007"
    },
    {
+    "t": "Lead Applied AI Engineer, Operations",
+    "org": "Tenstorrent",
+    "loc": "Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
+    "posted": "2026-12-28",
+    "region": "US",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5319016007"
+   },
+   {
     "t": "Low-Level Software Engineer, LLK",
     "org": "Tenstorrent",
     "loc": "Toronto, Ontario, Canada",
@@ -4604,15 +4613,6 @@
     "region": "Other",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5260226007"
-   },
-   {
-    "t": "Machine Learning Engineer, AI Models",
-    "org": "Tenstorrent",
-    "loc": "Cyprus",
-    "posted": "2026-12-04",
-    "region": "Other",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4832276007"
    },
    {
     "t": "Midcore Design Verification Engineer ",
@@ -4663,19 +4663,19 @@
     "t": "Physical Design Engineer - STA",
     "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-    "posted": "2026-12-04",
+    "posted": "2026-12-11",
     "region": "US",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307365007"
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4780846007"
    },
    {
     "t": "Physical Design Engineer - STA",
     "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-    "posted": "2026-12-11",
+    "posted": "2026-12-04",
     "region": "US",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4780846007"
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307365007"
    },
    {
     "t": "Physical Design Engineer, STA",
@@ -7842,9 +7842,9 @@
   {
    "sym": "^NSEI",
    "label": "NIFTY",
-   "price": 25390.65,
-   "pct": -0.53,
-   "month": -2.9,
+   "price": 25212.65,
+   "pct": -0.7,
+   "month": -3.6,
    "spark": [
     26150.55,
     25893.25,
@@ -7864,7 +7864,9 @@
     25562.55,
     25465.2,
     25526.0,
-    25280.4
+    25280.4,
+    25390.65,
+    25212.65
    ],
    "cur": "INR"
   },
