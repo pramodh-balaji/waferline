@@ -1,20 +1,34 @@
 {
- "updated": "2026-12-30T23:42:58Z",
+ "updated": "2026-12-31T06:24:15Z",
  "sections": {
   "semi": [
+   {
+    "t": "India chip packaging plants may reserve 2027 slots for anchor partners, report says",
+    "url": "https://www.msn.com/en-us/money/general/india-chip-packaging-plants-may-reserve-2027-slots-for-anchor-partners-report-says/ar-AA2kE5Vw",
+    "src": "Tech Times on MSN",
+    "d": "India chip packaging plants may commit much of their initial 2027 capacity to strategic partners, a DIGITIMES report summarized on Dec 30 says.",
+    "time": "2026-12-30T19:51:53Z"
+   },
+   {
+    "t": "Top semiconductor design trends to watch in 2027",
+    "url": "https://www.dqindia.com/semiconductors/top-semiconductor-design-trends-to-watch-in-2027-12965439",
+    "src": "DATAQUEST",
+    "d": "Developments are placing new demands on chip architecture, processing capability, security, and energy efficiency. Rising design complexity leading to rethink ...",
+    "time": "2026-12-30T19:00:00Z"
+   },
+   {
+    "t": "Chipmaker will expand plants near Portland, buy vacant factory in Eugene",
+    "url": "https://www.msn.com/en-us/money/general/chipmaker-will-expand-plants-near-portland-buy-vacant-factory-in-eugene/ar-AA2kDnzF",
+    "src": "OregonLive.com on MSN",
+    "d": "The Eugene plant has been closed for 18 years. Its possible reopening represents a tantalizing economic opportunity.",
+    "time": "2026-12-30T15:49:34Z"
+   },
    {
     "t": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-down-18-2026-190741246.html",
     "src": "Yahoo Finance",
     "d": "Key TakeawaysNavitas Semiconductor is down 18% in 2026 while Arm is up 56%, and both trade far below their June highs.",
     "time": "2026-12-30T11:07:00Z"
-   },
-   {
-    "t": "‘Almost All Chips Are Made in China (Taiwan!),’ Says Donald Trump. TSMC Is Up 14% This Year as He Lets a China Chip Bill Move Forward",
-    "url": "https://247wallst.com/investing/2026/12/30/almost-all-chips-are-made-in-china-taiwan-says-donald-trump-tsmc-is-up-14-this-year-as-he-lets-a-china-chip-bill-move-forward/",
-    "src": "24/7 Wall St.",
-    "d": "Remember, almost all Chips are made in China (Taiwan!), but I’m the one solving that problem because the Biggest Chipmakers are now building massive Factories and Chipmaking Plants in the United ...",
-    "time": "2026-12-30T09:55:00Z"
    },
    {
     "t": "OpenAI hardware chief says company could build its own chip factory",
@@ -32,8 +46,8 @@
    },
    {
     "t": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
-    "url": "https://finance.yahoo.com/technology/articles/tsmc-could-spend-85-billion-132232516.html",
-    "src": "Yahoo Finance",
+    "url": "https://www.aol.com/articles/tsmc-could-spend-85-billion-132232000.html",
+    "src": "AOL",
     "d": "TSMC's own CEO joked that his toolmakers failed to deliver enough equipment, and a report now hints at a spending surge to fix it. So why are Lam, Applied and KLA bleeding while their customer's ...",
     "time": "2026-12-30T05:22:00Z"
    },
@@ -57,50 +71,22 @@
     "src": "Seeking Alpha",
     "d": "The bear case on TSMC: a weakening Silicon Shield and blockade risk contrast with its 74% foundry share and sub-17x forward P/E.",
     "time": "2026-12-30T04:17:00Z"
-   },
-   {
-    "t": "Chipmaker SK Hynix plans to buy lithography scanners from ASML — Channel NewsAsia",
-    "url": "https://ua.news/en/dovkolo-svitu/virobnik-chipiv-sk-hynix-planuie-pridbati-u-kompaniyi-asml-skaneri-dlia-litografiyi-channel-newsasia",
-    "src": "UA.NEWS",
-    "d": "SK Hynix plans to purchase DUV scanners from ASML over two years for equipment valued at €6.53 billion, Channel NewsAsia reported, citing Reuters.",
-    "time": "2026-12-30T02:27:00Z"
-   },
-   {
-    "t": "SK Hynix to spend $7B on ASML equipment to boost AI chip output",
-    "url": "https://seekingalpha.com/news/4687418-sk-hynix-to-spend-7b-on-asml-equipment-to-boost-ai-chip-output",
-    "src": "Seeking Alpha",
-    "d": "SK Hynix plans to spend about $7B on ASML deep ultraviolet equipment over two years, which could help expand AI chip production in 2027.",
-    "time": "2026-12-30T01:45:00Z"
    }
   ],
   "labs": [
    {
-    "t": "Beyond lab: Chinese research institutes push tech breakthroughs toward mass production",
-    "url": "https://www.globaltimes.cn/page/202612/1377084.shtml?id=12?id=12",
-    "src": "Global Times",
+    "t": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
+    "url": "https://www.msn.com/en-us/technology/tech-companies/exclusive-china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show/ar-AA2kEctZ",
+    "src": "Reuters on MSN",
+    "d": "By Eduardo Baptista BEIJING, Dec 31 (Reuters) - Chinese chipmakers are relying heavily on foreign machinery and technical expertise, corporate records show, exposing a vulnerability in Beijing's ...",
+    "time": "2026-12-30T18:14:46Z"
+   },
+   {
+    "t": "Beyond Lab: Chinese Research Institutes Push Tech Breakthroughs toward Mass Production",
+    "url": "https://english.cas.cn/newsroom/cas-in-media/202612/t20261229_1254803.shtml",
+    "src": "english.cas",
     "d": "A growing number of Chinese research institutes are taking their breakthroughs beyond the laboratory. In fields from semiconductors to biomanufacturing, they are partnering with enterprises to tackle…",
-    "time": "2026-12-28T23:19:00Z"
-   },
-   {
-    "t": "The US chip bill’s real danger for China? A little-known maintenance ban",
-    "url": "https://www.msn.com/en-xl/news/other/the-us-chip-bill-s-real-danger-for-china-a-little-known-maintenance-ban/ar-AA2ktbLv",
-    "src": "South China Morning Post on MSN",
-    "d": "The US' ban on China buying chipmaking machines has made headlines, but a lesser-known maintenance clause could have a bigger short-term impact While Washington's latest chip legislation has drawn ...",
-    "time": "2026-12-28T05:30:06Z"
-   },
-   {
-    "t": "Hybrid neural operator accelerates lithography modeling for compact advanced semiconductor chips",
-    "url": "https://www.aip.org/scilights/hybrid-neural-operator-accelerates-lithography-modeling-for-compact-advanced-semiconductor-chips",
-    "src": "American Institute of Physics",
-    "d": "Novel computational techniques speed up diffraction simulations needed to design and optimize masks for printing circuits.",
-    "time": "2026-12-23T21:00:00Z"
-   },
-   {
-    "t": "Great Sky Partners with imec to Develop Next-Generation Superconducting AI Chips",
-    "url": "https://www.streetinsider.com/Business+Wire/Great+Sky+Partners+with+imec+to+Develop+Next-Generation+Superconducting+AI+Chips/27416630.html",
-    "src": "streetinsider",
-    "d": "BOULDER, Colo.--(BUSINESS WIRE)-- Great Sky, a deep-tech AI hardware startup building computing systems inspired by the architecture of the brain, today announced a partnership with imec, a global ...",
-    "time": "2026-12-01T02:00:00Z"
+    "time": "2026-12-28T15:59:00Z"
    },
    {
     "t": "Lam Research and imec prove dry resist ready for high-NA EUV ruthenium interconnects",
@@ -110,11 +96,25 @@
     "time": "2026-10-29T06:29:00Z"
    },
    {
-    "t": "Extreme Ultraviolet (EUV) Lithography Market - Global Forecast 2026-2032 | AI Chip Demand and High-NA EUV Adoption Propel 15.91% CAGR, Reaching USD 38.02 Billion by 2032",
-    "url": "https://finance.yahoo.com/technology/articles/extreme-ultraviolet-euv-lithography-market-143500390.html",
+    "t": "From Research To Production: Collaboration Is Key For Semiconductor Innovation",
+    "url": "https://semiengineering.com/from-research-to-production-collaboration-is-key-for-semiconductor-innovation/",
+    "src": "Semiconductor Engineering",
+    "d": "As semiconductor technologies become more complex, competitive advantage increasingly depends on access to realistic development environments, silicon learning, and high-quality data.",
+    "time": "2026-08-20T00:03:00Z"
+   },
+   {
+    "t": "Semiconductor Research Corporation Launches SPARC, Accelerating Industry-Driven University Research for the Next Generation of Semiconductor Innovation",
+    "url": "https://finance.yahoo.com/technology/articles/semiconductor-research-corporation-launches-sparc-100000953.html",
     "src": "Yahoo Finance",
-    "d": "Dublin, Oct. 27, 2026 (GLOBE NEWSWIRE)-- \"Extreme Ultraviolet Lithography Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering.",
-    "time": "2026-10-27T07:34:00Z"
+    "d": "New project-based research program launches; first public solicitation attracts nearly 500 concept papers from 121 universities.",
+    "time": "2026-08-18T03:00:00Z"
+   },
+   {
+    "t": "IBM Just Shattered Moore's Law With Sub-1 Nanometer Chips",
+    "url": "https://hothardware.com/news/ibm-7a-nanostack-research-breakthrough",
+    "src": "hothardware.com",
+    "d": "IBM today announced what it calls the world's first sub-1 nanometer chip technology, unveiling a new 0.7nm (7 angstrom) semiconductor process built around an entirely new transistor architecture ...",
+    "time": "2026-06-25T10:55:00Z"
    }
   ],
   "jobs": [
@@ -147,21 +147,28 @@
     "time": "2026-12-25T23:21:34Z"
    },
    {
-    "t": "TSMC Plans $22.6 Billion 2nm Fab in Texas, Its Third US Site",
-    "url": "https://shiftdelete.net/en/tsmc-2nm-fab-texas-brazos-county-22-6-billion",
-    "src": "ShiftDelete.Net",
-    "d": "TSMC will build a 2nm chip fab in Brazos County, Texas, with capital spending of about $22.6 billion. The plant becomes its third US manufacturing site.",
-    "time": "2026-12-17T08:55:00Z"
+    "t": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
+    "url": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/",
+    "src": "24/7 Wall St.",
+    "d": "Tesla needs Samsung to build its next-generation AI chips, yet it is quietly courting the very engineers who make that possible.",
+    "time": "2026-12-13T14:10:00Z"
    },
    {
-    "t": "New chip fab with 1,000 jobs coming; can Malta handle it?",
-    "url": "https://cbs6albany.com/news/local/new-chip-fab-with-1000-jobs-coming-can-malta-handle-it",
-    "src": "CBS 6",
-    "d": "MALTA, N.Y. (WRGB) — There’s already one plant, or “fab,” making computer chips in Malta. Now a second, and possibly a third fab is on the way. Is the Capital Region ready for the 1,000 additional ...",
-    "time": "2026-10-20T14:18:00Z"
+    "t": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
+    "url": "https://www.designnews.com/semiconductors-chips/shrinking-the-growing-technical-workforce-gap-key-to-semi-action",
+    "src": "Design News",
+    "d": "We seem to be in an era of shortages in the US, from critical materials and electrical power to advanced manufacturing capacity and skilled labor.",
+    "time": "2026-12-02T16:00:00Z"
    }
   ],
   "world": [
+   {
+    "t": "Trump signs legislation to ban Chinese cars from US market",
+    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "time": "2026-12-31T05:26:06Z"
+   },
    {
     "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -170,11 +177,11 @@
     "time": "2026-12-30T21:03:27Z"
    },
    {
-    "t": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-    "time": "2026-12-30T16:12:12Z"
+    "d": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "time": "2026-12-31T01:52:39Z"
    },
    {
     "t": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -182,6 +189,13 @@
     "src": "BBC News",
     "d": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
     "time": "2026-12-30T18:49:24Z"
+   },
+   {
+    "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "time": "2026-12-31T04:03:45Z"
    },
    {
     "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -202,21 +216,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
     "d": "The latest attacks have drawn condemnation from countries around the world.",
-    "time": "2026-12-30T15:35:16Z"
-   },
-   {
-    "t": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-    "time": "2026-12-30T19:17:46Z"
-   },
-   {
-    "t": "California reels from another winter storm as New Year's parade faces uncertainty",
-    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-    "time": "2026-12-30T18:09:22Z"
+    "time": "2026-12-31T01:16:09Z"
    }
   ],
   "arxiv": [
@@ -569,6 +569,14 @@
   ],
   "audio": [
    {
+    "t": "AI in 2027: ModelTalk with Jasmine and Nathan",
+    "src": "ChinaTalk",
+    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL3429729886.mp3",
+    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL3429729886.mp3",
+    "dur": "3014",
+    "time": "2026-12-31T05:00:00Z"
+   },
+   {
     "t": "Tibet, 1976-Present",
     "src": "ChinaTalk",
     "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL8235928308.mp3",
@@ -591,14 +599,6 @@
     "url": "https://semiwiki.com/podcast/podcast-ep385-how-lightelligence-is-revolutionizing-computing-with-dr-yichen-shen/",
     "dur": "18:34",
     "time": "2026-12-25T18:00:30Z"
-   },
-   {
-    "t": "WarTalk: Russia's Stalled War and the Year Ahead with Michael Kofman",
-    "src": "ChinaTalk",
-    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL2998838657.mp3",
-    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL2998838657.mp3",
-    "dur": "5374",
-    "time": "2026-12-22T16:35:00Z"
    },
    {
     "t": "Micron Earnings, and GPU Gluts?",
@@ -6094,15 +6094,6 @@
     "t": "Analog Engineering Intern - Summer 2027",
     "org": "Lightmatter",
     "loc": "Mountain View, CA",
-    "posted": "2026-11-19",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008"
-   },
-   {
-    "t": "Analog Engineering Intern - Summer 2027",
-    "org": "Lightmatter",
-    "loc": "Mountain View, CA",
     "posted": "2026-12-28",
     "region": "US",
     "india": false,
@@ -6116,6 +6107,15 @@
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008"
+   },
+   {
+    "t": "Analog Engineering Intern - Summer 2027",
+    "org": "Lightmatter",
+    "loc": "Mountain View, CA",
+    "posted": "2026-11-19",
+    "region": "US",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008"
    },
    {
     "t": "Analog IC Design Engineer, High-Speed",
@@ -6139,7 +6139,7 @@
     "t": "Design Verification, Intern Summer 2027",
     "org": "Lightmatter",
     "loc": "Boston, MA",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008"
@@ -6148,7 +6148,7 @@
     "t": "Design Verification, Intern Summer 2027",
     "org": "Lightmatter",
     "loc": "Mountain View, CA",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008"
@@ -6274,7 +6274,7 @@
     "t": "Photonics Systems Circuit Design Engineer   ",
     "org": "Lightmatter",
     "loc": "Boston, MA; Mountain View, CA",
-    "posted": "2026-12-28",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5010709008?gh_jid=5010709008"
@@ -6346,7 +6346,7 @@
     "t": " Sr/Staff Digital Design Engineer ",
     "org": "Lightmatter",
     "loc": "Boston, MA",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5474727008?gh_jid=5474727008"
@@ -6355,7 +6355,7 @@
     "t": " Sr/Staff Digital Design Engineer ",
     "org": "Lightmatter",
     "loc": "Mountain View, CA",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5472071008?gh_jid=5472071008"
@@ -6364,7 +6364,7 @@
     "t": "Sr/Staff Digital Design Engineer ",
     "org": "Lightmatter",
     "loc": "Toronto, ON",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "Other",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5474736008?gh_jid=5474736008"
@@ -6373,7 +6373,7 @@
     "t": "Sr. Staff Photonics Systems Engineer   ",
     "org": "Lightmatter",
     "loc": "Toronto, ON",
-    "posted": "2026-12-28",
+    "posted": "2026-12-30",
     "region": "Other",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5204151008?gh_jid=5204151008"
@@ -6382,7 +6382,7 @@
     "t": " Sr. Staff Physical Design Engineer",
     "org": "Lightmatter",
     "loc": "Boston, MA",
-    "posted": "2026-12-28",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5370436008?gh_jid=5370436008"
@@ -6391,7 +6391,7 @@
     "t": "Sr. Staff Physical Design Engineer",
     "org": "Lightmatter",
     "loc": "Toronto, ON",
-    "posted": "2026-12-28",
+    "posted": "2026-12-30",
     "region": "Other",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5370437008?gh_jid=5370437008"
@@ -6400,7 +6400,7 @@
     "t": "Sr. Staff Physical Design Engineer",
     "org": "Lightmatter",
     "loc": "Mountain View, CA",
-    "posted": "2026-12-28",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5057578008?gh_jid=5057578008"
@@ -6408,11 +6408,11 @@
    {
     "t": "Sr. Staff Physical Design Timing Engineer (STA)",
     "org": "Lightmatter",
-    "loc": "Toronto, ON",
+    "loc": "Mountain View, CA",
     "posted": "2026-08-25",
-    "region": "Other",
+    "region": "US",
     "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971293008?gh_jid=4971293008"
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971294008?gh_jid=4971294008"
    },
    {
     "t": "Sr. Staff Physical Design Timing Engineer (STA)",
@@ -6426,11 +6426,11 @@
    {
     "t": "Sr. Staff Physical Design Timing Engineer (STA)",
     "org": "Lightmatter",
-    "loc": "Mountain View, CA",
+    "loc": "Toronto, ON",
     "posted": "2026-08-25",
-    "region": "US",
+    "region": "Other",
     "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971294008?gh_jid=4971294008"
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971293008?gh_jid=4971293008"
    },
    {
     "t": "Sr. Staff Thermo-Mechanical Engineer",
@@ -6481,7 +6481,7 @@
     "t": "Staff/Sr. Staff Design Verification Engineer",
     "org": "Lightmatter",
     "loc": "Toronto, ON",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "Other",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5485386008?gh_jid=5485386008"
@@ -6490,7 +6490,7 @@
     "t": "Staff/Sr. Staff Design Verification Engineer",
     "org": "Lightmatter",
     "loc": "Boston, MA",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5485389008?gh_jid=5485389008"
@@ -6499,7 +6499,7 @@
     "t": "Staff/Sr. Staff Design Verification Engineer",
     "org": "Lightmatter",
     "loc": "Mountain View, CA",
-    "posted": "2026-12-29",
+    "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5485388008?gh_jid=5485388008"
@@ -6525,20 +6525,20 @@
    {
     "t": "Staff/ Sr. Staff Product Engineer",
     "org": "Lightmatter",
-    "loc": "Mountain View, CA",
-    "posted": "2026-11-23",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5490101008?gh_jid=5490101008"
-   },
-   {
-    "t": "Staff/ Sr. Staff Product Engineer",
-    "org": "Lightmatter",
     "loc": "Boston, MA",
     "posted": "2026-11-23",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5492833008?gh_jid=5492833008"
+   },
+   {
+    "t": "Staff/ Sr. Staff Product Engineer",
+    "org": "Lightmatter",
+    "loc": "Mountain View, CA",
+    "posted": "2026-11-23",
+    "region": "US",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5490101008?gh_jid=5490101008"
    },
    {
     "t": "System Mechanical Design Engineer",
@@ -7630,15 +7630,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135419379"
    },
    {
-    "t": "Product Engineer",
-    "org": "Bosch Semiconductors",
-    "loc": "Batu Kawan, MY",
-    "posted": "2026-06-16",
-    "region": "Other",
-    "india": false,
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132324839"
-   },
-   {
     "t": "Senior Data Specialist",
     "org": "Bosch Semiconductors",
     "loc": "Batu Kawan, MY",
@@ -7701,8 +7692,8 @@
    },
    {
     "t": "Thin NbP wires outperform copper in computer chips",
-    "score": 133,
-    "src": "Hacker News · 133 points",
+    "score": 134,
+    "src": "Hacker News · 134 points",
     "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
     "time": "2026-12-26T00:39:14Z"
    },
@@ -7866,8 +7857,8 @@
   {
    "sym": "^NSEI",
    "label": "NIFTY",
-   "price": 25078.65,
-   "pct": -1.23,
+   "price": 25087.65,
+   "pct": 0.04,
    "month": -4.1,
    "spark": [
     26150.55,
@@ -7890,7 +7881,9 @@
     25526.0,
     25280.4,
     25390.65,
-    25274.85
+    25274.85,
+    25078.65,
+    25087.65
    ],
    "cur": "INR"
   },
