@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-31T19:51:59Z",
+ "updated": "2027-01-01T06:56:53Z",
  "sections": {
   "semi": [
+   {
+    "t": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+    "url": "https://www.msn.com/en-us/news/other/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/ar-AA2kIhko",
+    "src": "The Motley Fool on MSN",
+    "d": "A look at how chip stocks fared after similarly awful quarters makes a good case for keeping a position in the fund small.",
+    "time": "2026-12-31T18:37:01Z"
+   },
+   {
+    "t": "Chipmaker will expand plants near Portland, buy vacant factory in Eugene",
+    "url": "https://www.msn.com/en-us/news/other/chipmaker-will-expand-plants-near-portland-buy-vacant-factory-in-eugene/ar-AA2kDnzF",
+    "src": "OregonLive.com on MSN",
+    "d": "The Eugene plant has been closed for 18 years. Its possible reopening represents a tantalizing economic opportunity.",
+    "time": "2026-12-31T15:56:21Z"
+   },
+   {
+    "t": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+    "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+    "src": "EE Times",
+    "d": "What follows are our picks of notable semiconductor and electronics acquisitions announced or completed in 2026.",
+    "time": "2026-12-31T12:00:00Z"
+   },
+   {
+    "t": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-just-agreed-buy-194144889.html",
+    "src": "Yahoo Finance",
+    "d": "SK hynix agreed to buy €6.53 billion, or about $6.94 billion, of ASML lithography scanners, with deliveries running through Dec. 31, 2028, to boost AI memory output.",
+    "time": "2026-12-31T11:41:00Z"
+   },
    {
     "t": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the Memory Slowdown",
     "url": "https://finance.yahoo.com/technology/articles/2027-semiconductor-equipment-forecast-59-180822727.html",
@@ -17,13 +45,6 @@
     "time": "2026-12-31T09:11:00Z"
    },
    {
-    "t": "India's semiconductor and AI growth shifts towards execution in 2027",
-    "url": "https://www.msn.com/en-in/news/other/indias-semiconductor-and-ai-growth-shifts-towards-execution-in-2027/ar-AA2kGttq",
-    "src": "Asianet Newsable on MSN",
-    "d": "India’s semiconductor and AI sectors have transitioned from policy planning to operational reality. With major investments and infrastructure growth underway, the focus in 2027 will shift to…",
-    "time": "2026-12-31T07:00:08Z"
-   },
-   {
     "t": "Applied Materials vs. ASML: Which Chip Hardware Stock Is a Better Buy for 2027?",
     "url": "https://www.fool.com/coverage/better-buy/2026/12/31/applied-materials-vs-asml-which-chip-hardware-stock-is-a-better-buy-for-2027/",
     "src": "The Motley Fool",
@@ -31,11 +52,11 @@
     "time": "2026-12-31T05:28:00Z"
    },
    {
-    "t": "ON Semiconductor’s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
-    "url": "https://247wallst.com/investing/2026/12/31/on-semiconductors-25-downturn-over-6-months-why-one-analyst-is-predicting-85-returns-in-the-next-12-months/",
-    "src": "24/7 Wall St.",
-    "d": "A botched Investor Day and a shaky auto outlook knocked nearly a third off onsemi's stock, yet AI data center demand keeps one analyst far above the crowd.",
-    "time": "2026-12-31T04:18:00Z"
+    "t": "ON Semiconductor’s 25% downturn over 6 months: Why one analyst is predicting 85% returns in the next 12 months",
+    "url": "https://www.msn.com/en-us/news/other/on-semiconductor-s-25-downturn-over-6-months-why-one-analyst-is-predicting-85-returns-in-the-next-12-months/ar-AA2kG69r",
+    "src": "24/7 Wall St. on MSN",
+    "d": "Quick ReadON Semiconductor trades at $67 against a $93 average target, implying 40% upside, as AI data center revenue surged 175% year over year.NXP and Microchip rose over the past month while ON ...",
+    "time": "2026-12-31T04:17:19Z"
    },
    {
     "t": "US team boosts semiconductor light emission by nearly 20% using soft doping",
@@ -45,35 +66,28 @@
     "time": "2026-12-31T02:56:14Z"
    },
    {
-    "t": "SK Hynix orders older-tech ASML chip scanners worth 94% of its record cutting-edge buy",
-    "url": "https://www.msn.com/en-us/technology/hardware-and-devices/sk-hynix-orders-older-tech-asml-chip-scanners-worth-94-of-its-record-cutting-edge-buy/ar-AA2kFuTz",
-    "src": "Tech Times on MSN",
-    "d": "SK Hynix ASML scanner order worth 6.53 billion euros, about $6.9 billion, covers older deep ultraviolet (DUV) lithography machines and nearly matches the company's record March purchase of newer…",
-    "time": "2026-12-30T23:50:35Z"
-   },
-   {
-    "t": "[News] SK hynix Reportedly Orders €6.53B in DUV Tools Through 2028, Pushing 2026 ASML Orders Past €13B",
-    "url": "https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/",
-    "src": "TrendForce",
-    "d": "SK hynix is securing lithography equipment ahead of its planned memory production expansion. According to ChosunBiz, the company disclosed on ...",
-    "time": "2026-12-30T16:00:00Z"
-   },
-   {
-    "t": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
-    "url": "https://www.msn.com/en-us/news/other/sk-hynix-s-7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/ar-AA2kD00m",
-    "src": "The Motley Fool on MSN",
-    "d": "The bigger question is which of these companies will turn this spending into sustained earnings growth.",
-    "time": "2026-12-30T12:39:34Z"
-   },
-   {
-    "t": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-down-18-2026-190741246.html",
-    "src": "Yahoo Finance",
-    "d": "Key TakeawaysNavitas Semiconductor is down 18% in 2026 while Arm is up 56%, and both trade far below their June highs.",
-    "time": "2026-12-30T11:07:00Z"
+    "t": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+    "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+    "src": "SiliconANGLE",
+    "d": "The latest purchase of ASML machinery will enable SK hynix to produce about 200,000 silicon wafers per month, the company said.",
+    "time": "2026-12-30T18:45:00Z"
    }
   ],
   "labs": [
+   {
+    "t": "China's chip industry remains reliant on foreign equipment as US curbs loom",
+    "url": "https://www.business-standard.com/world-news/china-s-chip-industry-remains-reliant-on-foreign-equipment-as-us-curbs-loom-127010100163_1.html",
+    "src": "Business Standard",
+    "d": "Restrictions ​on technical support could reduce the number of usable chips produced by Chinese factories, disrupt their operations and delay expansion plans ...",
+    "time": "2026-12-31T20:23:00Z"
+   },
+   {
+    "t": "Samsung, imec and ASML Print Curved Chip Wiring: What It Could Change and What Is Unproven",
+    "url": "https://aroundprague.cz/en/news/science/samsung-imec-and-asml-print-curved-chip-wiring-what-it-could-change-and-what-is",
+    "src": "Around Prague",
+    "d": "Samsung, imec and ASML printed bending chip wires in a single High-NA EUV exposure. An early design study points to an approximately 2.5% speed gain.",
+    "time": "2026-12-31T12:37:00Z"
+   },
    {
     "t": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
@@ -96,25 +110,11 @@
     "time": "2026-12-28T15:59:00Z"
    },
    {
-    "t": "Hybrid neural operator accelerates lithography modeling for compact advanced semiconductor chips",
-    "url": "https://www.aip.org/scilights/hybrid-neural-operator-accelerates-lithography-modeling-for-compact-advanced-semiconductor-chips",
-    "src": "American Institute of Physics",
-    "d": "Novel computational techniques speed up diffraction simulations needed to design and optimize masks for printing circuits.",
-    "time": "2026-12-23T21:00:00Z"
-   },
-   {
-    "t": "How High-NA EUV Could Simplify Chip Wiring",
-    "url": "https://www.securities.io/high-na-euv-chip-wiring/",
-    "src": "Securities.io",
-    "d": "The Next Step for Lithography Manufacturing computer chips and other semiconductor components relies on a process called lithography, literally meaning “writing on stone.” Light is projected onto a…",
-    "time": "2026-12-23T05:37:00Z"
-   },
-   {
-    "t": "Lam Research and imec prove dry resist ready for high-NA EUV ruthenium interconnects",
-    "url": "https://www.msn.com/en-us/technology/hardware-and-devices/lam-research-and-imec-prove-dry-resist-ready-for-high-na-euv-ruthenium-interconnects/ar-AA2gkzn4",
-    "src": "MSN",
-    "d": "Copper has wired semiconductor chips since the late 1990s, but its reign over the narrowest metal lines in advanced logic is ending — and a demonstration published this week by Lam Research and ...",
-    "time": "2026-10-29T06:29:00Z"
+    "t": "The US chip bill’s real danger for China? A little-known maintenance ban",
+    "url": "https://www.msn.com/en-xl/news/other/the-us-chip-bill-s-real-danger-for-china-a-little-known-maintenance-ban/ar-AA2ktbLv",
+    "src": "South China Morning Post on MSN",
+    "d": "The US' ban on China buying chipmaking machines has made headlines, but a lesser-known maintenance clause could have a bigger short-term impact While Washington's latest chip legislation has drawn ...",
+    "time": "2026-12-28T05:30:06Z"
    }
   ],
   "jobs": [
@@ -123,7 +123,7 @@
     "url": "https://cryptobriefing.com/samsung-hires-engineers-texas-2nm-fab/",
     "src": "Crypto Briefing",
     "d": "Samsung Austin Semiconductor is hiring engineers to ramp 2nm chip production at its Taylor, Texas fab ahead of 2027 mass production.",
-    "time": "2026-12-28T16:29:00Z"
+    "time": "2026-12-29T16:29:00Z"
    },
    {
     "t": "Semiconductor companies ramp up IIT, NIT hiring as India’s chip industry expands",
@@ -147,11 +147,11 @@
     "time": "2026-12-25T23:21:34Z"
    },
    {
-    "t": "TSMC Plans $22.6 Billion 2nm Fab in Texas, Its Third US Site",
-    "url": "https://shiftdelete.net/en/tsmc-2nm-fab-texas-brazos-county-22-6-billion",
-    "src": "ShiftDelete.Net",
-    "d": "TSMC will build a 2nm chip fab in Brazos County, Texas, with capital spending of about $22.6 billion. The plant becomes its third US manufacturing site.",
-    "time": "2026-12-17T08:55:00Z"
+    "t": "New chip fab with 1,000 jobs coming; can Malta handle it?",
+    "url": "https://cbs6albany.com/news/local/new-chip-fab-with-1000-jobs-coming-can-malta-handle-it",
+    "src": "CBS 6",
+    "d": "MALTA, N.Y. (WRGB) — There’s already one plant, or “fab,” making computer chips in Malta. Now a second, and possibly a third fab is on the way. Is the Capital Region ready for the 1,000 additional ...",
+    "time": "2026-10-20T14:18:00Z"
    },
    {
     "t": "Tesla is hiring for Elon Musk's Terafab chip moonshot. Here's how much it's paying.",
@@ -163,11 +163,53 @@
   ],
   "world": [
    {
-    "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "t": "At least 60 dead after avalanche buries Kashmir village",
+    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
     "src": "BBC News",
-    "d": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "time": "2026-12-31T17:53:40Z"
+    "d": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    "time": "2027-01-01T01:43:18Z"
+   },
+   {
+    "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "time": "2027-01-01T04:10:27Z"
+   },
+   {
+    "t": "'The toughest year for Cubans' - BBC reports from Havana",
+    "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "time": "2026-12-31T21:09:02Z"
+   },
+   {
+    "t": "Trump says US working to get stranded Americans out of Cuba",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "time": "2026-12-31T21:46:27Z"
+   },
+   {
+    "t": "Tornado hits LA as powerful storm upends California New Year celebrations",
+    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+    "time": "2027-01-01T02:52:11Z"
+   },
+   {
+    "t": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+    "time": "2027-01-01T01:08:55Z"
+   },
+   {
+    "t": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC News",
+    "d": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "time": "2026-12-31T20:15:31Z"
    },
    {
     "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -175,51 +217,30 @@
     "src": "BBC News",
     "d": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
     "time": "2026-12-31T12:33:17Z"
-   },
-   {
-    "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-    "time": "2026-12-31T14:55:56Z"
-   },
-   {
-    "t": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "time": "2026-12-31T08:35:33Z"
-   },
-   {
-    "t": "Trump signs legislation to ban Chinese cars from US market",
-    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "time": "2026-12-31T07:20:23Z"
-   },
-   {
-    "t": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-    "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-    "time": "2026-12-31T17:09:13Z"
-   },
-   {
-    "t": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-    "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-    "time": "2026-12-31T11:08:35Z"
-   },
-   {
-    "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "src": "BBC News",
-    "d": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "time": "2026-12-31T10:52:37Z"
    }
   ],
   "arxiv": [
+   {
+    "t": "TopoPix: Exhaustive Topology Enumeration of One-Capacitor AMOLED Pixel Circuits With a Diode-Connected Driving TFT",
+    "url": "https://arxiv.org/abs/2612.50726v1",
+    "src": "arXiv · Jaegang Jo",
+    "time": "2026-12-31T15:42:05Z",
+    "d": "Pixel circuits for active-matrix organic light-emitting diode displays are usually designed by modifying a known circuit, and it is unclear how many alternatives exist."
+   },
+   {
+    "t": "Harmonic control of anharmonic thermal transport in cubic boron arsenide",
+    "url": "https://arxiv.org/abs/2612.49935v1",
+    "src": "arXiv · Shouhang Li et al.",
+    "time": "2026-12-31T07:04:28Z",
+    "d": "Heat removal constrains the sustained performance of advanced logic chips and high-power transistors. Cubic boron arsenide (c-BAs) has ultrahigh lattice thermal conductivity, with spatially resolved measurements…"
+   },
+   {
+    "t": "Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication",
+    "url": "https://arxiv.org/abs/2612.49887v1",
+    "src": "arXiv · Shubham Meena et al.",
+    "time": "2026-12-31T06:26:41Z",
+    "d": "Direct laser writing (DLW) typically relies on bulky refractive optics and complex laser architectures for sub-wavelength patterning, limiting the miniaturization and portability of high-resolution nanofabrication…"
+   },
    {
     "t": "Explainable and Reproducible Heat Transfer Models for Stacked Memory with Decentralized Topology",
     "url": "https://arxiv.org/abs/2612.46333v1",
@@ -254,27 +275,6 @@
     "src": "arXiv · Ke Zeng et al.",
     "time": "2026-12-26T03:38:51Z",
     "d": "Can autonomous AI agents replace expert-intensive workflows that rely on commercially licensed TCAD software to optimize semiconductor devices? To address this question, an AI agent was tasked with optimizing the…"
-   },
-   {
-    "t": "$β$-Ga$_2$O$_3$ Electronics for Radiation-Exposed Satellites",
-    "url": "https://arxiv.org/abs/2612.41859v1",
-    "src": "arXiv · Imteaz Rahaman et al.",
-    "time": "2026-12-25T07:04:08Z",
-    "d": "$β$-Ga$_2$O$_3$ is attracting interest in spacecraft electronics because its ultrawide bandgap, high projected critical field, melt-grown native substrates, and intrinsic solar-blind response promise compact…"
-   },
-   {
-    "t": "Eliminating the Nuclear Spin Bath in Si/SiGe Quantum Well Heterostructures",
-    "url": "https://arxiv.org/abs/2612.41634v1",
-    "src": "arXiv · Patrick Daoust et al.",
-    "time": "2026-12-25T01:16:50Z",
-    "d": "The hyperfine interaction with nuclear spins in the host heterostructure is a major source of decoherence for electron spin qubits in silicon (Si) quantum wells (QWs)."
-   },
-   {
-    "t": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
-    "url": "https://arxiv.org/abs/2612.40218v1",
-    "src": "arXiv · Yuya Nishio et al.",
-    "time": "2026-12-24T02:56:34Z",
-    "d": "Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics."
    }
   ],
   "podcasts": [
@@ -569,6 +569,14 @@
   ],
   "audio": [
    {
+    "t": "The Outtro Song Mixtape, 2026",
+    "src": "ChinaTalk",
+    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9910542100.mp3",
+    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9910542100.mp3",
+    "dur": "2851",
+    "time": "2027-01-01T05:00:00Z"
+   },
+   {
     "t": "AI in 2027: ModelTalk with Jasmine and Nathan",
     "src": "ChinaTalk",
     "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL3429729886.mp3",
@@ -583,14 +591,6 @@
     "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL8235928308.mp3",
     "dur": "5440",
     "time": "2026-12-28T17:40:00Z"
-   },
-   {
-    "t": "Tibet",
-    "src": "ChinaTalk",
-    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9331258965.mp3",
-    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9331258965.mp3",
-    "dur": "3899",
-    "time": "2026-12-26T04:39:00Z"
    },
    {
     "t": "Podcast EP385: How Lightelligence is Revolutionizing Computing with Dr. Yichen Shen",
@@ -4410,20 +4410,20 @@
    {
     "t": "DFT Engineer",
     "org": "Tenstorrent",
-    "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-    "posted": "2026-12-04",
-    "region": "US",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5270525007"
-   },
-   {
-    "t": "DFT Engineer",
-    "org": "Tenstorrent",
     "loc": "Santa Clara, California, United States",
     "posted": "2026-12-17",
     "region": "US",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5175862007"
+   },
+   {
+    "t": "DFT Engineer",
+    "org": "Tenstorrent",
+    "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
+    "posted": "2026-12-04",
+    "region": "US",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5270525007"
    },
    {
     "t": "DFT Engineer, Automotive Robotics",
@@ -4572,20 +4572,20 @@
    {
     "t": "Infrastructure Operations Engineer / SRE",
     "org": "Tenstorrent",
-    "loc": "Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland",
-    "posted": "2026-12-04",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007"
-   },
-   {
-    "t": "Infrastructure Operations Engineer / SRE",
-    "org": "Tenstorrent",
     "loc": "Belgrade, Serbia",
     "posted": "2026-12-04",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291240007"
+   },
+   {
+    "t": "Infrastructure Operations Engineer / SRE",
+    "org": "Tenstorrent",
+    "loc": "Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland",
+    "posted": "2026-12-04",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007"
    },
    {
     "t": "Lab Technician, AI Systems ",
@@ -4663,19 +4663,19 @@
     "t": "Physical Design Engineer - STA",
     "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-    "posted": "2026-12-04",
+    "posted": "2026-12-11",
     "region": "US",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307365007"
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4780846007"
    },
    {
     "t": "Physical Design Engineer - STA",
     "org": "Tenstorrent",
     "loc": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-    "posted": "2026-12-11",
+    "posted": "2026-12-04",
     "region": "US",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4780846007"
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307365007"
    },
    {
     "t": "Physical Design Engineer, STA",
@@ -5233,7 +5233,7 @@
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8879181002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8644810002"
    },
    {
     "t": "Hardware Development Engineer ",
@@ -5242,7 +5242,7 @@
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8644810002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8879181002"
    },
    {
     "t": "Hardware Validation & Debug Engineer ",
@@ -5274,6 +5274,15 @@
    {
     "t": "Infrastructure and MLOps Engineer",
     "org": "Graphcore",
+    "loc": "Cambridge, UK",
+    "posted": "2026-12-16",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002"
+   },
+   {
+    "t": "Infrastructure and MLOps Engineer",
+    "org": "Graphcore",
     "loc": "London, UK",
     "posted": "2026-12-16",
     "region": "Europe",
@@ -5288,15 +5297,6 @@
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002"
-   },
-   {
-    "t": "Infrastructure and MLOps Engineer",
-    "org": "Graphcore",
-    "loc": "Cambridge, UK",
-    "posted": "2026-12-16",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002"
    },
    {
     "t": "Lab Technician ",
@@ -5364,20 +5364,20 @@
    {
     "t": "Principal Debug Validation Engineer",
     "org": "Graphcore",
-    "loc": "Austin, Texas, United States",
-    "posted": "2026-12-11",
-    "region": "US",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8608955002"
-   },
-   {
-    "t": "Principal Debug Validation Engineer",
-    "org": "Graphcore",
     "loc": "Bristol, UK",
     "posted": "2026-12-18",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8223577002"
+   },
+   {
+    "t": "Principal Debug Validation Engineer",
+    "org": "Graphcore",
+    "loc": "Austin, Texas, United States",
+    "posted": "2026-12-11",
+    "region": "US",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8608955002"
    },
    {
     "t": "Principal Engineer, Power Electronics",
@@ -5526,20 +5526,20 @@
    {
     "t": "Senior Linux Distribution & Validation Engineer ",
     "org": "Graphcore",
-    "loc": "London, UK",
-    "posted": "2026-12-15",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8704662002"
-   },
-   {
-    "t": "Senior Linux Distribution & Validation Engineer ",
-    "org": "Graphcore",
     "loc": "Bristol, UK",
     "posted": "2026-12-15",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8704660002"
+   },
+   {
+    "t": "Senior Linux Distribution & Validation Engineer ",
+    "org": "Graphcore",
+    "loc": "London, UK",
+    "posted": "2026-12-15",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8704662002"
    },
    {
     "t": "Senior Linux Distribution & Validation Engineer ",
@@ -5553,11 +5553,11 @@
    {
     "t": "Senior Machine Learning Engineer (Large Systems)",
     "org": "Graphcore",
-    "loc": "London, UK",
+    "loc": "Bristol, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881587002"
    },
    {
     "t": "Senior Machine Learning Engineer (Large Systems)",
@@ -5571,11 +5571,11 @@
    {
     "t": "Senior Machine Learning Engineer (Large Systems)",
     "org": "Graphcore",
-    "loc": "Bristol, UK",
+    "loc": "London, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881587002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002"
    },
    {
     "t": "Senior Machine Learning Engineer (Large Systems)",
@@ -5670,11 +5670,11 @@
    {
     "t": "Senior Software Engineer in Build Engineering ",
     "org": "Graphcore",
-    "loc": "Bristol, UK",
+    "loc": "Cambridge, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8755483002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002"
    },
    {
     "t": "Senior Software Engineer in Build Engineering ",
@@ -5688,20 +5688,11 @@
    {
     "t": "Senior Software Engineer in Build Engineering ",
     "org": "Graphcore",
-    "loc": "Cambridge, UK",
+    "loc": "Bristol, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002"
-   },
-   {
-    "t": "Senior Software Engineer in Test - Firmware & Systems",
-    "org": "Graphcore",
-    "loc": "Gdańsk, Pomeranian Voivodeship, Poland",
-    "posted": "2026-12-21",
-    "region": "Europe",
-    "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8990179002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8755483002"
    },
    {
     "t": "Senior Software Engineer in Test - Firmware & Systems",
@@ -5713,13 +5704,13 @@
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8990177002"
    },
    {
-    "t": "Senior Software Engineer (ML QA)",
+    "t": "Senior Software Engineer in Test - Firmware & Systems",
     "org": "Graphcore",
-    "loc": "Cambridge, UK",
-    "posted": "2026-12-17",
+    "loc": "Gdańsk, Pomeranian Voivodeship, Poland",
+    "posted": "2026-12-21",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8990211002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8990179002"
    },
    {
     "t": "Senior Software Engineer (ML QA)",
@@ -5738,6 +5729,15 @@
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8990212002"
+   },
+   {
+    "t": "Senior Software Engineer (ML QA)",
+    "org": "Graphcore",
+    "loc": "Cambridge, UK",
+    "posted": "2026-12-17",
+    "region": "Europe",
+    "india": false,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8990211002"
    },
    {
     "t": "Senior Systems Engineer",
@@ -5805,20 +5805,20 @@
    {
     "t": "Silicon Verification Engineer",
     "org": "Graphcore",
-    "loc": "Bengaluru, India",
-    "posted": "2026-12-14",
-    "region": "India",
-    "india": true,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8973784002"
-   },
-   {
-    "t": "Silicon Verification Engineer",
-    "org": "Graphcore",
     "loc": "Bristol, UK; Cambridge, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8965084002"
+   },
+   {
+    "t": "Silicon Verification Engineer",
+    "org": "Graphcore",
+    "loc": "Bengaluru, India",
+    "posted": "2026-12-14",
+    "region": "India",
+    "india": true,
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8973784002"
    },
    {
     "t": "Site Reliability Engineering Lead",
@@ -6030,11 +6030,11 @@
    {
     "t": "Staff Software Engineer (ML QA)",
     "org": "Graphcore",
-    "loc": "Cambridge, UK",
+    "loc": "London, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902111002"
    },
    {
     "t": "Staff Software Engineer (ML QA)",
@@ -6048,11 +6048,11 @@
    {
     "t": "Staff Software Engineer (ML QA)",
     "org": "Graphcore",
-    "loc": "London, UK",
+    "loc": "Cambridge, UK",
     "posted": "2026-12-11",
     "region": "Europe",
     "india": false,
-    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902111002"
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002"
    },
    {
     "t": "Staff System Tests & Diagnostics Engineer",
@@ -6094,10 +6094,10 @@
     "t": "Analog Engineering Intern - Summer 2027",
     "org": "Lightmatter",
     "loc": "Mountain View, CA",
-    "posted": "2026-11-19",
+    "posted": "2026-12-28",
     "region": "US",
     "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008"
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008"
    },
    {
     "t": "Analog Engineering Intern - Summer 2027",
@@ -6112,19 +6112,10 @@
     "t": "Analog Engineering Intern - Summer 2027",
     "org": "Lightmatter",
     "loc": "Mountain View, CA",
-    "posted": "2026-12-28",
+    "posted": "2026-11-19",
     "region": "US",
     "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008"
-   },
-   {
-    "t": "Analog IC Design Engineer, High-Speed",
-    "org": "Lightmatter",
-    "loc": "Toronto, ON",
-    "posted": "2026-08-25",
-    "region": "Other",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/4418733008?gh_jid=4418733008"
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008"
    },
    {
     "t": "Analog IC Design Engineer, High-Speed",
@@ -6134,6 +6125,15 @@
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/4418732008?gh_jid=4418732008"
+   },
+   {
+    "t": "Analog IC Design Engineer, High-Speed",
+    "org": "Lightmatter",
+    "loc": "Toronto, ON",
+    "posted": "2026-08-25",
+    "region": "Other",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/4418733008?gh_jid=4418733008"
    },
    {
     "t": "Design Verification, Intern Summer 2027",
@@ -6345,20 +6345,20 @@
    {
     "t": " Sr/Staff Digital Design Engineer ",
     "org": "Lightmatter",
-    "loc": "Mountain View, CA",
-    "posted": "2026-12-30",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5472071008?gh_jid=5472071008"
-   },
-   {
-    "t": " Sr/Staff Digital Design Engineer ",
-    "org": "Lightmatter",
     "loc": "Boston, MA",
     "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5474727008?gh_jid=5474727008"
+   },
+   {
+    "t": " Sr/Staff Digital Design Engineer ",
+    "org": "Lightmatter",
+    "loc": "Mountain View, CA",
+    "posted": "2026-12-30",
+    "region": "US",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5472071008?gh_jid=5472071008"
    },
    {
     "t": "Sr/Staff Digital Design Engineer ",
@@ -6390,6 +6390,15 @@
    {
     "t": "Sr. Staff Physical Design Engineer",
     "org": "Lightmatter",
+    "loc": "Toronto, ON",
+    "posted": "2026-12-30",
+    "region": "Other",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5370437008?gh_jid=5370437008"
+   },
+   {
+    "t": "Sr. Staff Physical Design Engineer",
+    "org": "Lightmatter",
     "loc": "Mountain View, CA",
     "posted": "2026-12-30",
     "region": "US",
@@ -6397,13 +6406,13 @@
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5057578008?gh_jid=5057578008"
    },
    {
-    "t": "Sr. Staff Physical Design Engineer",
+    "t": "Sr. Staff Physical Design Timing Engineer (STA)",
     "org": "Lightmatter",
-    "loc": "Toronto, ON",
-    "posted": "2026-12-30",
-    "region": "Other",
+    "loc": "Mountain View, CA",
+    "posted": "2026-08-25",
+    "region": "US",
     "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5370437008?gh_jid=5370437008"
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971294008?gh_jid=4971294008"
    },
    {
     "t": "Sr. Staff Physical Design Timing Engineer (STA)",
@@ -6422,15 +6431,6 @@
     "region": "Other",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/4971293008?gh_jid=4971293008"
-   },
-   {
-    "t": "Sr. Staff Physical Design Timing Engineer (STA)",
-    "org": "Lightmatter",
-    "loc": "Mountain View, CA",
-    "posted": "2026-08-25",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/4971294008?gh_jid=4971294008"
    },
    {
     "t": "Sr. Staff Thermo-Mechanical Engineer",
@@ -6489,20 +6489,20 @@
    {
     "t": "Staff/Sr. Staff Design Verification Engineer",
     "org": "Lightmatter",
-    "loc": "Mountain View, CA",
-    "posted": "2026-12-30",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5485388008?gh_jid=5485388008"
-   },
-   {
-    "t": "Staff/Sr. Staff Design Verification Engineer",
-    "org": "Lightmatter",
     "loc": "Boston, MA",
     "posted": "2026-12-30",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5485389008?gh_jid=5485389008"
+   },
+   {
+    "t": "Staff/Sr. Staff Design Verification Engineer",
+    "org": "Lightmatter",
+    "loc": "Mountain View, CA",
+    "posted": "2026-12-30",
+    "region": "US",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5485388008?gh_jid=5485388008"
    },
    {
     "t": "Staff /Sr Staff Laser Module & Systems Characterization Engineer ",
@@ -6525,20 +6525,20 @@
    {
     "t": "Staff/ Sr. Staff Product Engineer",
     "org": "Lightmatter",
-    "loc": "Mountain View, CA",
-    "posted": "2026-11-23",
-    "region": "US",
-    "india": false,
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5490101008?gh_jid=5490101008"
-   },
-   {
-    "t": "Staff/ Sr. Staff Product Engineer",
-    "org": "Lightmatter",
     "loc": "Boston, MA",
     "posted": "2026-11-23",
     "region": "US",
     "india": false,
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5492833008?gh_jid=5492833008"
+   },
+   {
+    "t": "Staff/ Sr. Staff Product Engineer",
+    "org": "Lightmatter",
+    "loc": "Mountain View, CA",
+    "posted": "2026-11-23",
+    "region": "US",
+    "india": false,
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5490101008?gh_jid=5490101008"
    },
    {
     "t": "System Mechanical Design Engineer",
@@ -7761,11 +7761,10 @@
   {
    "sym": "^SOX",
    "label": "SOX",
-   "price": 9281.27,
-   "pct": -2.21,
-   "month": -1.7,
+   "price": 9339.92,
+   "pct": -1.6,
+   "month": -5.5,
    "spark": [
-    9438.71,
     9883.19,
     9626.8,
     10002.29,
@@ -7787,18 +7786,17 @@
     9825.07,
     9634.8,
     9491.35,
-    9281.27
+    9339.92
    ],
    "cur": "USD"
   },
   {
    "sym": "NVDA",
    "label": "NVDA",
-   "price": 134.23,
-   "pct": -1.79,
-   "month": -12.0,
+   "price": 134.85,
+   "pct": -1.33,
+   "month": -13.9,
    "spark": [
-    152.55,
     156.67,
     151.72,
     150.57,
@@ -7820,18 +7818,17 @@
     141.85,
     140.11,
     136.67,
-    134.23
+    134.85
    ],
    "cur": "USD"
   },
   {
    "sym": "TSM",
    "label": "TSMC",
-   "price": 337.74,
-   "pct": -1.07,
-   "month": -7.6,
+   "price": 339.09,
+   "pct": -0.67,
+   "month": -10.4,
    "spark": [
-    365.37,
     378.32,
     370.61,
     376.05,
@@ -7853,18 +7850,17 @@
     348.03,
     342.59,
     341.38,
-    337.73
+    339.09
    ],
    "cur": "USD"
   },
   {
    "sym": "^NSEI",
    "label": "NIFTY",
-   "price": 25309.9,
-   "pct": 0.14,
-   "month": -3.2,
+   "price": 25315.2,
+   "pct": 0.02,
+   "month": -2.2,
    "spark": [
-    26150.55,
     25893.25,
     25670.0,
     25648.5,
@@ -7885,18 +7881,19 @@
     25280.4,
     25390.65,
     25274.85,
-    25078.65
+    25078.65,
+    25309.9,
+    25315.2
    ],
    "cur": "INR"
   },
   {
    "sym": "^GSPC",
    "label": "S&P 500",
-   "price": 7244.17,
-   "pct": -1.19,
-   "month": -1.4,
+   "price": 7265.61,
+   "pct": -0.9,
+   "month": -1.9,
    "spark": [
-    7344.73,
     7404.2,
     7401.26,
     7405.98,
@@ -7918,18 +7915,17 @@
     7418.97,
     7393.4,
     7331.44,
-    7244.17
+    7265.61
    ],
    "cur": "USD"
   },
   {
    "sym": "ASML",
    "label": "ASML",
-   "price": 1348.98,
-   "pct": -1.37,
-   "month": 2.5,
+   "price": 1354.29,
+   "pct": -0.98,
+   "month": 1.6,
    "spark": [
-    1316.13,
     1332.5,
     1311.45,
     1368.22,
@@ -7951,18 +7947,17 @@
     1402.11,
     1375.28,
     1367.67,
-    1348.98
+    1354.29
    ],
    "cur": "USD"
   },
   {
    "sym": "MU",
    "label": "MU",
-   "price": 677.79,
-   "pct": -2.93,
-   "month": -1.8,
+   "price": 680.03,
+   "pct": -2.61,
+   "month": -7.0,
    "spark": [
-    690.46,
     731.58,
     719.51,
     761.1,
@@ -7984,18 +7979,17 @@
     746.26,
     712.35,
     698.22,
-    677.79
+    680.03
    ],
    "cur": "USD"
   },
   {
    "sym": "AMD",
    "label": "AMD",
-   "price": 462.5,
-   "pct": -2.23,
-   "month": 8.1,
+   "price": 466.37,
+   "pct": -1.41,
+   "month": 0.6,
    "spark": [
-    427.78,
     463.7,
     457.75,
     490.43,
@@ -8017,18 +8011,17 @@
     484.13,
     476.95,
     473.05,
-    462.5
+    466.37
    ],
    "cur": "USD"
   },
   {
    "sym": "INTC",
    "label": "INTC",
-   "price": 54.95,
-   "pct": -2.86,
-   "month": -7.2,
+   "price": 55.52,
+   "pct": -1.86,
+   "month": -11.2,
    "spark": [
-    59.2,
     62.54,
     60.5,
     63.06,
@@ -8050,7 +8043,7 @@
     58.44,
     57.5,
     56.57,
-    54.95
+    55.52
    ],
    "cur": "USD"
   }
