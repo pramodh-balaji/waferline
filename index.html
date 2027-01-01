@@ -328,7 +328,7 @@ html, body { overflow-x: hidden; }
   <section class="view" id="v-today" data-view="today">
     <div class="brief">
       <span class="eyebrow" id="briefDate">Daily briefing</span>
-      <h1>US chip export law is set for 1 January, and Asian chip stocks slide</h1>
+      <h1>Korea’s chip exports hit a record, but chip stocks end 2026 with a fall</h1>
       <ul id="briefList"></ul>
     </div>
     <div class="section-head">
@@ -479,19 +479,64 @@ html, body { overflow-x: hidden; }
 
 <script>
 /* ---------- DATA (compiled 24 Oct 2026 from linked sources) ---------- */
-const FEED_DATE = "2026-12-28";
+const FEED_DATE = "2027-01-01";
 
 const NEWS = [
+  { id:"n-kr-exp-dec26", cat:"markets", region:"Asia", date:"2027-01-01",
+    title:"Korea's chip exports hit a record $74.5B in December",
+    summary:"Chip exports rose 258% from a year earlier, trade ministry data released on 1 January show. They made up more than half of the country's record $141.3B in exports for the month. Korea's total exports passed $1 trillion for the year for the first time.",
+    why:"Korea's monthly trade data is one of the earliest hard signals of memory demand, and it is still climbing.",
+    src:"The Korea Times / Yonhap", url:"https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales" },
+  { id:"n-cn-servicing", cat:"policy", region:"Asia", date:"2027-01-01",
+    title:"New US curbs threaten upkeep of chip tools already in China",
+    summary:"Reuters, cited by TrendForce, reports that Chinese-owned fabs imported around 343 ASML immersion scanners between 2012 and early 2026. Some parts need replacing every one to two months. Appraisers put the cost of replacing one SMIC scanner at about $123M, nearly 60% above its original book cost.",
+    why:"Losing service and spare parts could cut yields at running fabs, well before any shortage of new tools shows up.",
+    src:"TrendForce", url:"https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/" },
+  { id:"n-sox-yearend", cat:"markets", region:"Americas", date:"2026-12-31",
+    title:"Chip index ends 2026 with a 1.6% drop",
+    summary:"The Philadelphia Semiconductor Index fell 1.60% on 31 December as rising oil prices and bond yields hit US stocks for a fourth straight day. Micron lost 2.6%, its ninth daily fall in a row. Intel, Broadcom, AMD and Nvidia also closed lower.",
+    why:"Chip shares are sliding while chip sales set records, so investors are questioning how long the AI spending lasts.",
+    src:"Zhitong Finance, via KuCoin", url:"https://www.kucoin.com/news/flash/2026-year-end-u-s-stock-market-closes-with-four-consecutive-declines-amid-inflation-and-geopolitical-risks" },
+  { id:"n-samsung-hna-dram", cat:"innovation", region:"Asia", date:"2026-12-31",
+    title:"Samsung plans to test High-NA EUV for DRAM in 2027",
+    summary:"Chosun Biz, cited by TrendForce, says Samsung wants to be first to use High-NA EUV in DRAM mass production, in 2028. Checks on tools, yield and productivity would run through 2027. SK hynix has also set a 2028 target.",
+    why:"DRAM dies are small enough to fit High-NA's half-size exposure field, so memory may adopt it with fewer problems than large logic chips.",
+    src:"TrendForce", url:"https://www.trendforce.com/news/2026/12/31/news-samsung-reportedly-plans-high-na-euv-validation-in-2027-targets-industry-first-dram-mass-production-in-2028/" },
+  { id:"n-skh-duv-order", cat:"industry", region:"Asia", date:"2026-12-31",
+    title:"SK hynix orders €6.53B of DUV scanners from ASML",
+    summary:"SK hynix disclosed the order on 30 December, with deliveries in phases to the end of 2028. With a €6.91B EUV order in March, its disclosed ASML purchases for 2026 reach €13.44B. Korean reports say the tools are for the Yongin and Cheongju M15X sites.",
+    why:"DUV still prints most chip layers, and an order this size points to years of tool installation and hiring.",
+    src:"TrendForce", url:"https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/" },
+  { id:"n-skh-shbm", cat:"innovation", region:"Asia", date:"2026-12-30",
+    title:"SK hynix reportedly aims for DRAM-on-GPU prototype in 2027",
+    summary:"Hankyung, cited by TrendForce, says SK hynix is developing sHBM, which stacks DRAM directly on the GPU instead of beside it. It is installing validation equipment at its Cheongju packaging site. Samsung and Micron have rival designs, and industry observers expect commercial use around 2030.",
+    why:"Shorter paths between memory and processor could save power, but heat and the packaging split with foundries are still open questions.",
+    src:"TrendForce", url:"https://trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race" },
+  { id:"n-in-osat-slots", cat:"industry", region:"India", date:"2026-12-30",
+    title:"India's new packaging plants may save 2027 slots for partners",
+    summary:"A DigiTimes report, relayed by TechTimes, says much of the plants' early 2027 capacity may go to anchor partners. Kaynes has a five-year offtake deal with Alpha and Omega Semiconductor, and Renesas holds 6.8% of CG Semi. TechTimes could not check the report's exact figures.",
+    why:"Outside customers may have to wait, because each package must be qualified before it can ship.",
+    src:"TechTimes", url:"https://www.techtimes.com/articles/333177/20261230/india-chip-packaging-plants-may-reserve-2027-slots-anchor-partners-report-says.htm" },
+  { id:"n-tf-1q27-prices", cat:"markets", region:"Global", date:"2026-12-29",
+    title:"DRAM price rises to slow in Q1 as NAND turns down",
+    summary:"TrendForce expects conventional DRAM contract prices to rise 3–8% in the first quarter, after an estimated 10–15% in Q4. It sees blended HBM prices up 10–15%. NAND contract prices are forecast to fall 3–8% on oversupply.",
+    why:"The memory upcycle is narrowing to AI and server parts, while NAND and consumer demand weaken.",
+    src:"Seeking Alpha, via TradingView", url:"https://www.tradingview.com/news/seekingalpha:4a9472301094b:0-dram-price-gains-to-slow-in-q1-nand-flash-prices-set-to-decline-trendforce/" },
+  { id:"n-kr-lic-2027", cat:"policy", region:"Asia", date:"2026-12-29",
+    title:"No word yet on 2027 US licences for Korean fabs in China",
+    summary:"Annual US permits to ship tools to Samsung's Xi'an fab and SK hynix's Wuxi and Dalian fabs ran to 31 December. No 2027 renewal had been made public as of 29 December. A delay would not stop production at once, but it could hold up tool replacement and process upgrades.",
+    why:"These fabs make a large share of both companies' memory, and they need US tools to move to newer processes.",
+    src:"Jaekyung Ilbo", url:"https://news.jkn.co.kr/editions/english/post/1207305" },
+  { id:"n-allies-150d", cat:"policy", region:"Global", date:"2026-12-29",
+    title:"US chip law gives allies 150 days to match its tool curbs",
+    summary:"AP reports that ASML could have to stop selling or servicing some immersion DUV scanners in China, including machines already installed there. A Counterpoint analyst says Tokyo Electron, which makes more than a third of its sales in China, could take one of the biggest and quickest hits. The law appears to exempt certain foreign-owned fabs in China.",
+    why:"Servicing limits would reach tools already running in Chinese fabs, not just new orders.",
+    src:"The Korea Times / AP", url:"https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world" },
   { id:"n-ecma-unsigned", cat:"policy", region:"Americas", date:"2026-12-27",
     title:"Chip export bill will become law on 1 Jan without Trump's signature",
     summary:"Reversing his Christmas Eve pledge, Trump said on 27 Dec he will neither sign nor veto the Export Controls Modernization Act. It bans sales of Nvidia's Blackwell-class chips to China, requires location checks on exported AI chips, and presses allies to match US chip-tool curbs.",
     why:"The rules now look certain, so chipmakers and toolmakers must plan for less China business and a possible response from Beijing.",
     src:"Global News / AP", url:"https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/" },
-  { id:"n-asia-slide", cat:"markets", region:"Asia", date:"2026-12-28",
-    title:"Asian chip stocks slide on the US export law",
-    summary:"Chip shares fell in Taiwan, South Korea and Japan on 28 Dec after Trump cleared the way for the export bill. DigiTimes says the law raises risks for Japanese equipment suppliers and Korean chipmakers with fabs in China.",
-    why:"The sell-off shows how much Asian toolmakers and memory makers still depend on China.",
-    src:"DigiTimes", url:"https://www.digitimes.com/news/a20261228VL214/equipment-taiwan-sk-hynix-tsmc.html" },
   { id:"n-tw-util90", cat:"industry", region:"Asia", date:"2026-12-28",
     title:"Taiwan's foundries run above 90% full as prices rise",
     summary:"DigiTimes puts year-end utilisation above 90%, with TSMC at an estimated 97%. TSMC is raising prices, and its CoWoS packaging capacity is projected to grow from 120,000 wafers a month in 2026 to 210,000 in 2027.",
@@ -512,26 +557,6 @@ const NEWS = [
     summary:"SK hynix said on 27 Dec it has finished developing HBM4E and begun mass production, starting with an 8-high, 32 GB stack. It claims over 16 Gb/s per pin and more than 20% better power efficiency than HBM4. Customers still have to qualify the parts, and it named no buyers.",
     why:"SK hynix moves ahead of Samsung's first-half 2027 target, just as TrendForce forecasts Samsung will take the HBM revenue lead next year.",
     src:"Aju Press", url:"https://www.ajupress.com/view/20261227095623258" },
-  { id:"n-jp-budget27", cat:"policy", region:"Asia", date:"2026-12-25",
-    title:"Japan's draft budget sets aside ¥1.98 trillion for AI, chips and robots",
-    summary:"The Cabinet approved the fiscal 2027 draft on 25 Dec. VLSI Korea estimates about ¥705 billion of the package goes to semiconductors. Parliament still has to pass it.",
-    why:"Steady state money is what keeps Japan's push for domestic 2nm-class chips going.",
-    src:"VLSI Korea", url:"https://www.vlsi.kr/en/japan-fy2027-ai-chip-budget-en/" },
-  { id:"n-samsung-hbm27", cat:"industry", region:"Asia", date:"2026-12-25",
-    title:"Samsung aims to retake the HBM lead in 2027",
-    summary:"Counterpoint forecasts Samsung at 40% of 2027 HBM shipments, ahead of SK hynix at 37% and Micron at 23%. This year it puts SK hynix first at 46% and Samsung at 31%. Samsung plans HBM4E mass production in the first half of 2027 and reportedly wants its foundry back in profit.",
-    why:"A change at the top would reshape who supplies AI accelerators, but this is a forecast, not a result.",
-    src:"The Korea Times", url:"https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027" },
-  { id:"n-skh-fund10b", cat:"markets", region:"Asia", date:"2026-12-24",
-    title:"SK hynix commits $10B to an outside AI and chip fund",
-    summary:"SK hynix said in a filing it will pay about 13.4 trillion won into an external AI and semiconductor fund, in quarterly cash payments through 2027. The size and timing may change.",
-    why:"Memory profits are now large enough to fund bets across the wider AI supply chain.",
-    src:"Seoul Economic Daily", url:"https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund" },
-  { id:"n-sox-week51", cat:"markets", region:"Americas", date:"2026-12-24",
-    title:"Chip stocks fall 4.4% in a week the wider market rose",
-    summary:"The Philadelphia Semiconductor Index lost 4.4% in the holiday-shortened week to 24 Dec, while the S&P 500 gained about 1.8%. Reports tie the drop to the export control bill waiting on Trump's desk.",
-    why:"Export policy, not demand, is now what moves chip stocks day to day.",
-    src:"Coinpaper", url:"https://coinpaper.com/41229/stock-market-today-s-and-p-500-gains-1-8-this-week-as-chip-stocks-lose-4-4" },
   { id:"n-samsung-14nm", cat:"industry", region:"Asia", date:"2026-12-23",
     title:"Samsung forms a 1.4nm task force and plans a pilot line in 2027",
     summary:"KED Global reports that Samsung's foundry has set up a dedicated team for its 1.4nm process. It plans a pilot line next year and mass production in 2029.",
@@ -542,36 +567,11 @@ const NEWS = [
     summary:"A Nature paper from USC, TetraMem and partners shows a memristive chip that does both training and planning on-chip. In a simulated 100-room maze it averaged 16.3 steps, against 15.5 for the shortest route. It has not been built into a robot or drone.",
     why:"Learning inside the memory array could cut the energy that edge devices spend moving data.",
     src:"N Globe News", url:"https://nglobenews.com/en/article/nature-memristor-chip-learns-maze-cognitive-map-planning-2026-12-23" },
-  { id:"n-kr-china-lic", cat:"policy", region:"Asia", date:"2026-12-22",
-    title:"Samsung and SK hynix China fab licences expire on 31 Dec",
-    summary:"Their US licences to ship chipmaking tools to their China fabs run out at year-end. The new export bill includes a proposed exemption, but DigiTimes says memory upgrade plans in China are in doubt.",
-    why:"Large shares of Korean NAND and DRAM output come from China fabs that need US tools to upgrade.",
-    src:"DigiTimes", url:"https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html" },
   { id:"n-mu-fq1-27", cat:"markets", region:"Americas", date:"2026-12-17",
     title:"Micron posts record $63.6B quarter and says 2027 HBM is sold out",
     summary:"Fiscal Q1 revenue rose 366% from a year earlier, with DRAM at $46.5B and NAND at $16.6B. Micron guided fiscal Q2 to $68.0B, plus or minus $1.5B, and expects the HBM market to near $200B in 2027. Shares swung after hours on worries about startup costs.",
     why:"A sold-out 2027 means memory makers will keep adding fabs and packaging lines, and hiring for them.",
     src:"Futurum", url:"https://futurumgroup.com/insights/micron-q1-fy-2027-contracted-backlog-reaches-172-billion/" },
-  { id:"n-mu-marcy", cat:"industry", region:"Americas", date:"2026-12-17",
-    title:"Micron plans a $25B HBM packaging site in Marcy, New York",
-    summary:"It will be Micron's first US advanced packaging plant for high-bandwidth memory, with full operations in 2031. A pilot line in leased Wolfspeed cleanroom space is planned by 2028. New York expects about 18,000 jobs, including 3,000 at Micron.",
-    why:"HBM packaging is the bottleneck in AI memory, and almost all of it is done in Asia today.",
-    src:"Empire State Development", url:"https://esd.ny.gov/esd-media-center/press-releases/micron-doubles-down-new-york-governor-hochul-announces-micron" },
-  { id:"n-samsung-tx133", cat:"industry", region:"Americas", date:"2026-12-16",
-    title:"Samsung raises its Texas chip plan to as much as $133B",
-    summary:"Samsung plans three more fabs in Taylor, worth about $75B, on top of more than $37B committed before. The first Taylor fab is running, with mass production expected in 2027. The figure is a ceiling, and no opening dates were given for the new fabs.",
-    why:"Taylor could become a five-fab campus for 2nm logic and HBM base dies, a big new pull for US fab talent.",
-    src:"KXAN", url:"https://www.kxan.com/news/local/taylor/samsung-expands-texas-semiconductor-investment-to-133-billion-plans-3-new-taylor-chip-plants/" },
-  { id:"n-tsmc-texas", cat:"industry", region:"Americas", date:"2026-12-15",
-    title:"TSMC picks Brazos County, Texas for a $22.6B chip campus",
-    summary:"The Texas governor's office says the first phase will create 2,099 jobs. The state is offering a $230M semiconductor fund grant and a $31.5M enterprise fund grant.",
-    why:"Texas becomes TSMC's next US manufacturing base after Arizona, close to Samsung's Taylor site.",
-    src:"Office of the Texas Governor", url:"https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county" },
-  { id:"n-utokyo-mosaic", cat:"labs", region:"Asia", date:"2026-12-15",
-    title:"Tokyo team stands 48 memory dies on edge, with no through-silicon vias",
-    summary:"The University of Tokyo's IntMOSAIC moves the wiring into an organic interposer, so standard dies need no drilled vias. The prototype used dummy silicon, not real memory, and signals reached 6.4 Gb/s per connection. The 84 GB capacity and 3.1 TB/s bandwidth are simulated. It was presented at IEDM.",
-    why:"If it works with real DRAM, it could offer a cheaper and cooler route to HBM-class memory.",
-    src:"EurekAlert / University of Tokyo", url:"https://www.eurekalert.org/news-releases/1149560" },
   { id:"n-leti-iedm26", cat:"labs", region:"Europe", date:"2026-12-15",
     title:"CEA-Leti shows longer-lived ferroelectric memory and 400°C CMOS at IEDM",
     summary:"One paper studies how to extend the life of hafnium-zirconium oxide ferroelectric memory for edge AI. The other builds CMOS within a 400°C budget for stacking transistor layers, with record-low trap density in narrow nMOS devices.",
@@ -589,7 +589,7 @@ const CATS = [["all","All"],["industry","Industry"],["labs","R&D labs"],["innova
 const RADAR = [
   { id:"r-gaa", name:"Gate-all-around nanosheets", stage:3, note:"In volume: TSMC N2, Intel 18A RibbonFET, Samsung SF2.", detail:"Nanosheet transistors wrap the gate around stacked silicon ribbons, giving better electrostatic control than FinFETs at the same footprint. Every leading foundry now ships them; the next step is the forksheet and then CFET." },
   { id:"r-bspd", name:"Backside power delivery", stage:3, note:"Intel PowerVia ships in 18A; TSMC A16 Super Power Rail follows. US now requires worldwide licences for BSPD design tools.", detail:"Power wires move under the transistors, through the thinned wafer, so the front-side metal stack carries only signals. This cuts voltage droop and frees routing space. It needs wafer bonding and extreme thinning." },
-  { id:"r-hna", name:"High-NA EUV (0.55 NA)", stage:1, note:"ASML shipping systems; Intel targets 14A; imec team shows 18 nm-pitch Ru lines in one exposure (IEDM 2026).", detail:"Raising numerical aperture from 0.33 to 0.55 prints about 8 nm features in one exposure instead of double patterning. Anamorphic optics halve the exposure field, so large dies need stitching." },
+  { id:"r-hna", name:"High-NA EUV (0.55 NA)", stage:1, note:"ASML shipping systems; Intel targets 14A; Samsung reportedly plans DRAM checks in 2027, with mass production in 2028.", detail:"Raising numerical aperture from 0.33 to 0.55 prints about 8 nm features in one exposure instead of double patterning. Anamorphic optics halve the exposure field, so large dies need stitching." },
   { id:"r-hbm4", name:"HBM4 memory stacks", stage:2, note:"Ramping; SK hynix began HBM4E mass production in Dec 2026, Samsung plans it for H1 2027, and Micron targets 2027.", detail:"HBM4 doubles the interface to 2048 bits. Its base die moves to logic processes (TSMC, Samsung 4nm), which is why foundry capacity now matters for memory." },
   { id:"r-hybrid", name:"Hybrid bonding (Cu–Cu)", stage:2, note:"In production for 3D cache and image sensors; spreading to HBM and logic stacks.", detail:"Copper pads bond directly with oxide-to-oxide fusion, no solder bumps, reaching pitches below 10 µm. It needs CMP flatness at the nanometre level and particle-free bonding." },
   { id:"r-cpo", name:"Co-packaged optics", stage:2, note:"First AI switch products shipping.", detail:"Optical engines sit in the same package as the switch chip, replacing power-hungry pluggable transceivers. Silicon photonics fabs (GlobalFoundries, TSMC COUPE) are scaling up." },
@@ -602,48 +602,49 @@ const STAGES = ["Research","Pilot","Ramping","Production"];
 const STAGE_VARS = ["--stage-research","--stage-pilot","--stage-ramp","--stage-prod"];
 
 const KPIS = [
-  { label:"Micron FQ1'27 revenue", value:"$63.6B", delta:"+366% YoY; record quarter", dir:"up", src:"Futurum", url:"https://futurumgroup.com/insights/micron-q1-fy-2027-contracted-backlog-reaches-172-billion/" },
-  { label:"Micron FQ2'27 guidance", value:"$68.0B", delta:"±$1.5B; 2027 HBM sold out", dir:"up", src:"Futurum", url:"https://futurumgroup.com/insights/micron-q1-fy-2027-contracted-backlog-reaches-172-billion/" },
+  { label:"Micron FQ1'27 revenue", value:"$63.6B", delta:"+366% YoY; FQ2 guide $68.0B ±$1.5B", dir:"up", src:"Futurum", url:"https://futurumgroup.com/insights/micron-q1-fy-2027-contracted-backlog-reaches-172-billion/" },
   { label:"TSMC Nov'26 revenue", value:"NT$561.9B", delta:"+63.5% YoY; record for November", dir:"up", src:"TSMC", url:"https://pr.tsmc.com/english/news/3361" },
   { label:"TSMC Q4'26 guidance", value:"$52.3–54.3B", delta:"On track after Oct–Nov sales", dir:"up", src:"Focus Taiwan", url:"https://focustaiwan.tw/business/202612100011" },
-  { label:"SOX, week to 24 Dec", value:"−4.4%", delta:"S&P 500 +1.8%; export bill weighs", dir:"down", src:"Coinpaper", url:"https://coinpaper.com/41229/stock-market-today-s-and-p-500-gains-1-8-this-week-as-chip-stocks-lose-4-4" }
+  { label:"Korea chip exports, Dec'26", value:"$74.5B", delta:"+258% YoY; monthly record", dir:"up", src:"The Korea Times", url:"https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales" },
+  { label:"SOX, 31 Dec close", value:"−1.60%", delta:"Last session of 2026; S&P 500 −0.90%", dir:"down", src:"Zhitong, via KuCoin", url:"https://www.kucoin.com/news/flash/2026-year-end-u-s-stock-market-closes-with-four-consecutive-declines-amid-inflation-and-geopolitical-risks" }
 ];
 const TSMC_REV = [["Q3'25",33.1,false],["Q2'26",40.2,false],["Q3'26",46.7,true],["Q4'26e",53.3,"guide"]];
 
 const WATCH = [
   ["NVDA","Nvidia","Fabless","Export law from 1 Jan bans Blackwell-class sales to China"],
   ["TSM","TSMC","Foundry","Fabs an estimated 97% full; prices rising; Q4 results reported for 14 Jan"],
-  ["ASML","ASML","Equipment","Export law from 1 Jan gives allies 150 days to match US tool curbs"],
-  ["AMAT","Applied Materials","Equipment","Chip-tool stocks weighed by the export law and China servicing curbs"],
+  ["ASML","ASML","Equipment","€6.53B DUV order from SK hynix; China servicing at risk; Q4 results 27 Jan"],
+  ["AMAT","Applied Materials","Equipment","New US curbs target tool sales and servicing in China"],
   ["LRCX","Lam Research","Equipment","Record $8.22B quarter; supply limits capped Dec guide at $8.6B"],
   ["KLAC","KLA","Equipment","Inspection and metrology; SEMI sees record tool spending in 2028"],
   ["INTC","Intel","IDM / Foundry","Reported first outside 18A-P customer; Intel has not confirmed"],
   ["AVGO","Broadcom","Fabless","AI chip revenue $22.3B (+245%); FY27 AI outlook $125B"],
   ["AMD","AMD","Fabless","AI GPUs and CPUs on TSMC nodes"],
-  ["MU","Micron","Memory","Record $63.6B quarter; 2027 HBM sold out; $25B New York packaging site"],
+  ["MU","Micron","Memory","Ninth daily fall in a row on 31 Dec; 2027 HBM sold out; NAND prices seen falling in Q1"],
   ["GFS","GlobalFoundries","Foundry","CHIPS award amended toward photonics and packaging"],
-  ["SOXX","iShares Semiconductor ETF","Index ETF","Broad basket tracking the sector"]
+  ["SOXX","iShares Semiconductor ETF","Index ETF","Chip sector fell on the last day of 2026"]
 ];
 const EVENTS = [
-  { title:"US chip export law takes effect", date:"1 Jan 2027 (reported)", body:"The Export Controls Modernization Act becomes law without Trump's signature. China has promised countermeasures. Samsung and SK hynix licences for their China fabs also expire on 31 Dec.", url:"https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/" },
+  { title:"CES 2027", date:"6–9 Jan 2027", body:"Las Vegas. The heads of Nvidia, AMD and Intel are expected to attend. Watch for AI PC chips, robotics and AI server plans.", url:"https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/" },
+  { title:"Samsung preliminary Q4 results", date:"Around 8 Jan 2027 (expected)", body:"An early profit figure ahead of the full report later in the month. Analysts expect another record, driven by memory.", url:"https://admiralmarkets.com/analytics/traders-blog/samsung-q4-2026-earnings-guidance" },
   { title:"China's rare earth pause expires", date:"10 Jan 2027", body:"Beijing's suspension of its broader rare earth export controls ends unless it is renewed. Watch for a link to the US chip law.", url:"https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html" },
-  { title:"TSMC December revenue", date:"Around 10 Jan 2027", body:"TSMC posts monthly sales around the 10th; December closes Q4 against the US$52.3–54.3B guide.", url:"https://pr.tsmc.com/english/news/3361" },
+  { title:"TSMC December revenue", date:"Around 8–10 Jan 2027", body:"TSMC posts monthly sales around the 10th, which is a Sunday in January. December closes Q4 against the US$52.3–54.3B guide.", url:"https://pr.tsmc.com/english/news/3361" },
   { title:"TSMC Q4 2026 results", date:"14 Jan 2027 (reported; confirm on TSMC IR)", body:"Watch 2027 capex, N2 margins and the A14 and Arizona timelines.", url:"https://www.tipranks.com/news/company-announcements/tsmc-to-hold-fourth-quarter-2026-earnings-conference-jan-14-2027" },
   { title:"ASML Q4 and full-year 2026 results", date:"27 Jan 2027", body:"First results after the export bill. Watch China sales and 2027 orders for EUV and High-NA.", url:"https://investor.asml.com/events/event-details/q4-and-full-year-2026-financial-results" }
 ];
 
 const JOBS = [
-  { id:"j-micron-manassas", org:"Micron", loc:"Manassas, Virginia, USA", region:"Americas", title:"New College Grad: Shift Process Engineer", roles:["Process","Yield"], body:"Full-time role at Fab 6 for new graduates, posted 23 Nov 2026 and still open on 28 Dec. You develop and sustain process steps, investigate excursions and work on yield. Asks for a bachelor's or master's in engineering or a related science.", url:"https://micron.wd1.myworkdayjobs.com/en-US/External/job/New-College-Grad---Shift-Process-Engineer_JR117467" },
+  { id:"j-gf-dd-etch", org:"GlobalFoundries", loc:"Dresden, Germany", region:"Europe", title:"Equipment Engineer, Etch", roles:["Equipment","Etch"], body:"Posted 14 Dec 2026 and open on 1 Jan. You look after etch tools, plan maintenance and repairs, and work on throughput and defects. Asks for a bachelor's or master's in electrical, mechanical or a similar field. The job description is in German.", url:"https://globalfoundries.wd1.myworkdayjobs.com/External/job/Dresden/Equipment-Engineer-ETCH_JR-2607052" },
+  { id:"j-gf-sg-piye", org:"GlobalFoundries", loc:"Woodlands, Singapore", region:"Asia", title:"Engineer, Process Integration & Yield Engineering", roles:["Process Integration","Yield"], body:"Posted 21 Dec 2026 and open on 1 Jan. You own process flows, find what limits yield and fix integration problems. Candidates without work experience can apply, and training is provided. GF also lists fab roles in New York, Vermont, Malaysia and India.", url:"https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Engineer--Process-Integration---Yield-Engineering_JR-2603806" },
+  { id:"j-micron-boise-euv", org:"Micron", loc:"Boise, Idaho, USA", region:"Americas", title:"PI EUV Process Integration Engineer", roles:["Process Integration","Lithography","Yield"], body:"Posted 16 Dec 2026 and open on 1 Jan. You integrate EUV patterning for DRAM across lithography, etch, metrology and inspection. Asks for a technical bachelor's with 4+ years in chip manufacturing, or a master's with 2+.", url:"https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/PI-EUV-process-integration-engineer_JR117938" },
+  { id:"j-micron-manassas", org:"Micron", loc:"Manassas, Virginia, USA", region:"Americas", title:"New College Grad: Shift Process Engineer", roles:["Process","Yield"], body:"Full-time role at Fab 6 for new graduates, posted 23 Nov 2026 and still open on 1 Jan. You develop and sustain process steps, investigate excursions and work on yield. Asks for a bachelor's or master's in engineering or a related science.", url:"https://micron.wd1.myworkdayjobs.com/en-US/External/job/New-College-Grad---Shift-Process-Engineer_JR117467" },
   { id:"j-esmc", org:"ESMC (TSMC, Bosch, Infineon, NXP)", loc:"Dresden, Germany", region:"Europe", title:"Dresden fab: openings ahead of 2027 production", roles:["Equipment","Quality","Automation","Facilities"], body:"TSMC's careers site listed 31 Dresden openings when checked on 28 Dec. The fab is due to start production by the end of 2027. They include equipment technician, fab automation, supplier quality and apprentice roles; some postings are months old.", url:"https://careers.tsmc.com/en_US/careers/SearchJobs/?1277=2326764&1277_format=1380&listFilterMode=1&jobRecordsPerPage=10&" },
   { id:"j-tsmc-az", org:"TSMC Arizona", loc:"Phoenix, Arizona, USA", region:"Americas", title:"Arizona engineering roles", roles:["Process Integration","Yield Excellence","Process Engineer"], body:"TSMC broke ground on a fifth Phoenix fab on 4 Dec 2026. One projection puts the full campus at over 18,000 on-site staff; search TSMC careers for Arizona openings.", url:"https://careers.tsmc.com/" },
-  { id:"j-samsung-taylor", org:"Samsung Semiconductor", loc:"Taylor & Austin, Texas, USA", region:"Americas", title:"Taylor fab ramp and three new fabs", roles:["Equipment","Device","Quality","Process"], body:"Samsung raised its Texas plan to up to $133B with three more Taylor fabs. Reported openings for the 2nm ramp include etch, metal and ion implant equipment engineers, device engineers and quality roles. Check Samsung's careers pages for live postings.", url:"https://sammyguru.com/samsung-taylor-fab-gets-new-engineering-staff-as-2nm-production-nears/" },
   { id:"j-tata", org:"Tata Electronics", loc:"Dholera, Gujarat & Jagiroad, Assam, India", region:"India", title:"Fab and OSAT ramp-up", roles:["Process","Equipment","Facilities","OSAT"], body:"India's first commercial fab (with PSMC) and the Assam assembly and test unit are expected to create over 20,000 jobs.", url:"https://www.tataelectronics.com/" },
   { id:"j-micron", org:"Micron", loc:"Sanand (India), Boise, Clay & Marcy NY, Hiroshima, Taichung", region:"Global", title:"Memory fab, HBM packaging and ATMP roles", roles:["Process","Equipment","Test","Packaging"], body:"Micron plans a $25B HBM packaging site in Marcy, New York, with 3,000 direct jobs and a pilot line by 2028, plus a SUNY Poly packaging training centre. HBM and DRAM expansion continues in Japan, Taiwan, Idaho and the Sanand plant.", url:"https://careers.micron.com/" },
   { id:"j-intel", org:"Intel", loc:"Chandler AZ, Hillsboro OR, Ireland, Malaysia", region:"Americas", title:"18A and 14A manufacturing", roles:["Process","Yield","Lithography","Packaging"], body:"Arizona Fab 52 runs 18A and Oregon will make 14A. Ohio is expected to follow later, likely for 14A, so its jobs are not hiring at scale yet.", url:"https://jobs.intel.com/" },
-  { id:"j-gf", org:"GlobalFoundries", loc:"Malta NY, Essex VT, Dresden, Singapore", region:"Global", title:"Specialty fab roles", roles:["Process","Photonics","Equipment"], body:"New CHIPS-backed investment focuses on silicon photonics, SiGe and advanced packaging.", url:"https://gf.com/careers/" },
   { id:"j-asml", org:"ASML", loc:"Veldhoven NL, San Diego, Wilton CT, Taiwan, Korea", region:"Global", title:"EUV system and field service engineers", roles:["Field Service","Optics","Mechatronics"], body:"Customer-site engineers install and maintain EUV and DUV scanners worldwide.", url:"https://www.asml.com/en/careers" },
   { id:"j-imec", org:"imec", loc:"Leuven, Belgium", region:"Europe", title:"Researchers and PhD positions", roles:["R&D","Lithography","Devices","Packaging"], body:"Pre-competitive research on 2nm and beyond, with the NanoIC EU pilot line.", url:"https://www.imec-int.com/en" },
-  { id:"j-lam", org:"Lam Research / Applied Materials / TEL / KLA", loc:"US, Korea, Taiwan, Japan, India, Europe", region:"Global", title:"Equipment process and customer support", roles:["Equipment","Process","Applications"], body:"Tool makers hire process engineers to tune tools at customer fabs. Often the fastest way into the industry.", url:"https://careers.lamresearch.com/" },
   { id:"j-search", org:"Search all openings", loc:"LinkedIn job search", region:"Global", title:"\"Semiconductor process engineer\"", roles:["All"], body:"A live search across employers. Filter by location once it opens.", url:"https://www.linkedin.com/jobs/search/?keywords=semiconductor%20process%20engineer" }
 ];
 const JOB_REGIONS = ["All","Americas","Europe","Asia","India","Global"];
@@ -658,18 +659,18 @@ const ROLES = [
 ];
 
 const PAPERS = [
-  { id:"p-gaa-rad", topic:"Transistors", venue:"arXiv preprint", date:"2026-12-22", title:"Radiation Hardness Study of 3 nm FinFET and Gate-All-Around FET (GAA-FET) SRAMs", take:"Simulates radiation strikes on 3 nm memory cells. Gate-all-around cells with a dielectric layer under the channel held up best; without it, they did worse than FinFETs for strikes in the substrate.", url:"https://arxiv.org/abs/2612.37929" },
+  { id:"p-metalens-dlw", topic:"Lithography", venue:"arXiv preprint", date:"2026-12-31", title:"Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication", take:"Replaces bulky optics with a flat metalens and a 405 nm laser diode. The 9 × 9 cm setup writes features down to 185 nm, aimed at rapid prototyping rather than chip production.", url:"https://arxiv.org/abs/2612.49887" },
+  { id:"p-hfo2-domains", topic:"Memory", venue:"arXiv preprint", date:"2026-12-28", title:"Resolving ferroelectric domains in epitaxial hafnia", take:"Images the tiny ferroelectric domains in hafnium oxide films directly, using a more sensitive scanning-probe method. The results may help explain why these memories change as they are cycled.", url:"https://arxiv.org/abs/2612.45284" },
+  { id:"p-cnt-rf", topic:"Transistors", venue:"arXiv preprint", date:"2026-12-24", title:"Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits", take:"Dual-gate carbon nanotube transistors that stretch and still run at radio frequencies. Extrinsic cutoff frequency passes 536 MHz, and ring oscillators switch at 26.3 MHz.", url:"https://arxiv.org/abs/2612.40218" },
+  { id:"p-memristor-rag", topic:"Memory", venue:"Nature Electronics", date:"2026-12-21", title:"A fully integrated memristor compute-in-memory for parallel retrieval augmentation in large language models", take:"A 28 nm, 36 Mb memristor chip searches a database inside the memory array, so the data never moves. It measured 137 times better energy efficiency, with answer quality comparable to a GPU.", url:"https://www.nature.com/articles/s41928-026-01763-5" },
+  { id:"p-robot-2d", topic:"2D devices", venue:"Nature Electronics", date:"2026-12-17", title:"An automated robotic platform for wafer-scale two-dimensional material integration", take:"A robot transfers atom-thin films dry over 2-inch wafers. It made 720 MoS₂ devices with over 95% yield and stacked up to 20 layers without defects.", url:"https://www.nature.com/articles/s41928-026-01747-5" },
+  { id:"p-align-72pm", topic:"Lithography", venue:"arXiv preprint", date:"2026-12-23", title:"Atomic-scale alignment with optical Fisher information routers", take:"Uses a two-layer nanomarker to read how far one layer sits from another with light. The team reports a hardware-level alignment error of 72 picometres, aimed at stacking devices in 3D.", url:"https://arxiv.org/abs/2612.39203" },
+  { id:"p-gan-hbt", topic:"Power devices", venue:"arXiv preprint", date:"2026-12-22", title:"Ultrahigh Gain (β≈800) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing", take:"Annealing with a thin magnesium film improves the base contact of vertical GaN transistors. Peak current gain rose from 632 to 783, with 1,200 V open-emitter breakdown and no gate dielectric.", url:"https://arxiv.org/abs/2612.36320" },
   { id:"p-intmosaic", topic:"Packaging", venue:"IEEE IEDM 2026", date:"2026-12-15", title:"A 48-Die TSV-Free Organic Interposer-Based Orthogonal Stacking Technology for 3D Memory-on-GPU Integration", take:"Stands 48 dies on edge over a processor and moves the wiring into an organic interposer. Built with dummy silicon chips; signals reached 6.4 Gb/s at 1.1 pJ per bit. The link goes to the university's release.", url:"https://www.eurekalert.org/news-releases/1149560" },
-  { id:"p-hzo-texture", topic:"Memory", venue:"arXiv preprint", date:"2026-12-11", title:"Texture Control for Uniform Ferroelectric Switching at the Nanoscale", take:"Crystallises hafnium-zirconium oxide films under an electric field so the grains line up. That gave stronger polarisation and more uniform switching, including in nanoscale ferroelectric transistors.", url:"https://arxiv.org/abs/2612.19466" },
   { id:"p-memristor-map", topic:"Memory", venue:"Nature", date:"2026-12-23", title:"On-chip training and planning with cognitive maps on a memristive chip", take:"A memristive chip learns a map of its surroundings and plans with it, with both steps done on-chip. The team tested it on graphs, the Tower of Hanoi puzzle and maze tasks.", url:"https://www.nature.com/articles/s41586-026-11456-w" },
-  { id:"p-moire-ferro", topic:"2D devices", venue:"Nature Communications", date:"2026-12-16", title:"Alloy-engineered 2D untwisted moiré ferroelectrics", take:"Stacks a WₓMo₁₋ₓS₂ alloy on MoS₂ to get ferroelectric domains without twisting the layers. A transistor built on it reached an on/off ratio of 10⁷.", url:"https://www.nature.com/articles/s41467-026-80885-y" },
-  { id:"p-rca-agents", topic:"Manufacturing", venue:"arXiv preprint", date:"2026-12-12", title:"A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing", take:"Uses several AI agents that propose and check causes when tracing a yield or metrology excursion back to the tool and sensor behind it. It targets the reasoning errors a single language model makes on long equipment logs.", url:"https://arxiv.org/abs/2612.19555" },
   { id:"p-sns-pillars", topic:"Memory", venue:"Nature Nanotechnology", date:"2026-12-14", title:"Low-temperature growth of sub-10 nm SnS nanopillars for multilevel memory", take:"Gaps in an oxide layer act as templates for SnS pillars grown at 250°C. The memristors show at least 16 conductance states, enough for 4 bits per cell.", url:"https://www.nature.com/articles/s41565-026-02347-2" },
   { id:"p-edge-ald", topic:"2D devices", venue:"Nature Electronics", date:"2026-12-15", title:"Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition", take:"Grows contacts on the edges of 2D channels by ALD, a fit for stacked and gate-all-around devices. Tested on 100 MoS₂ and 100 WSe₂ transistors, plus complementary inverters.", url:"https://www.nature.com/articles/s41928-026-01736-8" },
-  { id:"p-hb-io", topic:"Packaging", venue:"arXiv (UCLA + imec)", date:"2026-12-16", title:"Yield-Aware I/O Planning for Hybrid-Bonded Chiplets", take:"Adds ESD, die-edge defect and stress models to hybrid-bonding yield and shows failures depend on pad location. Smarter pin assignment raised yield by up to 19.9 points versus random bumps.", url:"https://arxiv.org/abs/2612.27558" },
-  { id:"p-gapstates", topic:"2D devices", venue:"Nature Electronics", date:"2026-12-01", title:"Semiconductor-induced gap states for hole doping in two-dimensional p-type semiconductors", take:"A Bi₂Se₃/WSe₂ heterostructure creates gap states that heavily hole-dope WSe₂. The method also works for WS₂ and MoTe₂ p-type transistors and a large WSe₂ transistor array.", url:"https://www.nature.com/articles/s41928-026-01739-5" },
-  { id:"p-cfet-tio2", topic:"Transistors", venue:"Nature", date:"2026-11-11", title:"Low-power 2D CFETs using single-crystal high-κ dielectrics", take:"A wafer-scale, transferable single-crystal anatase TiO₂ dielectric is stacked on 2D semiconductors to build complementary FETs. Inverters reach sub-picowatt static power, but only about half of the CFET inverters worked.", url:"https://www.nature.com/articles/s41586-026-11272-2" },
-  { id:"p-alga2o3", topic:"Materials", venue:"Nature", date:"2026-10-07", title:"A 7-eV bandgap semiconductor based on silicon-doped α-(AlxGa1−x)2O3", take:"Silicon doping makes a material with an insulator-like 7 eV bandgap conduct. The team built a Schottky diode and a field-effect transistor (the AlphaFET) on it.", url:"https://www.nature.com/articles/s41586-026-11085-3" },
+  { id:"p-hb-io", topic:"Packaging", venue:"arXiv (UCLA + imec)", date:"2026-12-16", title:"Yield-Aware I/O Planning for Hybrid-Bonded Chiplets", take:"Adds ESD, die-edge defect and stress models to hybrid-bonding yield and shows failures depend on pad location. Smarter pin assignment raised yield by up to 19.9 points versus random bumps.", url:"https://arxiv.org/abs/2612.27558" }
 ];
 const VENUES = [
   { name:"IEEE IEDM", what:"Devices and process, December. Where CFET and backside power debut.", url:"https://www.ieee-iedm.org/" },
@@ -934,10 +935,10 @@ function renderChips(el, list, current, attr){
 function renderToday(){
   $("#briefDate").textContent = "Daily briefing · " + fmtDate(FEED_DATE);
   $("#briefList").innerHTML = [
-    "The US chip export bill becomes law on 1 January; Trump will neither sign nor veto it.",
-    "Chip shares fell in Taiwan, South Korea and Japan on 28 Dec in response.",
-    "SK hynix began HBM4E mass production ahead of schedule; customers still have to qualify it.",
-    "Taiwan's foundries are more than 90% full, and TSMC is raising prices, DigiTimes reports."
+    "Korea's chip exports reached a record $74.5B in December, up 258% from a year earlier.",
+    "The Philadelphia chip index fell 1.6% on 31 December, and Micron dropped for a ninth day in a row.",
+    "SK hynix ordered €6.53B of DUV scanners from ASML, and Samsung plans High-NA EUV tests for DRAM in 2027.",
+    "The US chip export law was due to take effect on 1 January, threatening service for ASML tools already in China."
   ].map(t=>`<li>${esc(t)}</li>`).join("");
   $("#feedStamp").textContent = `${NEWS.length} stories · compiled ${fmtDate(FEED_DATE)}`;
   renderChips($("#catChips"), CATS, state.cat, "cat");
