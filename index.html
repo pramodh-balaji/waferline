@@ -328,7 +328,7 @@ html, body { overflow-x: hidden; }
   <section class="view" id="v-today" data-view="today">
     <div class="brief">
       <span class="eyebrow" id="briefDate">Daily briefing</span>
-      <h1>Korea’s chip exports hit a record, but chip stocks end 2026 with a fall</h1>
+      <h1>US chip curbs on China reach their start date as Korean fab licences lapse</h1>
       <ul id="briefList"></ul>
     </div>
     <div class="section-head">
@@ -479,9 +479,29 @@ html, body { overflow-x: hidden; }
 
 <script>
 /* ---------- DATA (compiled 24 Oct 2026 from linked sources) ---------- */
-const FEED_DATE = "2027-01-01";
+const FEED_DATE = "2027-01-02";
 
 const NEWS = [
+  { id:"n-ecma-jan1", cat:"policy", region:"Americas", date:"2027-01-01",
+    title:"US chip curbs on China were due to become law on 1 January",
+    summary:"Reuters said the Export Controls Modernization Act would become law on Friday without Trump's signature, unless he vetoed it. It makes companies track advanced chips and pushes US allies to tighten chip-tool exports. Later reports say it is now law, but we found no official confirmation.",
+    why:"Chipmakers and toolmakers now have to plan around the rules, and Beijing has promised countermeasures.",
+    src:"Reuters, via Yahoo Finance", url:"https://ca.finance.yahoo.com/news/us-chip-curbs-china-set-143115436.html" },
+  { id:"n-goertek-glass", cat:"industry", region:"Asia", date:"2027-01-01",
+    title:"Goertek wins approval for a CNY 3B glass substrate site in China",
+    summary:"The Foshan project cleared its filing review in December, TrendForce reports. Construction of phase one is due to start in April 2027 and finish by November 2030. Goertek says the business is at an early stage and will add little to results in the near term.",
+    why:"Chinese suppliers are joining Intel and others in betting that large AI packages will need glass.",
+    src:"TrendForce", url:"https://www.trendforce.com/news/2027/01/01/news-goerteks-rmb-3-billion-glass-substrate-project-received-approval-construction-set-for-2027/" },
+  { id:"n-kr-lic-expired", cat:"policy", region:"Asia", date:"2026-12-31",
+    title:"US tool licences for Korean fabs in China expire without a renewal",
+    summary:"The 2026 annual licences for Samsung's Xi'an fab and SK hynix's Wuxi and Dalian fabs ran out on 31 December. Chosun Ilbo, cited by XenoSpectrum, says the 2027 licences had not been approved by then. Without them, each shipment of controlled tools or parts needs its own permit.",
+    why:"Installed tools can keep running, but a long gap could leave broken ones waiting for parts.",
+    src:"XenoSpectrum", url:"https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/" },
+  { id:"n-nv-semco", cat:"industry", region:"Asia", date:"2026-12-31",
+    title:"Nvidia reportedly plans $6.8B for Samsung Electro-Mechanics substrate plants",
+    summary:"The Korea Economic Daily reports that Nvidia would put about 9 trillion won into new package substrate capacity in Sejong and Busan. An agreement is expected in January. Neither company has confirmed the plan.",
+    why:"Package substrates could limit AI chip supply, so Nvidia may be paying to secure its share early.",
+    src:"The Tech Capital", url:"https://thetechcapital.com/nvidia-samsung-electro-mechanics-substrate-investment/" },
   { id:"n-kr-exp-dec26", cat:"markets", region:"Asia", date:"2027-01-01",
     title:"Korea's chip exports hit a record $74.5B in December",
     summary:"Chip exports rose 258% from a year earlier, trade ministry data released on 1 January show. They made up more than half of the country's record $141.3B in exports for the month. Korea's total exports passed $1 trillion for the year for the first time.",
@@ -522,21 +542,11 @@ const NEWS = [
     summary:"TrendForce expects conventional DRAM contract prices to rise 3–8% in the first quarter, after an estimated 10–15% in Q4. It sees blended HBM prices up 10–15%. NAND contract prices are forecast to fall 3–8% on oversupply.",
     why:"The memory upcycle is narrowing to AI and server parts, while NAND and consumer demand weaken.",
     src:"Seeking Alpha, via TradingView", url:"https://www.tradingview.com/news/seekingalpha:4a9472301094b:0-dram-price-gains-to-slow-in-q1-nand-flash-prices-set-to-decline-trendforce/" },
-  { id:"n-kr-lic-2027", cat:"policy", region:"Asia", date:"2026-12-29",
-    title:"No word yet on 2027 US licences for Korean fabs in China",
-    summary:"Annual US permits to ship tools to Samsung's Xi'an fab and SK hynix's Wuxi and Dalian fabs ran to 31 December. No 2027 renewal had been made public as of 29 December. A delay would not stop production at once, but it could hold up tool replacement and process upgrades.",
-    why:"These fabs make a large share of both companies' memory, and they need US tools to move to newer processes.",
-    src:"Jaekyung Ilbo", url:"https://news.jkn.co.kr/editions/english/post/1207305" },
   { id:"n-allies-150d", cat:"policy", region:"Global", date:"2026-12-29",
     title:"US chip law gives allies 150 days to match its tool curbs",
     summary:"AP reports that ASML could have to stop selling or servicing some immersion DUV scanners in China, including machines already installed there. A Counterpoint analyst says Tokyo Electron, which makes more than a third of its sales in China, could take one of the biggest and quickest hits. The law appears to exempt certain foreign-owned fabs in China.",
     why:"Servicing limits would reach tools already running in Chinese fabs, not just new orders.",
     src:"The Korea Times / AP", url:"https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world" },
-  { id:"n-ecma-unsigned", cat:"policy", region:"Americas", date:"2026-12-27",
-    title:"Chip export bill will become law on 1 Jan without Trump's signature",
-    summary:"Reversing his Christmas Eve pledge, Trump said on 27 Dec he will neither sign nor veto the Export Controls Modernization Act. It bans sales of Nvidia's Blackwell-class chips to China, requires location checks on exported AI chips, and presses allies to match US chip-tool curbs.",
-    why:"The rules now look certain, so chipmakers and toolmakers must plan for less China business and a possible response from Beijing.",
-    src:"Global News / AP", url:"https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/" },
   { id:"n-tw-util90", cat:"industry", region:"Asia", date:"2026-12-28",
     title:"Taiwan's foundries run above 90% full as prices rise",
     summary:"DigiTimes puts year-end utilisation above 90%, with TSMC at an estimated 97%. TSMC is raising prices, and its CoWoS packaging capacity is projected to grow from 120,000 wafers a month in 2026 to 210,000 in 2027.",
@@ -557,11 +567,6 @@ const NEWS = [
     summary:"SK hynix said on 27 Dec it has finished developing HBM4E and begun mass production, starting with an 8-high, 32 GB stack. It claims over 16 Gb/s per pin and more than 20% better power efficiency than HBM4. Customers still have to qualify the parts, and it named no buyers.",
     why:"SK hynix moves ahead of Samsung's first-half 2027 target, just as TrendForce forecasts Samsung will take the HBM revenue lead next year.",
     src:"Aju Press", url:"https://www.ajupress.com/view/20261227095623258" },
-  { id:"n-samsung-14nm", cat:"industry", region:"Asia", date:"2026-12-23",
-    title:"Samsung forms a 1.4nm task force and plans a pilot line in 2027",
-    summary:"KED Global reports that Samsung's foundry has set up a dedicated team for its 1.4nm process. It plans a pilot line next year and mass production in 2029.",
-    why:"Samsung needs a competitive node after 2nm to win advanced AI chip orders from TSMC.",
-    src:"KED Global", url:"https://www.kedglobal.com/korean-chipmakers/newsView/ked202612230023" },
   { id:"n-memristor-map", cat:"labs", region:"Americas", date:"2026-12-23",
     title:"Memristor chip learns and plans routes on its own",
     summary:"A Nature paper from USC, TetraMem and partners shows a memristive chip that does both training and planning on-chip. In a simulated 100-room maze it averaged 16.3 steps, against 15.5 for the shortest route. It has not been built into a robot or drone.",
@@ -576,12 +581,7 @@ const NEWS = [
     title:"CEA-Leti shows longer-lived ferroelectric memory and 400°C CMOS at IEDM",
     summary:"One paper studies how to extend the life of hafnium-zirconium oxide ferroelectric memory for edge AI. The other builds CMOS within a 400°C budget for stacking transistor layers, with record-low trap density in narrow nMOS devices.",
     why:"Low-temperature CMOS is what lets fabs stack logic layers without damaging the ones below.",
-    src:"EEJournal", url:"https://www.eejournal.com/industry_news/cea-leti-researchers-present-advances-in-ferroelectric-memory-reliability-and-400c-cmos-process-at-ieee-iedm-2026/" },
-  { id:"n-dram-iedm", cat:"innovation", region:"Asia", date:"2026-12-15",
-    title:"Samsung stacks DRAM 16 tiers high; SK hynix drops the capacitor",
-    summary:"At IEDM on 15 Dec, Samsung showed a fabricated 16-tier vertically stacked DRAM structure that keeps capacitors. SK hynix showed a 4F² vertical-gate DRAM with no capacitor that held data for 170 seconds at 85°C. Neither company gave a product timeline.",
-    why:"Planar DRAM is running out of room to shrink, and the two leaders are betting on different ways forward.",
-    src:"Electronic Times", url:"https://en.etnews.com/20261215200007" }
+    src:"EEJournal", url:"https://www.eejournal.com/industry_news/cea-leti-researchers-present-advances-in-ferroelectric-memory-reliability-and-400c-cmos-process-at-ieee-iedm-2026/" }
 ];
 
 const CATS = [["all","All"],["industry","Industry"],["labs","R&D labs"],["innovation","Innovation"],["policy","Policy"],["markets","Markets"]];
@@ -593,7 +593,7 @@ const RADAR = [
   { id:"r-hbm4", name:"HBM4 memory stacks", stage:2, note:"Ramping; SK hynix began HBM4E mass production in Dec 2026, Samsung plans it for H1 2027, and Micron targets 2027.", detail:"HBM4 doubles the interface to 2048 bits. Its base die moves to logic processes (TSMC, Samsung 4nm), which is why foundry capacity now matters for memory." },
   { id:"r-hybrid", name:"Hybrid bonding (Cu–Cu)", stage:2, note:"In production for 3D cache and image sensors; spreading to HBM and logic stacks.", detail:"Copper pads bond directly with oxide-to-oxide fusion, no solder bumps, reaching pitches below 10 µm. It needs CMP flatness at the nanometre level and particle-free bonding." },
   { id:"r-cpo", name:"Co-packaged optics", stage:2, note:"First AI switch products shipping.", detail:"Optical engines sit in the same package as the switch chip, replacing power-hungry pluggable transceivers. Silicon photonics fabs (GlobalFoundries, TSMC COUPE) are scaling up." },
-  { id:"r-glass", name:"Glass core substrates", stage:1, note:"Pilot lines at Intel and substrate makers.", detail:"Glass replaces organic package cores for flatter, more stable substrates with finer through-glass vias, which suits very large AI packages." },
+  { id:"r-glass", name:"Glass core substrates", stage:1, note:"Pilot lines at Intel and substrate makers; Goertek plans a China site, with building due to start in April 2027.", detail:"Glass replaces organic package cores for flatter, more stable substrates with finer through-glass vias, which suits very large AI packages." },
   { id:"r-cfet", name:"CFET (stacked n/p transistors)", stage:0, note:"Research at imec, TSMC, Intel; IEDM 2026 brings Ge pFETs and 7-level Vt tuning. Expected after 2030.", detail:"A complementary FET stacks the nMOS on top of the pMOS, shrinking a standard cell by up to about half. Monolithic and sequential integration routes are both under study." },
   { id:"r-2d", name:"2D-material channels", stage:0, note:"Lab devices in MoS₂, WSe₂; p-type is the hard part.", detail:"Atom-thin semiconductors keep gate control at channel lengths where silicon fails. Key problems: contact resistance, p-type doping, and wafer-scale growth. See the Papers tab for 2026 results." },
   { id:"r-fefet", name:"3D ferroelectric memory", stage:0, note:"imec 5-layer vertical FeFET stack (VLSI 2026); CEA-Leti HZO reliability work at IEDM 2026.", detail:"Hafnium-zirconium oxide ferroelectrics are CMOS compatible and could stack like 3D NAND at lower voltage." }
@@ -611,8 +611,8 @@ const KPIS = [
 const TSMC_REV = [["Q3'25",33.1,false],["Q2'26",40.2,false],["Q3'26",46.7,true],["Q4'26e",53.3,"guide"]];
 
 const WATCH = [
-  ["NVDA","Nvidia","Fabless","Export law from 1 Jan bans Blackwell-class sales to China"],
-  ["TSM","TSMC","Foundry","Fabs an estimated 97% full; prices rising; Q4 results reported for 14 Jan"],
+  ["NVDA","Nvidia","Fabless","Export law bans Blackwell-class sales to China; reported $6.8B substrate plan with Samsung Electro-Mechanics"],
+  ["TSM","TSMC","Foundry","Fabs an estimated 97% full; prices rising; Q4 results on 14 Jan"],
   ["ASML","ASML","Equipment","€6.53B DUV order from SK hynix; China servicing at risk; Q4 results 27 Jan"],
   ["AMAT","Applied Materials","Equipment","New US curbs target tool sales and servicing in China"],
   ["LRCX","Lam Research","Equipment","Record $8.22B quarter; supply limits capped Dec guide at $8.6B"],
@@ -628,8 +628,9 @@ const EVENTS = [
   { title:"CES 2027", date:"6–9 Jan 2027", body:"Las Vegas. The heads of Nvidia, AMD and Intel are expected to attend. Watch for AI PC chips, robotics and AI server plans.", url:"https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/" },
   { title:"Samsung preliminary Q4 results", date:"Around 8 Jan 2027 (expected)", body:"An early profit figure ahead of the full report later in the month. Analysts expect another record, driven by memory.", url:"https://admiralmarkets.com/analytics/traders-blog/samsung-q4-2026-earnings-guidance" },
   { title:"China's rare earth pause expires", date:"10 Jan 2027", body:"Beijing's suspension of its broader rare earth export controls ends unless it is renewed. Watch for a link to the US chip law.", url:"https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html" },
+  { title:"SEMI Industry Strategy Symposium (ISS) 2027", date:"10–13 Jan 2027", body:"Half Moon Bay, California. Executives and analysts discuss the economic, geopolitical and technology outlook for the chip industry.", url:"https://www.semi.org/en/semi-press-release/semi-industry-strategy-symposium-2027-to-explore-opportunities-for-the-next-era-of-semiconductor-industry-growth" },
   { title:"TSMC December revenue", date:"Around 8–10 Jan 2027", body:"TSMC posts monthly sales around the 10th, which is a Sunday in January. December closes Q4 against the US$52.3–54.3B guide.", url:"https://pr.tsmc.com/english/news/3361" },
-  { title:"TSMC Q4 2026 results", date:"14 Jan 2027 (reported; confirm on TSMC IR)", body:"Watch 2027 capex, N2 margins and the A14 and Arizona timelines.", url:"https://www.tipranks.com/news/company-announcements/tsmc-to-hold-fourth-quarter-2026-earnings-conference-jan-14-2027" },
+  { title:"TSMC Q4 2026 results", date:"14 Jan 2027, 14:00 Taiwan time", body:"Watch 2027 capex, N2 margins and the A14 and Arizona timelines.", url:"https://investor.tsmc.com/english/quarterly-results/2026/q4" },
   { title:"ASML Q4 and full-year 2026 results", date:"27 Jan 2027", body:"First results after the export bill. Watch China sales and 2027 orders for EUV and High-NA.", url:"https://investor.asml.com/events/event-details/q4-and-full-year-2026-financial-results" }
 ];
 
@@ -659,6 +660,8 @@ const ROLES = [
 ];
 
 const PAPERS = [
+  { id:"p-panel-ai", topic:"Packaging", venue:"arXiv preprint", date:"2026-12-30", title:"Toward Panel-Scale AI Systems", take:"Models a 256-accelerator cluster folded onto one large panel of chiplets. Against the multi-rack version it shows 16 times the bisection bandwidth at 44.2% lower power. This is a model, not built hardware.", url:"https://arxiv.org/abs/2612.48458" },
+  { id:"p-cryo-fdsoi", topic:"Transistors", venue:"arXiv preprint", date:"2026-12-30", title:"Microscopic Modeling of High-Field Electron Transport in Cryogenic FDSOI MOSFETs", take:"Models how electrons heat up and reach top speed in FDSOI transistors at 4.2 K. A simpler version matches the full results to within 2.3%, which could help design cryogenic chips.", url:"https://arxiv.org/abs/2612.48119" },
   { id:"p-metalens-dlw", topic:"Lithography", venue:"arXiv preprint", date:"2026-12-31", title:"Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication", take:"Replaces bulky optics with a flat metalens and a 405 nm laser diode. The 9 × 9 cm setup writes features down to 185 nm, aimed at rapid prototyping rather than chip production.", url:"https://arxiv.org/abs/2612.49887" },
   { id:"p-hfo2-domains", topic:"Memory", venue:"arXiv preprint", date:"2026-12-28", title:"Resolving ferroelectric domains in epitaxial hafnia", take:"Images the tiny ferroelectric domains in hafnium oxide films directly, using a more sensitive scanning-probe method. The results may help explain why these memories change as they are cycled.", url:"https://arxiv.org/abs/2612.45284" },
   { id:"p-cnt-rf", topic:"Transistors", venue:"arXiv preprint", date:"2026-12-24", title:"Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits", take:"Dual-gate carbon nanotube transistors that stretch and still run at radio frequencies. Extrinsic cutoff frequency passes 536 MHz, and ring oscillators switch at 26.3 MHz.", url:"https://arxiv.org/abs/2612.40218" },
@@ -668,9 +671,7 @@ const PAPERS = [
   { id:"p-gan-hbt", topic:"Power devices", venue:"arXiv preprint", date:"2026-12-22", title:"Ultrahigh Gain (β≈800) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing", take:"Annealing with a thin magnesium film improves the base contact of vertical GaN transistors. Peak current gain rose from 632 to 783, with 1,200 V open-emitter breakdown and no gate dielectric.", url:"https://arxiv.org/abs/2612.36320" },
   { id:"p-intmosaic", topic:"Packaging", venue:"IEEE IEDM 2026", date:"2026-12-15", title:"A 48-Die TSV-Free Organic Interposer-Based Orthogonal Stacking Technology for 3D Memory-on-GPU Integration", take:"Stands 48 dies on edge over a processor and moves the wiring into an organic interposer. Built with dummy silicon chips; signals reached 6.4 Gb/s at 1.1 pJ per bit. The link goes to the university's release.", url:"https://www.eurekalert.org/news-releases/1149560" },
   { id:"p-memristor-map", topic:"Memory", venue:"Nature", date:"2026-12-23", title:"On-chip training and planning with cognitive maps on a memristive chip", take:"A memristive chip learns a map of its surroundings and plans with it, with both steps done on-chip. The team tested it on graphs, the Tower of Hanoi puzzle and maze tasks.", url:"https://www.nature.com/articles/s41586-026-11456-w" },
-  { id:"p-sns-pillars", topic:"Memory", venue:"Nature Nanotechnology", date:"2026-12-14", title:"Low-temperature growth of sub-10 nm SnS nanopillars for multilevel memory", take:"Gaps in an oxide layer act as templates for SnS pillars grown at 250°C. The memristors show at least 16 conductance states, enough for 4 bits per cell.", url:"https://www.nature.com/articles/s41565-026-02347-2" },
-  { id:"p-edge-ald", topic:"2D devices", venue:"Nature Electronics", date:"2026-12-15", title:"Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition", take:"Grows contacts on the edges of 2D channels by ALD, a fit for stacked and gate-all-around devices. Tested on 100 MoS₂ and 100 WSe₂ transistors, plus complementary inverters.", url:"https://www.nature.com/articles/s41928-026-01736-8" },
-  { id:"p-hb-io", topic:"Packaging", venue:"arXiv (UCLA + imec)", date:"2026-12-16", title:"Yield-Aware I/O Planning for Hybrid-Bonded Chiplets", take:"Adds ESD, die-edge defect and stress models to hybrid-bonding yield and shows failures depend on pad location. Smarter pin assignment raised yield by up to 19.9 points versus random bumps.", url:"https://arxiv.org/abs/2612.27558" }
+  { id:"p-edge-ald", topic:"2D devices", venue:"Nature Electronics", date:"2026-12-15", title:"Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition", take:"Grows contacts on the edges of 2D channels by ALD, a fit for stacked and gate-all-around devices. Tested on 100 MoS₂ and 100 WSe₂ transistors, plus complementary inverters.", url:"https://www.nature.com/articles/s41928-026-01736-8" }
 ];
 const VENUES = [
   { name:"IEEE IEDM", what:"Devices and process, December. Where CFET and backside power debut.", url:"https://www.ieee-iedm.org/" },
@@ -935,10 +936,10 @@ function renderChips(el, list, current, attr){
 function renderToday(){
   $("#briefDate").textContent = "Daily briefing · " + fmtDate(FEED_DATE);
   $("#briefList").innerHTML = [
-    "Korea's chip exports reached a record $74.5B in December, up 258% from a year earlier.",
-    "The Philadelphia chip index fell 1.6% on 31 December, and Micron dropped for a ninth day in a row.",
-    "SK hynix ordered €6.53B of DUV scanners from ASML, and Samsung plans High-NA EUV tests for DRAM in 2027.",
-    "The US chip export law was due to take effect on 1 January, threatening service for ASML tools already in China."
+    "The US chip export law was due to take effect on 1 January without Trump's signature. Beijing has promised countermeasures.",
+    "US tool licences for Samsung and SK hynix fabs in China expired on 31 December, with no 2027 renewal reported.",
+    "Nvidia reportedly plans to put $6.8B into Samsung Electro-Mechanics substrate plants. Neither company has confirmed it.",
+    "Korea's chip exports reached a record $74.5B in December, up 258% from a year earlier."
   ].map(t=>`<li>${esc(t)}</li>`).join("");
   $("#feedStamp").textContent = `${NEWS.length} stories · compiled ${fmtDate(FEED_DATE)}`;
   renderChips($("#catChips"), CATS, state.cat, "cat");
